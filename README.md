@@ -20,7 +20,7 @@ What is missing when a drug has an experimental structure for just one of its do
 - [Inclisiran](Relaxed/19_Inclisiran) includes a duplex and a separate receptor pose aligned through one sugar branch.
 - [AAV2](Relaxed/42_AAV2), the [ciliary doublet](Relaxed/47_Microtubule) and [lanreotide](Relaxed/71_Lanreotide) provide full mmCIFs and PDB partitions in a common frame. Use the full structures for measurements spanning multiple parts. Decompress the two large doublet files with gzip.
 
-The [AlphaFold 3 input specification](https://github.com/google-deepmind/alphafold3/blob/main/docs/input.md#bonds) explains support for custom ligands and bonded atom pairs. This collection examines explicit constraints, sample composition and structural coverage. Comparative prediction accuracy remains untested.
+The [AlphaFold 3 input specification](https://github.com/google-deepmind/alphafold3/blob/b29605a1e58b4134fd1cbe410b7bc3746c69cf8a/docs/input.md#bonds) explains support for custom ligands and bonded atom pairs. This collection examines explicit constraints, sample composition and structural coverage. Comparative prediction accuracy remains untested.
 
 ## Files and evidence
 
@@ -33,9 +33,12 @@ A language model helped organize evidence, write assembly scripts and investigat
 From the repository root, use Python with Gemmi, NumPy, SciPy and OpenMM installed.
 
 ~~~sh
+python3 analysis/links.py
 python3 analysis/ex3.py
 python3 analysis/audit.py
 ~~~
+
+The [connection table](analysis/links.csv) records 24 selected pairs from nine cases. Seven bonds join distinct polymer chains, including H2B–ubiquitin, branched ubiquitin, SpyTag–SpyCatcher and the CaSR–etelcalcetide disulfides. These cannot currently be required through bondedAtomPairs when both partners are specified as polymers. Fourteen attachments use a ligand endpoint. Three disulfides are internal to a single linaclotide component. The counts refer to selected examples and distances in the released files.
 
 The [Ex3 table](analysis/ex3.csv) compares the centroids of 508 shared sEGFR and 168 shared CD3 Cα sites in six deposited structures. LH minus HL is +14.96 Å for closed, +13.15 Å for middle and +8.50 Å for open. The metric describes antigen geometry. Cell membrane spacing and biological activity require separate measurements.
 
