@@ -6,6 +6,8 @@
 
 Mixed or simplified model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 has no native input for the two seven-bead tethers used here. The illustrative Lys341 anchors also differ from the engineered E384C sites reported for AMG 133, so this assembly cannot establish the drug’s actual reach.
+
 **Background**  MariTide couples GIPR blockade to GLP-1R activation for weight management.
 
 **Challenge**  The Fab–GIPR structure leaves the membrane orientation and the reach of the attached peptides toward GLP-1R unresolved.
@@ -19,6 +21,8 @@ Mixed or simplified model · Spatial constraints
 ## 02  Semaglutide · GLP-1R
 
 Computational model · Conformational ensembles
+
+**What limits a direct AF3 prediction?**  AlphaFold Server omits Aib from its allowed modifications and cannot specify the custom Lys26 lipid arm. Local AF3 can encode both, but the partial WF1 coordinates in 7KI0 leave the distal lipid pose uncertain.
 
 **Background**  Semaglutide activates GLP-1R. Its fatty diacid promotes reversible albumin binding and prolongs exposure.
 
@@ -34,6 +38,8 @@ Computational model · Conformational ensembles
 
 Computational model · Composition
 
+**What limits a direct AF3 prediction?**  AlphaFold Server cannot attach four custom MCC–DM1 groups at selected lysines. Local AF3 can encode a chosen isomer, but the mean drug load of 3.5 cannot identify the four sites that coexist on any one antibody.
+
 **Background**  T-DM1 uses trastuzumab to deliver the microtubule inhibitor DM1 to HER2-positive cells.
 
 **Challenge**  A mean drug-to-antibody ratio of 3.5 does not identify an integer load or which lysines carry payloads on the same molecule.
@@ -47,6 +53,8 @@ Computational model · Composition
 ## 04  T-DXd · Trastuzumab deruxtecan
 
 Computational model · Composition
+
+**What limits a direct AF3 prediction?**  AlphaFold Server lacks a field for attaching eight linker–DXd groups to cysteines exposed by disulfide reduction. Local AF3 accepts ligand attachments once the chemistry is defined, while 1N8Z leaves all eight payload orientations unresolved.
 
 **Background**  T-DXd delivers a topoisomerase I inhibitor to HER2-expressing cells through a cleavable linker.
 
@@ -62,6 +70,8 @@ Computational model · Composition
 
 Mixed or simplified model · Conformational ensembles
 
+**What limits a direct AF3 prediction?**  AF3 lacks a native representation for the 909-bead PEG joining these peptides. The C3b interface in 7BAG constrains one bound end, leaving the position of the free end and the likelihood of double occupancy uncertain.
+
 **Background**  Pegcetacoplan inhibits complement C3 using two compstatin-derived peptides joined by PEG.
 
 **Challenge**  The C3b complex in 7BAG constrains a local peptide interface. A flexible 40 kDa polymer permits many distances between the two ends.
@@ -75,6 +85,8 @@ Mixed or simplified model · Conformational ensembles
 ## 06  Mim8 · Denecimig
 
 Computational model · Spatial constraints
+
+**What limits a direct AF3 prediction?**  AF3 can model both antibody arms, but 7AHV and 7AHU give separate interfaces and no shared membrane orientation. The second template contains activated factor Xa, leaving the position of substrate factor X in the catalytic assembly uncertain.
 
 **Background**  Mim8 mimics the cofactor role of factor VIIIa by bringing factor IXa and factor X together in hemophilia A.
 
@@ -90,6 +102,8 @@ Computational model · Spatial constraints
 
 Mixed or simplified model · Conformational ensembles
 
+**What limits a direct AF3 prediction?**  AF3 cannot prescribe the interpolated Cα paths used to span unresolved regions of 7KWO. The flexible XTEN segments can occupy many volumes, and the resolved factor VIII core gives limited information about their conformational distribution.
+
 **Background**  Efanesoctocog alfa combines factor VIII with a von Willebrand factor fragment, Fc and flexible XTEN segments to extend replacement therapy in hemophilia A.
 
 **Challenge**  The two polymer entities in 7KWO lack coordinates at 1,933 of 3,611 positions. Several unresolved regions contribute to this count.
@@ -103,6 +117,8 @@ Mixed or simplified model · Conformational ensembles
 ## 08  SpyTag–SpyCatcher ring
 
 Mixed or simplified model · Covalent topology
+
+**What limits a direct AF3 prediction?**  Local AF3 cannot explicitly require the two Lys31–Asp117 isopeptide bonds while keeping SpyTag and SpyCatcher as polymer chains. The two coarse linkers closing the ring also require a representation outside the native input format.
 
 **Background**  SpyTag and SpyCatcher create a spontaneous isopeptide linkage that can join protein modules covalently.
 
@@ -118,6 +134,8 @@ Mixed or simplified model · Covalent topology
 
 Computational model · Conformational ensembles
 
+**What limits a direct AF3 prediction?**  AlphaFold Server omits the Aib modification needed at positions 2 and 13 and lacks a custom Lys20 lipid attachment. Local AF3 can encode these features, while 7RBT and 7RGP leave the flexible tail and lipid poses underdetermined.
+
 **Background**  Tirzepatide activates both GIPR and GLP-1R. The same lipidated peptide meets different receptor surfaces.
 
 **Challenge**  The resolved cores in 7RBT and 7RGP leave a flexible C-terminal tail and much of the lipid arm unconstrained.
@@ -131,6 +149,8 @@ Computational model · Conformational ensembles
 ## 10  Retatrutide · Three receptors
 
 Computational model · Conformational ensembles
+
+**What limits a direct AF3 prediction?**  AlphaFold Server excludes Aib and 2ML from its modification list. Local AF3 can encode those residues and the Lys17 arm, but each receptor requires a separate binding model because 8YW3, 8YW4 and 8YW5 resolve different peptide segments.
 
 **Background**  Retatrutide engages GLP-1R, GIPR and the glucagon receptor in separate binding events.
 
@@ -146,6 +166,8 @@ Computational model · Conformational ensembles
 
 Computational model · Conformational ensembles
 
+**What limits a direct AF3 prediction?**  AlphaFold Server cannot specify the C20 diacid and spacers attached to LysB29. Local AF3 can describe this chemistry, but 8RRP leaves the arm unresolved and cannot determine its orientations in albumin-bound and receptor-bound insulin.
+
 **Background**  Insulin icodec uses reversible albumin binding as part of its once-weekly basal insulin design.
 
 **Challenge**  8RRP describes B29 acylation, but the deposited coordinates leave the fatty acid arm unresolved. Albumin and the insulin receptor impose different binding environments.
@@ -159,6 +181,8 @@ Computational model · Conformational ensembles
 ## 12  Insulin degludec · Multihexamers
 
 Computational model · Large assemblies
+
+**What limits a direct AF3 prediction?**  AF3 can accept multiple insulin chains, but its inputs do not impose the 4AJX lattice translation used to repeat three hexamers. Only two acyl arms per hexamer have coordinates, leaving many possible contacts between neighboring hexamers.
 
 **Background**  Insulin degludec can form chains of hexamers that contribute to slow release after subcutaneous injection.
 
@@ -174,6 +198,8 @@ Computational model · Large assemblies
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 can predict the GLP-1–Fc dimer, but the glycine-rich linkers permit many opening angles. The sequences alone cannot enforce this model’s 159.6 Å separation between N-terminal Cα atoms or establish simultaneous binding to two membrane receptors.
+
 **Background**  Dulaglutide presents two GLP-1 analogs on an Fc dimer to prolong glucose-lowering activity.
 
 **Challenge**  The glycine-rich linkers allow many opening angles. A single GLP-1R complex cannot establish whether both arms can bind membrane receptors simultaneously.
@@ -187,6 +213,8 @@ Computational model · Spatial constraints
 ## 14  Efsitora alfa · Insulin–Fc
 
 Computational model · Spatial constraints
+
+**What limits a direct AF3 prediction?**  AF3 accepts the two 299-residue chains, but linking insulin B to A and then to Fc changes the domain geometry. The isolated insulin template cannot specify this model’s 92.7 Å separation between the two N-terminal Cα atoms.
 
 **Background**  Insulin efsitora alfa is a basal insulin fusion designed for weekly dosing.
 
@@ -202,6 +230,8 @@ Computational model · Spatial constraints
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 can model the Fc fusion sequence, but four thrombopoietin mimetics on flexible tails permit multiple arrangements. The sequence specifies module count and leaves both the selected open pose and the number of simultaneously bound MPL receptors uncertain.
+
 **Background**  Romiplostim stimulates platelet production by activating the thrombopoietin receptor MPL.
 
 **Challenge**  Two tandem mimetic peptides on each Fc chain create four potential binding modules. Competition for space between receptor ectodomains can limit simultaneous binding.
@@ -215,6 +245,8 @@ Computational model · Spatial constraints
 ## 16  Icotrokinra · Free macrocycle
 
 Computational model · Covalent topology
+
+**What limits a direct AF3 prediction?**  AlphaFold Server cannot accept this custom macrocycle as a ligand. Local AF3 can encode its stereochemistry and internal disulfide in one chemical component, but the graph alone cannot identify the free conformer shown here or its IL-23R binding pose.
 
 **Background**  Icotrokinra is an oral macrocyclic peptide that targets IL-23R to inhibit IL-23 signaling.
 
@@ -230,6 +262,8 @@ Computational model · Covalent topology
 
 Computational model · Composition
 
+**What limits a direct AF3 prediction?**  AlphaFold Server cannot attach eight CL2A–SN-38 groups to selected cysteines. Local AF3 can represent the attachments, but the two Fabs in 9PI9 lack a common Fc, leaving the single-arm binding arrangement shown here uncertain.
+
 **Background**  Sacituzumab govitecan targets TROP2 to deliver SN-38, a topoisomerase I inhibitor.
 
 **Challenge**  9PI9 contains two Fab fragments on a TROP2 dimer. Whether a single loaded IgG can supply both arms depends on hinge reach and flexibility.
@@ -243,6 +277,8 @@ Computational model · Composition
 ## 18  Del-desiran · AOC 1001
 
 Mixed or simplified model · Composition
+
+**What limits a direct AF3 prediction?**  AF3 accepts antibody and RNA sequences, but they leave the conjugation site, duplex register and loading ratio ambiguous. The five-bead bridge from a light-chain lysine to the passenger strand also lacks a native AF3 representation.
 
 **Background**  Del-desiran uses an anti-TfR1 antibody to deliver an RNA duplex targeting DMPK in myotonic dystrophy type 1.
 
@@ -258,6 +294,8 @@ Mixed or simplified model · Composition
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AlphaFold Server cannot specify this custom triantennary GalNAc linkage to the sense strand. Local AF3 can encode the ligand attachment, but aligning one branch to 9G76 leaves the number and orientation of additional ASGPR domains uncertain.
+
 **Background**  Inclisiran lowers LDL cholesterol by silencing hepatic PCSK9. Its GalNAc groups target the hepatocyte receptor ASGPR.
 
 **Challenge**  The 9G76 sugar-binding pocket anchors one branch. Three-way occupancy depends on the spacing and orientation of additional receptor domains.
@@ -271,6 +309,8 @@ Computational model · Spatial constraints
 ## 20  ¹⁷⁷Lu–PSMA-617
 
 Computational model · Covalent topology
+
+**What limits a direct AF3 prediction?**  AF3 can receive ligand and ion descriptions, but its input lacks explicit distance restraints for four Lu–N and four Lu–O contacts. The inhibitor in 8BOW lacks Lu coordinates, so the illustrated coordination geometry requires additional assumptions.
 
 **Background**  ¹⁷⁷Lu–PSMA-617 directs a beta-emitting radionuclide to PSMA-expressing prostate cancer cells.
 
@@ -286,6 +326,8 @@ Computational model · Covalent topology
 
 Mixed or simplified model · Conformational ensembles
 
+**What limits a direct AF3 prediction?**  The 5WUX structure anchors the Fab–TNF interface. AF3 cannot directly prescribe the three-bead hinge and branch point or the two 455-bead PEG paths, whose different spans affect the space available to adjacent Fabs.
+
 **Background**  Certolizumab pegol neutralizes TNF through a Fab fragment. A branched PEG prolongs systemic exposure.
 
 **Challenge**  5WUX defines a Fab–TNF interface. The missing hinge and motion of two long PEG arms leave the space available to adjacent Fabs uncertain.
@@ -299,6 +341,8 @@ Mixed or simplified model · Conformational ensembles
 ## 22  Pegfilgrastim · G-CSF
 
 Mixed or simplified model · Conformational ensembles
+
+**What limits a direct AF3 prediction?**  Local AF3 can represent a defined ligand attachment at the G-CSF N terminus. Its native input cannot prescribe this 455-bead PEG trajectory, and the fixed attachment site alone cannot determine how often PEG covers the receptor interface.
 
 **Background**  Pegfilgrastim extends G-CSF exposure to support neutrophil recovery after chemotherapy.
 
@@ -314,6 +358,8 @@ Mixed or simplified model · Conformational ensembles
 
 Mixed or simplified model · Large assemblies
 
+**What limits a direct AF3 prediction?**  AF3 can model the asparaginase tetramer. The product’s range of 69–82 PEG chains leaves the 72 chosen sites undetermined, and AF3 has no native input for the 8,208 beads that represent those chains here.
+
 **Background**  Pegaspargase depletes asparagine in the treatment of acute lymphoblastic leukemia. Many PEG chains surround the enzyme tetramer.
 
 **Challenge**  The product label gives approximately 69–82 PEG chains per tetramer. It leaves the particular occupied lysines and their distribution across subunits open.
@@ -327,6 +373,8 @@ Mixed or simplified model · Large assemblies
 ## 24  Pegvisomant · Growth hormone analog
 
 Mixed or simplified model · Composition
+
+**What limits a direct AF3 prediction?**  AF3 cannot infer which five lysines carry PEG from a product mass class. The growth hormone template 3HHR leaves the antagonist’s attachment pattern open, and the five coarse polymer paths here require additional modeling.
 
 **Background**  Pegvisomant antagonizes the growth hormone receptor to reduce excess IGF-1 in acromegaly.
 
@@ -342,6 +390,8 @@ Mixed or simplified model · Composition
 
 Computational model · Composition
 
+**What limits a direct AF3 prediction?**  Local AF3 can encode each glycan and its Asn linkage. The EPO sequence and 1EER interface cannot establish the five specific glycan poses shown here or the extent of branching and sialylation in a production lot.
+
 **Background**  Darbepoetin alfa extends erythropoietin exposure through additional glycosylation and stimulates red blood cell production.
 
 **Challenge**  The EPO–receptor structure 1EER constrains the protein interface. Glycan branching and sialylation vary across molecules at each site.
@@ -355,6 +405,8 @@ Computational model · Composition
 ## 26  Avalglucosidase alfa · Multivalent M6P
 
 Mixed or simplified model · Composition
+
+**What limits a direct AF3 prediction?**  AF3 cannot infer the occupied glycan branches from an average of about 15 M6P groups per enzyme. Local AF3 can describe defined glycans, but the ten terminal M6P beads assigned to five branches here require a separate coarse model.
 
 **Background**  Avalglucosidase alfa replaces acid α-glucosidase in Pompe disease. Mannose 6-phosphate (M6P) promotes uptake through its receptor.
 
@@ -370,6 +422,8 @@ Mixed or simplified model · Composition
 
 Computational model · Composition
 
+**What limits a direct AF3 prediction?**  Local AF3 can assign different glycans to each Fc chain. Identical heavy-chain sequences cannot determine which Asn297 retains nine sugars and which carries seven, or how frequently that pairing occurs in a sample.
+
 **Background**  IgG Fc glycans influence interactions with Fcγ receptors. The two heavy chains can carry different glycans.
 
 **Challenge**  1E4K fixes a receptor-bound orientation. The prevalence of each left–right glycan combination requires measurements that preserve the pairing of the two chains.
@@ -383,6 +437,8 @@ Computational model · Composition
 ## 28  Emicizumab · FIXa × FX
 
 Computational model · Spatial constraints
+
+**What limits a direct AF3 prediction?**  AF3 can model the free antibody with its two distinct heavy chains and shared light chain. Its input cannot enforce a particular hinge opening that would align FIXa and FX on a phospholipid surface.
 
 **Background**  Emicizumab helps restore clotting in hemophilia A by bringing activated factor IX and factor X together.
 
@@ -398,6 +454,8 @@ Computational model · Spatial constraints
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 can accept the four antibody chains. The auxiliary Fab in 12ER provides no constraint on the CD3 arm, and AF3 cannot fix the gap between the BCMA-bearing cell and the T cell.
+
 **Background**  Teclistamab recruits CD3-positive T cells to BCMA-positive cells in multiple myeloma.
 
 **Challenge**  The auxiliary Fab in 12ER helped resolve the BCMA interface. The antibody’s CD3 arm and the spacing between two cell surfaces still need separate constraints.
@@ -411,6 +469,8 @@ Computational model · Spatial constraints
 ## 30  Blinatumomab · CD19 × CD3
 
 Computational model · Spatial constraints
+
+**What limits a direct AF3 prediction?**  AF3 can predict a pose for the 504-residue tandem scFv. The GGGGS junction permits several interdomain angles, and the input cannot prescribe the heights of both CD19 and CD3 above their respective membranes.
 
 **Background**  Blinatumomab redirects T cells toward CD19-positive B-cell precursors in acute lymphoblastic leukemia.
 
@@ -426,6 +486,8 @@ Computational model · Spatial constraints
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 can accept all five chains of the 2+1 construct. Specifying two CD20 copies and one CD3 complex still leaves their membrane spacing and simultaneous occupancy of the three intended binding sites unconstrained.
+
 **Background**  Glofitamab uses two binding sites for CD20 on B cells and one for CD3 on T cells in the treatment of B-cell lymphoma.
 
 **Challenge**  Binding two CD20 molecules constrains the tandem arm. The remaining reach toward CD3 depends on how far apart those CD20 molecules sit.
@@ -439,6 +501,8 @@ Computational model · Spatial constraints
 ## 32  Zanidatamab · Biparatopic HER2
 
 Computational model · Spatial constraints
+
+**What limits a direct AF3 prediction?**  AF3 can model the three-chain antibody or include HER2 molecules. The partially resolved 8FFJ template cannot force the flexible arms into a chosen arrangement that bridges two neighboring receptors at a specified distance.
 
 **Background**  Zanidatamab recognizes two distinct sites on HER2. Its ability to cluster receptors makes the relative positions of its binding domains important.
 
@@ -454,6 +518,8 @@ Computational model · Spatial constraints
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 can model the TNFR2–Fc dimer. A local TNF–receptor template such as 3ALQ cannot fix the path of the flexible stalks or require both arms to engage the same TNF trimer.
+
 **Background**  Etanercept captures TNF through soluble receptor domains and limits TNF-driven inflammation.
 
 **Challenge**  The TNF–TNFR2 interface in 3ALQ leaves open whether both receptor arms on one Fc can reach the same TNF trimer. The flexible receptor stalk is critical.
@@ -467,6 +533,8 @@ Computational model · Spatial constraints
 ## 34  Aflibercept · VEGF trap
 
 Computational model · Spatial constraints
+
+**What limits a direct AF3 prediction?**  AF3 accepts the engineered FLT1–KDR–Fc sequence. Templates 1FLT and 3V2A describe separate receptor fragments, so they cannot lock the angle at the fusion junction or require both arms to surround one VEGF dimer.
 
 **Background**  Aflibercept sequesters VEGF through a hybrid receptor surface, limiting the signal for vascular growth and leakage.
 
@@ -482,6 +550,8 @@ Computational model · Spatial constraints
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 can propose an unbound luspatercept dimer. The activin complex in 1S4Y does not specify how the engineered ActRIIB arms move relative to Fc or which two-arm arrangement predominates for a particular ligand.
+
 **Background**  Luspatercept traps selected TGF-β family ligands and promotes late-stage red blood cell maturation in some anemias.
 
 **Challenge**  The activin complex in 1S4Y provides a receptor reference. The engineered ActRIIB sequence and Fc tether alter the constraints on how a ligand can bind.
@@ -495,6 +565,8 @@ Computational model · Spatial constraints
 ## 36  K48/K63-branched ubiquitin
 
 Experimental reference · Covalent topology
+
+**What limits a direct AF3 prediction?**  AF3 can accept three ubiquitin chains. With all three represented as polymers, its bondedAtomPairs field cannot require one Gly76 terminus to connect to Lys48 and the other to Lys63 on the same acceptor, as in 7NBB.
 
 **Background**  A single ubiquitin can accept branches at Lys48 and Lys63, creating a recognition surface for proteins that bind or remove branched chains.
 
@@ -510,6 +582,8 @@ Experimental reference · Covalent topology
 
 Experimental reference · Covalent topology
 
+**What limits a direct AF3 prediction?**  AF3 may generate a threaded peptide conformation. Even a custom chemical component encoding the Gly1–Asp8 ring leaves the threading position unspecified, so the input cannot directly select between the two NMR states of benenodin-1-dC5.
+
 **Background**  Benenodin-1 is a lasso peptide whose tail can slide through its ring between two experimentally observed positions.
 
 **Challenge**  Both states share the Gly1–Asp8 ring closure. Specifying that covalent bond leaves the position of the tail inside the ring ambiguous.
@@ -523,6 +597,8 @@ Experimental reference · Covalent topology
 ## 38  Bicyclic peptide · TfR1
 
 Computational model · Covalent topology
+
+**What limits a direct AF3 prediction?**  Local AF3 can describe the crosslinking scaffold and fluorescent arm through custom chemical components and ligand bonds. Encoding the three cysteine attachments still leaves the new dye’s orientation relative to TfR1 uncertain.
 
 **Background**  Transferrin receptor 1 binds a bicyclic peptide used in studies of targeted oligonucleotide delivery. Here a fluorescent label illustrates a possible attachment site.
 
@@ -538,6 +614,8 @@ Computational model · Covalent topology
 
 Experimental reference · Large assemblies
 
+**What limits a direct AF3 prediction?**  AF3 can model components of the secretory IgM core. The 7K0C coordinates leave the Fab array unresolved, and the input cannot specify a pattern of simultaneous Fab contacts across a mucosal antigen surface.
+
 **Background**  Secretory IgM protects mucosal surfaces. Its pentameric core supports multiple antigen-binding arms and associates with a secretory component.
 
 **Challenge**  The J chain and secretory component break the symmetry of the core. Flexible Fab arms add uncertainty to how many sites can reach an antigen array at once.
@@ -551,6 +629,8 @@ Experimental reference · Large assemblies
 ## 40  Six Fc dimers · C1q heads
 
 Computational model · Large assemblies
+
+**What limits a direct AF3 prediction?**  The six Fc dimers and six C1q heads contain at least 5,032 visible standard residues, exceeding the 5,000-token AlphaFold Server limit. Local AF3 can handle larger inputs given enough hardware. The six head placements still require external constraints.
 
 **Background**  IgG molecules bound on a cell surface can form an Fc ring that recruits C1q to initiate classical complement activation.
 
@@ -566,6 +646,8 @@ Computational model · Large assemblies
 
 Experimental reference · Large assemblies
 
+**What limits a direct AF3 prediction?**  The ferritin cage and receptor in 6GSR contain at least 5,394 modeled standard residues, above the 5,000-token AlphaFold Server cap. AF3 can model smaller interfaces, while the complete assembly requires a specific pattern of partial occupancy.
+
 **Background**  Human heavy-chain ferritin stores iron in a protein cage and can bind transferrin receptor 1 at the cell surface.
 
 **Challenge**  The much larger receptor spans neighboring subunits of the 24-mer. Cage symmetry alone cannot specify receptor occupancy.
@@ -579,6 +661,8 @@ Experimental reference · Large assemblies
 ## 42  AAV2 · Capsid assembly
 
 Experimental reference · Large assemblies
+
+**What limits a direct AF3 prediction?**  The archived 1LP3 capsid assembly contains 60 copies of 519 resolved residues each. Its 31,140 modeled residues alone exceed the 5,000-token submission limit of AlphaFold Server. The archive lists 249,120 atoms.
 
 **Background**  The experimental AAV2 capsid entry 1LP3 is an example of a large assembly in the Protein Data Bank.
 
@@ -594,6 +678,8 @@ Experimental reference · Large assemblies
 
 Computational model · Covalent topology
 
+**What limits a direct AF3 prediction?**  AF3 accepts protein and DNA chains. When H2B and ubiquitin retain separate polymer identities, bondedAtomPairs cannot require the isopeptide bond between Lys117 of chain K and Gly76 of chain z in the tetranucleosome.
+
 **Background**  Ubiquitin attached to histone H2B changes the surface that chromatin-binding proteins encounter. An array also brings neighboring nucleosomes into view.
 
 **Challenge**  The single nucleosome in 6JMA gives a local reference. AlphaFold 3 cannot directly require the isopeptide bond with both proteins kept as polymer chains, and the array may restrict ubiquitin orientation.
@@ -607,6 +693,8 @@ Computational model · Covalent topology
 ## 44  Collagen fibril · Crosslink geometry
 
 Mixed or simplified model · Covalent topology
+
+**What limits a direct AF3 prediction?**  AF3 can model collagen fragments. The chosen lattice offset between neighboring triple helices and the illustrative path between Lys9 and Lys942 require external geometric constraints, while the 3HR2 trace leaves the crosslink chemistry unresolved.
 
 **Background**  Crosslinks between neighboring collagen triple helices contribute to the mechanical properties of fibrils. The axial offset determines which sites can approach each other.
 
@@ -622,6 +710,8 @@ Mixed or simplified model · Covalent topology
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 can accept MZ1 and the ligase proteins. Its templates cannot rigidly preserve the 5T35 ternary interface while placing CUL2 and RBX1 exactly as in 5N4W. The missing E2–ubiquitin also leaves transfer geometry unresolved.
+
 **Background**  The degrader MZ1 recruits BRD4 to the VHL ubiquitin ligase. Productive protein degradation also depends on how the target approaches the ubiquitin donor.
 
 **Challenge**  5T35 resolves the recognition complex. The relative motion of the cullin scaffold and the position of a ubiquitin-loaded E2 introduce additional degrees of freedom.
@@ -635,6 +725,8 @@ Computational model · Spatial constraints
 ## 46  Abraxane · Albumin-bound paclitaxel
 
 Mixed or simplified model · Large assemblies
+
+**What limits a direct AF3 prediction?**  AF3 can model albumin with paclitaxel as a ligand. Its molecular inputs cannot directly encode a 130 nm particle envelope or the distribution of amorphous drug within the formulation, which the cutaway illustrates with sampling points.
 
 **Background**  Abraxane is a nanoparticle formulation that carries the anticancer drug paclitaxel with albumin. Its size describes a population of particles.
 
@@ -650,6 +742,8 @@ Mixed or simplified model · Large assemblies
 
 Experimental reference · Large assemblies
 
+**What limits a direct AF3 prediction?**  The 6U42 doublet repeat contains at least 172,054 modeled standard amino acid residues, far beyond the 5,000-token AlphaFold Server limit. AF3 can address smaller subcomplexes, while the archived repeat also specifies distinct positions for hundreds of chains.
+
 **Background**  Ciliary doublet microtubules form a scaffold for movement. Proteins bound along the tubulin lattice follow several different repeat patterns.
 
 **Challenge**  Copying a single tubulin unit would erase the distinct positions of accessory proteins. Legacy PDB fields also limit chain identifiers in a large repeat.
@@ -663,6 +757,8 @@ Experimental reference · Large assemblies
 ## 48  Ex3 · EGFR × CD3
 
 Experimental reference · Spatial constraints
+
+**What limits a direct AF3 prediction?**  AF3 can model Ex3 with EGFR and CD3 for either domain order. Sampling several predictions does not guarantee one structure for each deposited state, so a matched comparison of all six antigen separations requires the experimental coordinates.
 
 **Background**  Ex3 links EGFR and CD3. Its two variable-domain orders provide an experimental comparison of how domain order changes antigen spacing.
 
@@ -678,6 +774,8 @@ Experimental reference · Spatial constraints
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 can process tarlatamab’s 982-residue chain. The input cannot lock the single-chain Fc orientation relative to both scFvs while enforcing the membrane clearance needed for the DLL3 and CD3 binding sites to engage simultaneously.
+
 **Background**  Tarlatamab recruits T cells to DLL3-expressing small-cell lung cancer cells. A single-chain Fc module extends its time in circulation.
 
 **Challenge**  The Fc module takes up space near the two binding modules. Its orientation relative to the two cell surfaces depends on the linkers and the DLL3 and CD3 epitopes.
@@ -691,6 +789,8 @@ Computational model · Spatial constraints
 ## 50  Tebentafusp · TCR–anti-CD3 fusion
 
 Computational model · Spatial constraints
+
+**What limits a direct AF3 prediction?**  AF3 accepts TCR chains, peptide and HLA. The unrelated 6VM7 template supplies a fold, while the gp100-specific docking pose and the orientation of the linked anti-CD3 module across a second membrane require independent constraints.
 
 **Background**  Tebentafusp recruits T cells through CD3 while recognizing a gp100 peptide presented by HLA-A*02:01 on melanoma cells.
 
@@ -706,6 +806,8 @@ Computational model · Spatial constraints
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 can propose a free amivantamab conformation. The MET interface in 6WVZ leaves EGFR placement open, and the native input cannot fix both receptor anchors at a chosen distance on one membrane while requiring dual engagement.
+
 **Background**  Amivantamab targets the receptor tyrosine kinases EGFR and MET, two signaling pathways implicated in lung cancer.
 
 **Challenge**  The MET–Fab complex in 6WVZ constrains one arm. Simultaneous binding on a cell depends on the height and tilt of both receptors and their separation along the membrane.
@@ -719,6 +821,8 @@ Computational model · Spatial constraints
 ## 52  Faricimab · VEGF-A × Ang-2
 
 Computational model · Conformational ensembles
+
+**What limits a direct AF3 prediction?**  AF3 can accept the four CrossMAb chains with their exchanged domains. Predicting one pose cannot determine how often VEGF-A and angiopoietin-2 occupy both arms together or how ligand oligomerization changes the hinge ensemble.
 
 **Background**  Faricimab inhibits VEGF-A and angiopoietin-2 in retinal vascular disease. Each arm recognizes a different soluble ligand.
 
@@ -734,6 +838,8 @@ Computational model · Conformational ensembles
 
 Experimental reference · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 can model the TNF-binding and albumin-binding domains. Separate templates 8Z8M and 8Z8V cannot force both outer domains onto the same TNF trimer while retaining the albumin orientation observed in the 21TV complex.
+
 **Background**  Ozoralizumab places an albumin-binding domain between two TNF-binding domains, combining TNF neutralization with prolonged circulation.
 
 **Challenge**  The separate interfaces in 8Z8M and 8Z8V leave the angle of albumin relative to the TNF trimer uncertain. The two flexible linkers can permit several relative poses.
@@ -747,6 +853,8 @@ Experimental reference · Spatial constraints
 ## 54  Caplacizumab · Tandem VHHs
 
 Computational model · Spatial constraints
+
+**What limits a direct AF3 prediction?**  AF3 can model the tandem VHH chain. The single A1–VHH interface in 7EOW leaves the relative angle between neighboring A1 domains unspecified, so it cannot establish which sites the three-alanine linker allows both modules to reach together.
 
 **Background**  Caplacizumab blocks platelet binding to the A1 domain of von Willebrand factor in acquired thrombotic thrombocytopenic purpura.
 
@@ -762,6 +870,8 @@ Computational model · Spatial constraints
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 can model both IL-1 receptor domains and Fc. Its input offers no direct constraint to hold the tandem domains in the selected open arrangement or specify whether one chain or two should capture IL-1.
+
 **Background**  Rilonacept traps IL-1 using binding domains from the signaling receptor and its accessory protein.
 
 **Challenge**  In 4DEP these domains approach the cytokine on separate chains. Joining them in tandem changes which orientations the linker can reach.
@@ -775,6 +885,8 @@ Computational model · Spatial constraints
 ## 56  Abatacept · CTLA-4–Fc
 
 Computational model · Spatial constraints
+
+**What limits a direct AF3 prediction?**  AF3 can model CTLA-4–Fc and its CD80 or CD86 partners. A prediction of soluble domains leaves the membrane anchor positions unspecified, so it cannot directly test two-arm engagement at a chosen cell-surface spacing.
 
 **Background**  Abatacept binds CD80 and CD86 to reduce the costimulatory signal that activates T cells.
 
@@ -790,6 +902,8 @@ Computational model · Spatial constraints
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 can accept the TNAP–Fc sequence with its ten terminal aspartates. The input lacks a mineral surface and an adsorption constraint to orient both tails, leaving the enzyme’s active-site exposure at the bone interface unresolved.
+
 **Background**  Asfotase alfa replaces deficient alkaline phosphatase in hypophosphatasia. An acidic peptide helps direct the enzyme to bone mineral.
 
 **Challenge**  The enzyme structure alone leaves the flexible tail’s adsorption geometry and the exposure of the active site at the mineral surface undetermined.
@@ -803,6 +917,8 @@ Computational model · Spatial constraints
 ## 58  Vutrisiran · GalNAc–siRNA
 
 Computational model · Covalent topology
+
+**What limits a direct AF3 prediction?**  AlphaFold Server accepts RNA duplexes and selected 2′-O-methyl residues. Its lists omit the 2′-fluoro substitutions and the L96 ligand, so the exact vutrisiran conjugate needs additional chemical definitions and an explicit terminal attachment in local AF3.
 
 **Background**  Vutrisiran uses GalNAc recognition by hepatocytes to deliver an siRNA that lowers transthyretin production.
 
@@ -818,6 +934,8 @@ Computational model · Covalent topology
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AlphaFold Server can accept the two RNA sequences, but its RNA modification list lacks the four sugar-bearing nucleosides at sense positions 27–30. Its protein glycosylation option cannot place these branches on an RNA hairpin.
+
 **Background**  Nedosiran targets hepatic LDHA to reduce oxalate production in primary hyperoxaluria type 1.
 
 **Challenge**  Four sugar-bearing nucleosides sit in a flexible loop. A two-strand sequence alone leaves the loop geometry and distances between the sugars open.
@@ -831,6 +949,8 @@ Computational model · Spatial constraints
 ## 60  Givosiran · L96–siRNA
 
 Computational model · Covalent topology
+
+**What limits a direct AF3 prediction?**  AlphaFold Server supports some methylated RNA nucleosides but cannot directly encode givosiran’s full pattern of 16 fluorines, six phosphorothioates and a terminal L96 cluster. Local AF3 can use custom components once their chemistry and attachment atoms are defined.
 
 **Background**  Givosiran suppresses hepatic ALAS1 to reduce heme precursor accumulation in acute hepatic porphyria.
 
@@ -846,6 +966,8 @@ Computational model · Covalent topology
 
 Computational model · Large assemblies
 
+**What limits a direct AF3 prediction?**  AlphaFold Server accepts duplex RNA and the OMC and OMU modifications used here. Its RNA list lacks deoxythymidine for the dTdT overhangs, and the duplex input leaves the distribution of RNA within lipid nanoparticles unspecified.
+
 **Background**  Patisiran delivers TTR-directed siRNA to the liver in a lipid nanoparticle.
 
 **Challenge**  Particle size and lipid fractions permit many internal RNA arrangements. Predicting one duplex leaves the packaging problem open.
@@ -859,6 +981,8 @@ Computational model · Large assemblies
 ## 62  Ago2 · Guide and target RNA
 
 Experimental reference · Conformational ensembles
+
+**What limits a direct AF3 prediction?**  AF3 can model Ago2, guide RNA and target RNA together. The specific 4W5O pairing register at guide positions 2–9 and the experimental pattern of unresolved residues are observations that a sequence input cannot directly prescribe.
 
 **Background**  Human Argonaute 2 uses a bound guide RNA to recognize complementary sites in a target transcript.
 
@@ -874,6 +998,8 @@ Experimental reference · Conformational ensembles
 
 Computational model · Composition
 
+**What limits a direct AF3 prediction?**  AlphaFold Server’s RNA menu lacks the 2′-MOE and phosphorothioate chemistry used throughout nusinersen. Local AF3 can represent specified modified components, but a single choice of 17 phosphorus configurations supplies no information about stereoisomer frequencies in a batch.
+
 **Background**  Nusinersen binds SMN2 pre-mRNA to promote exon 7 inclusion in spinal muscular atrophy.
 
 **Challenge**  Each phosphorothioate introduces a phosphorus stereocenter. A sequence with 17 unspecified centers permits up to 131,072 stereochemical assignments.
@@ -887,6 +1013,8 @@ Computational model · Composition
 ## 64  Eteplirsen · PMO backbone
 
 Computational model · Covalent topology
+
+**What limits a direct AF3 prediction?**  AlphaFold Server can model the target RNA, but its nucleotide lists omit morpholino units and neutral phosphorodiamidate links. Local AF3 could treat a defined oligomer as a custom ligand, which changes how individual backbone positions are addressed.
 
 **Background**  Eteplirsen promotes skipping of exon 51 in dystrophin pre-mRNA for patients with eligible Duchenne muscular dystrophy mutations.
 
@@ -902,6 +1030,8 @@ Computational model · Covalent topology
 
 Computational model · Conformational ensembles
 
+**What limits a direct AF3 prediction?**  AlphaFold Server supports DNA and RNA chains, but neither modification list captures the 5–10–5 MOE gapmer with 13 phosphorothioates and a 5′ GalNAc cluster. Local AF3 requires explicit chemistry for those junctions.
+
 **Background**  Eplontersen targets TTR RNA with an antisense strand. Its central DNA segment supports RNase H cleavage of the paired RNA.
 
 **Challenge**  The single strand can change shape on hybridization. Comparing GalNAc accessibility with vutrisiran also requires accounting for the different linker and attachment end.
@@ -915,6 +1045,8 @@ Computational model · Conformational ensembles
 ## 66  Avacincaptad pegol · PEG aptamer
 
 Mixed or simplified model · Conformational ensembles
+
+**What limits a direct AF3 prediction?**  AF3 can model RNA and complement C5. The 910 PEG beads here represent two flexible polymer arms, and AF3 has no input for this coarse representation or for the probability distribution of PEG shielding around the aptamer.
 
 **Background**  Avacincaptad pegol is a C5-binding RNA aptamer used for geographic atrophy secondary to age-related macular degeneration.
 
@@ -930,6 +1062,8 @@ Mixed or simplified model · Conformational ensembles
 
 Mixed or simplified model · Covalent topology
 
+**What limits a direct AF3 prediction?**  AF3 can accept a linear RNA sequence, but its manual bond field cannot require closure between two residues of the same RNA polymer. The 14 missing positions in 7SLQ also leave the interpolated path underdetermined.
+
 **Background**  A minimal circular 7SK RNA construct in 7SLQ provides a reference for studying how RNA chain closure is represented.
 
 **Challenge**  Only 51 of 65 nucleotides are visible on chain R. The missing segment at positions 8–21 leaves multiple possible paths for the backbone.
@@ -943,6 +1077,8 @@ Mixed or simplified model · Covalent topology
 ## 68  Cyclosporin A · Macrocycle
 
 Experimental reference · Covalent topology
+
+**What limits a direct AF3 prediction?**  AF3 can model cyclophilin and calcineurin. Preserving cyclosporin as an eleven-residue polymer prevents direct specification of the D-Ala1–Ala11 closure through bondedAtomPairs. Defining the whole ring as a ligand changes how those residues are indexed.
 
 **Background**  Cyclosporin A binds cyclophilin. The resulting complex inhibits calcineurin, a phosphatase involved in T-cell activation.
 
@@ -958,6 +1094,8 @@ Experimental reference · Covalent topology
 
 Experimental reference · Covalent topology
 
+**What limits a direct AF3 prediction?**  AF3 can model CaSR and a suitably defined peptide, but bondedAtomPairs cannot require the Cys482–D-Cys2 disulfide while both partners remain polymers. The free drug also has a different disulfide partner from the receptor-bound form.
+
 **Background**  Etelcalcetide activates the calcium-sensing receptor (CaSR) to reduce parathyroid hormone secretion in patients on hemodialysis.
 
 **Challenge**  The free drug carries an L-cysteine partner. In the receptor complex the disulfide partner changes, and requiring this cross-chain link is difficult when both chains retain polymer identity.
@@ -971,6 +1109,8 @@ Experimental reference · Covalent topology
 ## 70  Linaclotide · Three disulfides
 
 Computational model · Covalent topology
+
+**What limits a direct AF3 prediction?**  AF3 may infer the three correct disulfides from linaclotide’s sequence. Its polymer input cannot require all three chosen pairings in advance. Encoding the entire molecule as a custom ligand preserves the bond graph while changing residue addressing.
 
 **Background**  Linaclotide is a 14-residue guanylate cyclase C agonist. Three disulfides constrain its shape.
 
@@ -986,6 +1126,8 @@ Computational model · Covalent topology
 
 Experimental reference · Large assemblies
 
+**What limits a direct AF3 prediction?**  AlphaFold Server can fit smaller assemblies of standard peptides. The 800 octapeptides alone require at least 6,400 residue tokens, above its 5,000-token job limit. Modified residues add cost, and local AF3 capacity depends on hardware.
+
 **Background**  Lanreotide is a cyclic somatostatin analogue that can self-assemble into hollow peptide nanotubes.
 
 **Challenge**  A single peptide pose leaves the tube’s helical repeat undetermined. The cryo-EM asymmetric unit contains eight peptide environments to account for.
@@ -999,6 +1141,8 @@ Experimental reference · Large assemblies
 ## 72  Glatiramer acetate · Peptide mixture
 
 Computational model · Composition
+
+**What limits a direct AF3 prediction?**  AF3 can predict any one of the five specified chains. Its sequence input requires a defined residue order and length, so the formulation’s average amino acid fractions cannot directly generate the batch’s sequence and size distributions.
 
 **Background**  Glatiramer acetate is a mixture of four-amino-acid copolymers used to treat relapsing forms of multiple sclerosis.
 
@@ -1014,6 +1158,8 @@ Computational model · Composition
 
 Computational model · Composition
 
+**What limits a direct AF3 prediction?**  Local AF3 can represent a specified oligosaccharide using linked chemical components. Enoxaparin’s molecular weight distribution leaves the sulfate positions and terminal sugars unspecified, so a single twelve-sugar graph cannot recover the preparation’s range of structures.
+
 **Background**  Enoxaparin is a low-molecular-weight heparin anticoagulant. Its chains vary in length, sulfation and end groups.
 
 **Challenge**  A molecular weight distribution leaves the positions of sulfate groups ambiguous. Those positions affect charge patterns and potential protein contacts.
@@ -1027,6 +1173,8 @@ Computational model · Composition
 ## 74  Cisplatin · DNA crosslink
 
 Experimental reference · Covalent topology
+
+**What limits a direct AF3 prediction?**  AlphaFold Server accepts DNA, but its published ion list omits platinum and its ligand list omits CPT. Local AF3 can describe a platinum component, while bondedAtomPairs lacks the metal coordination type recorded for both guanine N7 contacts in 3LPV.
 
 **Background**  Cisplatin can crosslink adjacent guanines on one DNA strand, altering local duplex geometry.
 
@@ -1042,6 +1190,8 @@ Experimental reference · Covalent topology
 
 Experimental reference · Covalent topology
 
+**What limits a direct AF3 prediction?**  AlphaFold Server can model KRAS with GDP but lacks MOV in its ligand list. Local AF3 supports the covalent adduct if the reacted ligand is defined and Cys12 SG is explicitly paired with MOV C25.
+
 **Background**  Sotorasib binds the switch-II pocket of KRAS G12C and forms a covalent adduct at the mutant cysteine.
 
 **Challenge**  AlphaFold 3 supports a named protein–ligand bond. The challenge here is to specify the reacted chemical component and identify the correct carbon atom.
@@ -1055,6 +1205,8 @@ Experimental reference · Covalent topology
 ## 76  Lenalidomide · Molecular glue
 
 Experimental reference · Spatial constraints
+
+**What limits a direct AF3 prediction?**  AlphaFold Server accepts the individual protein sequences in 5FQD, but its ligand list omits lenalidomide (LVY). Local AF3 can include the ligand. Recovering its simultaneous contacts with CRBN and CK1α still requires comparison with the experimental interface.
 
 **Background**  Lenalidomide acts as a molecular glue that recruits casein kinase 1α (CK1α) to cereblon (CRBN) for degradation.
 
@@ -1070,6 +1222,8 @@ Experimental reference · Spatial constraints
 
 Mixed or simplified model · Large assemblies
 
+**What limits a direct AF3 prediction?**  Local AF3 can accept doxorubicin as a ligand. The formulation also requires a lipid bilayer, a PEG brush and an internal drug phase. The input has no direct way to specify the 80 nm vesicle’s concentric surfaces and drug distribution.
+
 **Background**  Doxil encapsulates doxorubicin in a PEG-coated liposome. The carrier and the internal drug phase occupy different length scales.
 
 **Challenge**  The drug’s molecular graph leaves the bilayer thickness, PEG coverage and shape of the internal drug phase undetermined.
@@ -1083,6 +1237,8 @@ Mixed or simplified model · Large assemblies
 ## 78  Ferumoxytol · Core and shell
 
 Mixed or simplified model · Large assemblies
+
+**What limits a direct AF3 prediction?**  AlphaFold Server accepts iron ions, but individual ions do not specify a nonstoichiometric iron oxide lattice. The hydrated carbohydrate shell and colloidal size distribution require additional materials data beyond a molecular structure prediction.
 
 **Background**  Ferumoxytol delivers iron intravenously using a carbohydrate-coated iron oxide nanoparticle.
 
@@ -1098,6 +1254,8 @@ Mixed or simplified model · Large assemblies
 
 Computational model · Spatial constraints
 
+**What limits a direct AF3 prediction?**  AF3 can model the receptor domains and BCMA. Its molecular input cannot directly impose receptor density, membrane tilt or antigen spacing across a cell surface, all of which influence engagement by the two recognition domains.
+
 **Background**  Cilta-cel is a CAR T-cell therapy for multiple myeloma. Its receptor uses tandem single-domain antibodies to recognize BCMA.
 
 **Challenge**  A receptor sequence leaves membrane tilt, receptor clustering and antigen spacing undetermined. These variables affect whether both domains can engage at once.
@@ -1111,6 +1269,8 @@ Computational model · Spatial constraints
 ## 80  Lecanemab · Anti-Aβ IgG
 
 Computational model · Composition
+
+**What limits a direct AF3 prediction?**  AF3 can model antibody fragments and selected Aβ peptides. An input built around the 7Q4B fibril fixes one antigen arrangement and cannot directly establish which epitope spacings permit bivalent engagement across heterogeneous soluble protofibrils.
 
 **Background**  Lecanemab is a monospecific antibody against aggregated amyloid-β. Its two arms may encounter different epitope spacings across aggregate forms.
 

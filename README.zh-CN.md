@@ -10,6 +10,8 @@
 
 ## 哪些问题超出了输入格式的能力？
 
+[80 个案例的分析](analysis/cases-ZH.md)逐一说明了 AF3 的预测边界。[AlphaFold Server](https://www.ebi.ac.uk/training/online/courses/alphafold/alphafold-3-and-alphafold-server/alphafold-server-your-gateway-to-alphafold-3/) 每次最多接收 5,000 个 token，AAV2 归档衣壳仅已解析的残基就有 31,140 个。司美格鲁肽涉及另一项限制，[Server 的修饰清单](https://github.com/google-deepmind/alphafold/blob/c77e5d2a8961d1a353632c462914ff0a32a950f6/server/README.md)没有 Aib。[本地 AF3](https://github.com/google-deepmind/alphafold3/blob/b29605a1e58b4134fd1cbe410b7bc3746c69cf8a/docs/input.md#user-provided-ccd) 支持自定义化学组分，[输入规模取决于硬件](https://github.com/google-deepmind/alphafold3/blob/82deea9e84e04eec0f48c82ea18a9e02ccac29db/docs/performance.md)。本项目核对了输入要求与缺少的实验信息，尚未对预测准确率开展对照测试。
+
 按 [AlphaFold 3 公开本地版的输入规范](https://github.com/google-deepmind/alphafold3/blob/b29605a1e58b4134fd1cbe410b7bc3746c69cf8a/docs/input.md#bonds)，可以指定配体的共价连接。9 个案例中选取的 24 条连接有 14 条属于这种情况。7 条跨越两条聚合物链，保留两条聚合物身份时，当前输入字段无法要求这些键必须形成。另外 3 条是利那洛肽的内部二硫键，可以存入同一个化学组分的连接图。项目尚未对比预测精度。[24 条连接明细](analysis/links.csv)
 
 - [司美格鲁肽](Relaxed/02_Semaglutide)使用 X 链标记从 Lys26 补建的脂肪二酸侧臂。该姿态可供检查局部接触，构象分布仍需研究。
