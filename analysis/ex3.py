@@ -1,7 +1,7 @@
 """Recalculate the Ex3 antigen spacing table from the six deposited mmCIFs.
 
 Run from a checkout of LLMPDB with Gemmi installed:
-    python3 ex3.py > ex3.csv
+    python3 analysis/ex3.py > ex3.csv
 To analyze another copy, provide its 48_Ex3 directory as the only argument.
 """
 import csv

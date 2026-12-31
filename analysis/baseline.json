@@ -1,0 +1,4638 @@
+{
+  "01_MariTide.pdb": {
+    "representation": "hybrid",
+    "archive": false,
+    "atoms": 11496,
+    "chains": 9,
+    "heavy_checked": 11482,
+    "conect": 34,
+    "gaps": 0,
+    "chiral_centers": 1522,
+    "errors": 86,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1,
+      "chirality": 1,
+      "intra_length": 85
+    },
+    "beads": 14,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1488,
+    "intra": {
+      "n": 10286,
+      "min": 1.193,
+      "max": 3.786,
+      "max_deviation": 2.337
+    },
+    "peptide": {
+      "n": 1479,
+      "min": 1.322,
+      "max": 1.354
+    },
+    "ss": {
+      "n": 18,
+      "min": 2.059,
+      "max": 2.071
+    }
+  },
+  "01_MariTide_scaffold.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 11010,
+    "chains": 5,
+    "heavy_checked": 11010,
+    "conect": 18,
+    "gaps": 0,
+    "chiral_centers": 1464,
+    "errors": 86,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1,
+      "intra_length": 86
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1430,
+    "intra": {
+      "n": 9872,
+      "min": 1.193,
+      "max": 3.786,
+      "max_deviation": 2.337
+    },
+    "peptide": {
+      "n": 1425,
+      "min": 1.321,
+      "max": 1.353
+    },
+    "ss": {
+      "n": 18,
+      "min": 2.058,
+      "max": 2.071
+    }
+  },
+  "02_Semaglutide_7KI0.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 3466,
+    "chains": 3,
+    "heavy_checked": 3466,
+    "conect": 50,
+    "gaps": 2,
+    "chiral_centers": 436,
+    "errors": 0,
+    "review": 4,
+    "by_kind": {
+      "unassigned_ss": 4
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 414,
+    "intra": {
+      "n": 3102,
+      "min": 1.208,
+      "max": 1.816,
+      "max_deviation": 0.065
+    },
+    "peptide": {
+      "n": 409,
+      "min": 1.284,
+      "max": 1.385
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "03_T-DM1.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 14979,
+    "chains": 9,
+    "heavy_checked": 14979,
+    "conect": 304,
+    "gaps": 4,
+    "chiral_centers": 1969,
+    "errors": 101,
+    "review": 6,
+    "by_kind": {
+      "unassigned_close": 6,
+      "intra_length": 101
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1907,
+    "intra": {
+      "n": 13186,
+      "min": 1.194,
+      "max": 3.756,
+      "max_deviation": 2.307
+    },
+    "peptide": {
+      "n": 1898,
+      "min": 1.322,
+      "max": 1.382
+    },
+    "ss": {
+      "n": 16,
+      "min": 2.066,
+      "max": 2.072
+    }
+  },
+  "04_T-DXd.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 15333,
+    "chains": 13,
+    "heavy_checked": 15333,
+    "conect": 676,
+    "gaps": 4,
+    "chiral_centers": 1971,
+    "errors": 106,
+    "review": 7,
+    "by_kind": {
+      "unassigned_close": 7,
+      "intra_length": 106
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1909,
+    "intra": {
+      "n": 13202,
+      "min": 1.194,
+      "max": 3.758,
+      "max_deviation": 2.309
+    },
+    "peptide": {
+      "n": 1900,
+      "min": 1.314,
+      "max": 1.379
+    },
+    "ss": {
+      "n": 12,
+      "min": 2.067,
+      "max": 2.07
+    }
+  },
+  "05_Pegcetacoplan.pdb": {
+    "representation": "hybrid",
+    "archive": false,
+    "atoms": 13455,
+    "chains": 5,
+    "heavy_checked": 11695,
+    "conect": 912,
+    "gaps": 1,
+    "chiral_centers": 1557,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 909,
+    "hydrogen": 0,
+    "zero_occupancy": 851,
+    "standard_residues": 1475,
+    "intra": {
+      "n": 10466,
+      "min": 1.213,
+      "max": 1.823,
+      "max_deviation": 0.149
+    },
+    "peptide": {
+      "n": 1468,
+      "min": 1.328,
+      "max": 1.382
+    },
+    "ss": {
+      "n": 2,
+      "min": 2.064,
+      "max": 2.065
+    }
+  },
+  "06_Mim8.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 14713,
+    "chains": 8,
+    "heavy_checked": 14713,
+    "conect": 16,
+    "gaps": 0,
+    "chiral_centers": 1954,
+    "errors": 106,
+    "review": 3,
+    "by_kind": {
+      "unassigned_close": 3,
+      "chirality": 1,
+      "intra_length": 105
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1899,
+    "intra": {
+      "n": 13176,
+      "min": 1.19,
+      "max": 3.784,
+      "max_deviation": 2.335
+    },
+    "peptide": {
+      "n": 1891,
+      "min": 1.324,
+      "max": 1.387
+    },
+    "ss": {
+      "n": 16,
+      "min": 2.066,
+      "max": 2.069
+    }
+  },
+  "07_BIVV001.pdb": {
+    "representation": "trace",
+    "archive": false,
+    "atoms": 2829,
+    "chains": 2,
+    "heavy_checked": 0,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "07_BIVV001_7KWO.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 13469,
+    "chains": 3,
+    "heavy_checked": 13469,
+    "conect": 56,
+    "gaps": 12,
+    "chiral_centers": 1748,
+    "errors": 1,
+    "review": 0,
+    "by_kind": {
+      "ss_length": 1
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1677,
+    "metal_contacts": 16,
+    "intra": {
+      "n": 12057,
+      "min": 1.215,
+      "max": 1.815,
+      "max_deviation": 0.054
+    },
+    "peptide": {
+      "n": 1662,
+      "min": 1.315,
+      "max": 1.352
+    },
+    "ss": {
+      "n": 32,
+      "min": 2.027,
+      "max": 2.25
+    }
+  },
+  "08_SpyTag.pdb": {
+    "representation": "hybrid",
+    "archive": false,
+    "atoms": 1490,
+    "chains": 6,
+    "heavy_checked": 1456,
+    "conect": 38,
+    "gaps": 0,
+    "chiral_centers": 206,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 34,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 189,
+    "intra": {
+      "n": 1299,
+      "min": 1.215,
+      "max": 1.806,
+      "max_deviation": 0.076
+    },
+    "peptide": {
+      "n": 185,
+      "min": 1.323,
+      "max": 1.352
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "08_SpyTag_4MLI.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 1698,
+    "chains": 4,
+    "heavy_checked": 1698,
+    "conect": 2,
+    "gaps": 0,
+    "chiral_centers": 227,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 189,
+    "intra": {
+      "n": 1398,
+      "min": 1.215,
+      "max": 1.806,
+      "max_deviation": 0.076
+    },
+    "peptide": {
+      "n": 185,
+      "min": 1.323,
+      "max": 1.352
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "09_Tirzepatide_7RBT.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 3413,
+    "chains": 3,
+    "heavy_checked": 3413,
+    "conect": 53,
+    "gaps": 1,
+    "chiral_centers": 431,
+    "errors": 0,
+    "review": 6,
+    "by_kind": {
+      "unassigned_close": 2,
+      "unassigned_ss": 4
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 415,
+    "intra": {
+      "n": 3031,
+      "min": 1.207,
+      "max": 1.833,
+      "max_deviation": 0.06
+    },
+    "peptide": {
+      "n": 410,
+      "min": 1.32,
+      "max": 1.343
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "09_Tirzepatide_7RGP.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 3340,
+    "chains": 3,
+    "heavy_checked": 3340,
+    "conect": 53,
+    "gaps": 3,
+    "chiral_centers": 436,
+    "errors": 0,
+    "review": 6,
+    "by_kind": {
+      "unassigned_close": 2,
+      "unassigned_ss": 4
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 415,
+    "intra": {
+      "n": 2964,
+      "min": 1.215,
+      "max": 1.815,
+      "max_deviation": 0.072
+    },
+    "peptide": {
+      "n": 408,
+      "min": 1.321,
+      "max": 1.378
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "10_Retatrutide_8YW3.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 3460,
+    "chains": 3,
+    "heavy_checked": 3458,
+    "conect": 43,
+    "gaps": 2,
+    "chiral_centers": 442,
+    "errors": 0,
+    "review": 4,
+    "by_kind": {
+      "unassigned_ss": 4
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 2,
+    "standard_residues": 420,
+    "intra": {
+      "n": 3082,
+      "min": 1.209,
+      "max": 1.812,
+      "max_deviation": 0.062
+    },
+    "peptide": {
+      "n": 413,
+      "min": 1.316,
+      "max": 1.392
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "10_Retatrutide_8YW4.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 2751,
+    "chains": 3,
+    "heavy_checked": 2751,
+    "conect": 43,
+    "gaps": 3,
+    "chiral_centers": 348,
+    "errors": 0,
+    "review": 1,
+    "by_kind": {
+      "unassigned_ss": 1
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 329,
+    "intra": {
+      "n": 2430,
+      "min": 1.215,
+      "max": 1.813,
+      "max_deviation": 0.053
+    },
+    "peptide": {
+      "n": 321,
+      "min": 1.327,
+      "max": 1.362
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "10_Retatrutide_8YW5.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 3289,
+    "chains": 3,
+    "heavy_checked": 3289,
+    "conect": 43,
+    "gaps": 2,
+    "chiral_centers": 416,
+    "errors": 0,
+    "review": 6,
+    "by_kind": {
+      "unassigned_close": 3,
+      "unassigned_ss": 3
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 415,
+    "intra": {
+      "n": 2907,
+      "min": 1.227,
+      "max": 1.81,
+      "max_deviation": 0.069
+    },
+    "peptide": {
+      "n": 408,
+      "min": 1.319,
+      "max": 1.347
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "11_Icodec_8RRP.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 444,
+    "chains": 3,
+    "heavy_checked": 444,
+    "conect": 55,
+    "gaps": 0,
+    "chiral_centers": 50,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 50,
+    "intra": {
+      "n": 351,
+      "min": 1.209,
+      "max": 1.864,
+      "max_deviation": 0.135
+    },
+    "peptide": {
+      "n": 48,
+      "min": 1.317,
+      "max": 1.35
+    },
+    "ss": {
+      "n": 3,
+      "min": 2.043,
+      "max": 2.119
+    }
+  },
+  "12_Degludec.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 7143,
+    "chains": 42,
+    "heavy_checked": 7098,
+    "conect": 60,
+    "gaps": 0,
+    "chiral_centers": 888,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 45,
+    "standard_residues": 891,
+    "intra": {
+      "n": 6237,
+      "min": 1.197,
+      "max": 1.856,
+      "max_deviation": 0.131
+    },
+    "peptide": {
+      "n": 855,
+      "min": 1.309,
+      "max": 1.357
+    },
+    "ss": {
+      "n": 54,
+      "min": 1.998,
+      "max": 2.121
+    }
+  },
+  "12_Degludec_4AJX_bio1.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 5212,
+    "chains": 39,
+    "heavy_checked": 2939,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 329,
+    "errors": 0,
+    "review": 20,
+    "by_kind": {
+      "unassigned_close": 2,
+      "unassigned_ss": 18
+    },
+    "beads": 0,
+    "hydrogen": 2273,
+    "zero_occupancy": 0,
+    "standard_residues": 297,
+    "intra": {
+      "n": 2248,
+      "min": 1.197,
+      "max": 1.856,
+      "max_deviation": 0.131
+    },
+    "peptide": {
+      "n": 287,
+      "min": 1.309,
+      "max": 1.357
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "12_Degludec_4AJZ_bio1.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 1299,
+    "chains": 15,
+    "heavy_checked": 1299,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 153,
+    "errors": 9,
+    "review": 9,
+    "by_kind": {
+      "short_heavy": 9,
+      "unassigned_ss": 9
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 150,
+    "intra": {
+      "n": 1089,
+      "min": 1.195,
+      "max": 1.818,
+      "max_deviation": 0.062
+    },
+    "peptide": {
+      "n": 144,
+      "min": 1.308,
+      "max": 1.36
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "13_Dulaglutide.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 4204,
+    "chains": 2,
+    "heavy_checked": 4204,
+    "conect": 6,
+    "gaps": 0,
+    "chiral_centers": 534,
+    "errors": 41,
+    "review": 5,
+    "by_kind": {
+      "unassigned_close": 5,
+      "intra_length": 41
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 550,
+    "intra": {
+      "n": 3770,
+      "min": 1.202,
+      "max": 3.791,
+      "max_deviation": 2.342
+    },
+    "peptide": {
+      "n": 548,
+      "min": 1.324,
+      "max": 1.365
+    },
+    "ss": {
+      "n": 6,
+      "min": 2.064,
+      "max": 2.07
+    }
+  },
+  "14_Efsitora.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 4500,
+    "chains": 2,
+    "heavy_checked": 4500,
+    "conect": 12,
+    "gaps": 0,
+    "chiral_centers": 558,
+    "errors": 49,
+    "review": 5,
+    "by_kind": {
+      "unassigned_close": 5,
+      "intra_length": 49
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 598,
+    "intra": {
+      "n": 4022,
+      "min": 1.198,
+      "max": 4.365,
+      "max_deviation": 2.916
+    },
+    "peptide": {
+      "n": 596,
+      "min": 1.323,
+      "max": 1.365
+    },
+    "ss": {
+      "n": 12,
+      "min": 2.062,
+      "max": 2.077
+    }
+  },
+  "15_Romiplostim.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 4164,
+    "chains": 2,
+    "heavy_checked": 4164,
+    "conect": 6,
+    "gaps": 0,
+    "chiral_centers": 536,
+    "errors": 39,
+    "review": 3,
+    "by_kind": {
+      "unassigned_close": 3,
+      "intra_length": 39
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 538,
+    "intra": {
+      "n": 3744,
+      "min": 1.199,
+      "max": 3.787,
+      "max_deviation": 2.338
+    },
+    "peptide": {
+      "n": 536,
+      "min": 1.317,
+      "max": 1.365
+    },
+    "ss": {
+      "n": 6,
+      "min": 2.065,
+      "max": 2.069
+    }
+  },
+  "16_Icotrokinra.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 134,
+    "chains": 1,
+    "heavy_checked": 134,
+    "conect": 141,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "17_Sacituzumab-Govitecan.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 14612,
+    "chains": 14,
+    "heavy_checked": 14612,
+    "conect": 932,
+    "gaps": 6,
+    "chiral_centers": 1840,
+    "errors": 93,
+    "review": 4,
+    "by_kind": {
+      "unassigned_close": 4,
+      "intra_length": 93
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1783,
+    "intra": {
+      "n": 12317,
+      "min": 1.193,
+      "max": 3.757,
+      "max_deviation": 2.308
+    },
+    "peptide": {
+      "n": 1771,
+      "min": 1.324,
+      "max": 1.403
+    },
+    "ss": {
+      "n": 12,
+      "min": 2.066,
+      "max": 2.069
+    }
+  },
+  "18_Del-desiran.pdb": {
+    "representation": "hybrid",
+    "archive": false,
+    "atoms": 10994,
+    "chains": 7,
+    "heavy_checked": 10989,
+    "conect": 22,
+    "gaps": 0,
+    "chiral_centers": 1374,
+    "errors": 104,
+    "review": 4,
+    "by_kind": {
+      "unassigned_close": 4,
+      "chirality": 2,
+      "intra_length": 102
+    },
+    "beads": 5,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1318,
+    "intra": {
+      "n": 9114,
+      "min": 1.192,
+      "max": 3.771,
+      "max_deviation": 2.322
+    },
+    "peptide": {
+      "n": 1314,
+      "min": 1.317,
+      "max": 1.38
+    },
+    "ss": {
+      "n": 16,
+      "min": 2.062,
+      "max": 2.074
+    }
+  },
+  "18_Del-desiran_scaffold.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 10168,
+    "chains": 4,
+    "heavy_checked": 10168,
+    "conect": 16,
+    "gaps": 0,
+    "chiral_centers": 1374,
+    "errors": 104,
+    "review": 4,
+    "by_kind": {
+      "unassigned_close": 4,
+      "chirality": 2,
+      "intra_length": 102
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1318,
+    "intra": {
+      "n": 9114,
+      "min": 1.194,
+      "max": 3.771,
+      "max_deviation": 2.322
+    },
+    "peptide": {
+      "n": 1314,
+      "min": 1.317,
+      "max": 1.38
+    },
+    "ss": {
+      "n": 16,
+      "min": 2.062,
+      "max": 2.074
+    }
+  },
+  "19_Inclisiran.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 1082,
+    "chains": 3,
+    "heavy_checked": 1082,
+    "conect": 158,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "19_Inclisiran_ASGPR.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 2162,
+    "chains": 4,
+    "heavy_checked": 2162,
+    "conect": 158,
+    "gaps": 0,
+    "chiral_centers": 124,
+    "errors": 0,
+    "review": 4,
+    "by_kind": {
+      "unassigned_close": 1,
+      "unassigned_ss": 3
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 129,
+    "intra": {
+      "n": 992,
+      "min": 1.216,
+      "max": 1.816,
+      "max_deviation": 0.051
+    },
+    "peptide": {
+      "n": 128,
+      "min": 1.313,
+      "max": 1.367
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "20_Lu-PSMA617.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 5837,
+    "chains": 7,
+    "heavy_checked": 5837,
+    "conect": 85,
+    "gaps": 1,
+    "chiral_centers": 699,
+    "errors": 0,
+    "review": 19,
+    "by_kind": {
+      "unassigned_close": 19
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 692,
+    "metal_contacts": 8,
+    "intra": {
+      "n": 4980,
+      "min": 1.203,
+      "max": 1.836,
+      "max_deviation": 0.062
+    },
+    "peptide": {
+      "n": 690,
+      "min": 1.317,
+      "max": 1.367
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "21_Certolizumab.pdb": {
+    "representation": "hybrid",
+    "archive": false,
+    "atoms": 7420,
+    "chains": 8,
+    "heavy_checked": 6507,
+    "conect": 913,
+    "gaps": 5,
+    "chiral_centers": 861,
+    "errors": 0,
+    "review": 7,
+    "by_kind": {
+      "unassigned_ss": 7
+    },
+    "beads": 913,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 843,
+    "intra": {
+      "n": 5823,
+      "min": 1.218,
+      "max": 1.84,
+      "max_deviation": 0.055
+    },
+    "peptide": {
+      "n": 833,
+      "min": 1.318,
+      "max": 1.357
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "22_Pegfilgrastim.pdb": {
+    "representation": "hybrid",
+    "archive": false,
+    "atoms": 4106,
+    "chains": 3,
+    "heavy_checked": 3651,
+    "conect": 457,
+    "gaps": 1,
+    "chiral_centers": 484,
+    "errors": 17,
+    "review": 3,
+    "by_kind": {
+      "unassigned_close": 3,
+      "intra_length": 17
+    },
+    "beads": 455,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 474,
+    "intra": {
+      "n": 3275,
+      "min": 1.191,
+      "max": 2.583,
+      "max_deviation": 1.134
+    },
+    "peptide": {
+      "n": 471,
+      "min": 1.326,
+      "max": 1.403
+    },
+    "ss": {
+      "n": 2,
+      "min": 2.068,
+      "max": 2.072
+    }
+  },
+  "23_Pegaspargase.pdb": {
+    "representation": "hybrid",
+    "archive": false,
+    "atoms": 17932,
+    "chains": 5,
+    "heavy_checked": 9724,
+    "conect": 8208,
+    "gaps": 0,
+    "chiral_centers": 1380,
+    "errors": 0,
+    "review": 4,
+    "by_kind": {
+      "unassigned_ss": 4
+    },
+    "beads": 8208,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1304,
+    "intra": {
+      "n": 8572,
+      "min": 1.19,
+      "max": 1.837,
+      "max_deviation": 0.111
+    },
+    "peptide": {
+      "n": 1300,
+      "min": 1.295,
+      "max": 1.404
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "24_Pegvisomant.pdb": {
+    "representation": "hybrid",
+    "archive": false,
+    "atoms": 3691,
+    "chains": 7,
+    "heavy_checked": 3121,
+    "conect": 572,
+    "gaps": 2,
+    "chiral_centers": 412,
+    "errors": 7,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1,
+      "intra_length": 7
+    },
+    "beads": 570,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 385,
+    "intra": {
+      "n": 2814,
+      "min": 1.215,
+      "max": 1.915,
+      "max_deviation": 0.466
+    },
+    "peptide": {
+      "n": 381,
+      "min": 1.321,
+      "max": 1.344
+    },
+    "ss": {
+      "n": 2,
+      "min": 2.067,
+      "max": 2.068
+    }
+  },
+  "25_Darbepoetin.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 4910,
+    "chains": 8,
+    "heavy_checked": 4910,
+    "conect": 27,
+    "gaps": 0,
+    "chiral_centers": 600,
+    "errors": 5,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1,
+      "intra_length": 5
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 591,
+    "intra": {
+      "n": 4125,
+      "min": 1.214,
+      "max": 3.706,
+      "max_deviation": 2.257
+    },
+    "peptide": {
+      "n": 588,
+      "min": 1.327,
+      "max": 1.375
+    },
+    "ss": {
+      "n": 2,
+      "min": 2.068,
+      "max": 2.069
+    }
+  },
+  "26_Avalglucosidase.pdb": {
+    "representation": "hybrid",
+    "archive": false,
+    "atoms": 6881,
+    "chains": 11,
+    "heavy_checked": 6861,
+    "conect": 32,
+    "gaps": 3,
+    "chiral_centers": 876,
+    "errors": 0,
+    "review": 4,
+    "by_kind": {
+      "unassigned_close": 4
+    },
+    "beads": 20,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 850,
+    "intra": {
+      "n": 6045,
+      "min": 1.2,
+      "max": 1.829,
+      "max_deviation": 0.074
+    },
+    "peptide": {
+      "n": 846,
+      "min": 1.328,
+      "max": 1.336
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "27_Fc-Glycans.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 5021,
+    "chains": 5,
+    "heavy_checked": 5021,
+    "conect": 16,
+    "gaps": 0,
+    "chiral_centers": 632,
+    "errors": 0,
+    "review": 7,
+    "by_kind": {
+      "unassigned_ss": 7
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 604,
+    "intra": {
+      "n": 4355,
+      "min": 1.191,
+      "max": 1.946,
+      "max_deviation": 0.136
+    },
+    "peptide": {
+      "n": 601,
+      "min": 1.29,
+      "max": 1.404
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "28_Emicizumab.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 10250,
+    "chains": 4,
+    "heavy_checked": 10250,
+    "conect": 16,
+    "gaps": 0,
+    "chiral_centers": 1367,
+    "errors": 110,
+    "review": 6,
+    "by_kind": {
+      "unassigned_close": 6,
+      "chirality": 1,
+      "intra_length": 109
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1320,
+    "intra": {
+      "n": 9186,
+      "min": 1.192,
+      "max": 3.935,
+      "max_deviation": 2.486
+    },
+    "peptide": {
+      "n": 1316,
+      "min": 1.317,
+      "max": 1.403
+    },
+    "ss": {
+      "n": 16,
+      "min": 2.066,
+      "max": 2.072
+    }
+  },
+  "29_Teclistamab.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 10121,
+    "chains": 4,
+    "heavy_checked": 10121,
+    "conect": 16,
+    "gaps": 0,
+    "chiral_centers": 1365,
+    "errors": 118,
+    "review": 2,
+    "by_kind": {
+      "unassigned_close": 2,
+      "chirality": 1,
+      "intra_length": 117
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1329,
+    "intra": {
+      "n": 9064,
+      "min": 1.194,
+      "max": 3.758,
+      "max_deviation": 2.309
+    },
+    "peptide": {
+      "n": 1325,
+      "min": 1.318,
+      "max": 1.382
+    },
+    "ss": {
+      "n": 16,
+      "min": 2.057,
+      "max": 2.074
+    }
+  },
+  "30_Blinatumomab.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 3807,
+    "chains": 1,
+    "heavy_checked": 3807,
+    "conect": 4,
+    "gaps": 0,
+    "chiral_centers": 496,
+    "errors": 30,
+    "review": 3,
+    "by_kind": {
+      "unassigned_close": 3,
+      "intra_length": 30
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 504,
+    "intra": {
+      "n": 3401,
+      "min": 1.199,
+      "max": 3.334,
+      "max_deviation": 1.885
+    },
+    "peptide": {
+      "n": 503,
+      "min": 1.326,
+      "max": 1.371
+    },
+    "ss": {
+      "n": 4,
+      "min": 2.066,
+      "max": 2.069
+    }
+  },
+  "31_Glofitamab.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 13687,
+    "chains": 5,
+    "heavy_checked": 13687,
+    "conect": 22,
+    "gaps": 0,
+    "chiral_centers": 1821,
+    "errors": 118,
+    "review": 3,
+    "by_kind": {
+      "unassigned_close": 3,
+      "intra_length": 118
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1793,
+    "intra": {
+      "n": 12243,
+      "min": 1.193,
+      "max": 3.772,
+      "max_deviation": 2.323
+    },
+    "peptide": {
+      "n": 1788,
+      "min": 1.317,
+      "max": 1.413
+    },
+    "ss": {
+      "n": 22,
+      "min": 2.065,
+      "max": 2.071
+    }
+  },
+  "32_Zanidatamab.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 8797,
+    "chains": 3,
+    "heavy_checked": 8797,
+    "conect": 13,
+    "gaps": 0,
+    "chiral_centers": 1160,
+    "errors": 82,
+    "review": 6,
+    "by_kind": {
+      "unassigned_close": 6,
+      "chirality": 1,
+      "intra_length": 81
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1145,
+    "intra": {
+      "n": 7886,
+      "min": 1.194,
+      "max": 3.76,
+      "max_deviation": 2.311
+    },
+    "peptide": {
+      "n": 1142,
+      "min": 1.324,
+      "max": 1.376
+    },
+    "ss": {
+      "n": 13,
+      "min": 2.066,
+      "max": 2.075
+    }
+  },
+  "32_Zanidatamab_8FFJ.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 17582,
+    "chains": 4,
+    "heavy_checked": 8968,
+    "conect": 30,
+    "gaps": 1,
+    "chiral_centers": 1187,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 8614,
+    "zero_occupancy": 0,
+    "standard_residues": 1170,
+    "intra": {
+      "n": 8018,
+      "min": 1.213,
+      "max": 1.876,
+      "max_deviation": 0.099
+    },
+    "peptide": {
+      "n": 1165,
+      "min": 1.323,
+      "max": 1.396
+    },
+    "ss": {
+      "n": 30,
+      "min": 2.016,
+      "max": 2.134
+    }
+  },
+  "33_Etanercept.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 7158,
+    "chains": 2,
+    "heavy_checked": 7158,
+    "conect": 29,
+    "gaps": 0,
+    "chiral_centers": 986,
+    "errors": 99,
+    "review": 10,
+    "by_kind": {
+      "unassigned_close": 10,
+      "chirality": 1,
+      "intra_length": 98
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 934,
+    "intra": {
+      "n": 6424,
+      "min": 1.196,
+      "max": 3.901,
+      "max_deviation": 2.452
+    },
+    "peptide": {
+      "n": 932,
+      "min": 1.322,
+      "max": 1.431
+    },
+    "ss": {
+      "n": 29,
+      "min": 2.062,
+      "max": 2.069
+    }
+  },
+  "34_Aflibercept.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 6810,
+    "chains": 2,
+    "heavy_checked": 6810,
+    "conect": 10,
+    "gaps": 0,
+    "chiral_centers": 932,
+    "errors": 72,
+    "review": 7,
+    "by_kind": {
+      "unassigned_close": 7,
+      "intra_length": 72
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 860,
+    "intra": {
+      "n": 6118,
+      "min": 1.194,
+      "max": 3.886,
+      "max_deviation": 2.437
+    },
+    "peptide": {
+      "n": 858,
+      "min": 1.314,
+      "max": 1.419
+    },
+    "ss": {
+      "n": 10,
+      "min": 2.048,
+      "max": 2.069
+    }
+  },
+  "35_Luspatercept.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 5338,
+    "chains": 2,
+    "heavy_checked": 5338,
+    "conect": 16,
+    "gaps": 0,
+    "chiral_centers": 688,
+    "errors": 56,
+    "review": 5,
+    "by_kind": {
+      "unassigned_close": 5,
+      "intra_length": 56
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 670,
+    "intra": {
+      "n": 4822,
+      "min": 1.202,
+      "max": 3.866,
+      "max_deviation": 2.417
+    },
+    "peptide": {
+      "n": 668,
+      "min": 1.32,
+      "max": 1.373
+    },
+    "ss": {
+      "n": 16,
+      "min": 2.052,
+      "max": 2.07
+    }
+  },
+  "36_Branched-Ub_7NBB_bio1.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 3057,
+    "chains": 16,
+    "heavy_checked": 3057,
+    "conect": 3,
+    "gaps": 0,
+    "chiral_centers": 371,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 342,
+    "intra": {
+      "n": 2397,
+      "min": 1.223,
+      "max": 1.82,
+      "max_deviation": 0.056
+    },
+    "peptide": {
+      "n": 344,
+      "min": 1.305,
+      "max": 1.345
+    },
+    "ss": {
+      "n": 1,
+      "min": 2.055,
+      "max": 2.055
+    }
+  },
+  "37_Benenodin_5TJ1.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 282,
+    "chains": 1,
+    "heavy_checked": 141,
+    "conect": 1,
+    "gaps": 0,
+    "chiral_centers": 18,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 141,
+    "zero_occupancy": 0,
+    "standard_residues": 19,
+    "intra": {
+      "n": 125,
+      "min": 1.228,
+      "max": 1.81,
+      "max_deviation": 0.02
+    },
+    "peptide": {
+      "n": 18,
+      "min": 1.334,
+      "max": 1.336
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "37_Benenodin_6B5W.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 282,
+    "chains": 1,
+    "heavy_checked": 141,
+    "conect": 1,
+    "gaps": 0,
+    "chiral_centers": 18,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 141,
+    "zero_occupancy": 0,
+    "standard_residues": 19,
+    "intra": {
+      "n": 125,
+      "min": 1.228,
+      "max": 1.811,
+      "max_deviation": 0.021
+    },
+    "peptide": {
+      "n": 18,
+      "min": 1.334,
+      "max": 1.336
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "38_TfR1-Bicycle.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 5158,
+    "chains": 3,
+    "heavy_checked": 5158,
+    "conect": 46,
+    "gaps": 0,
+    "chiral_centers": 673,
+    "errors": 0,
+    "review": 2,
+    "by_kind": {
+      "unassigned_ss": 2
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 650,
+    "intra": {
+      "n": 4574,
+      "min": 1.205,
+      "max": 1.82,
+      "max_deviation": 0.064
+    },
+    "peptide": {
+      "n": 648,
+      "min": 1.318,
+      "max": 1.358
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "38_TfR1-Bicycle_9GH7.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 5290,
+    "chains": 4,
+    "heavy_checked": 5290,
+    "conect": 16,
+    "gaps": 0,
+    "chiral_centers": 673,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 650,
+    "metal_contacts": 7,
+    "intra": {
+      "n": 4574,
+      "min": 1.205,
+      "max": 1.82,
+      "max_deviation": 0.064
+    },
+    "peptide": {
+      "n": 648,
+      "min": 1.318,
+      "max": 1.358
+    },
+    "ss": {
+      "n": 2,
+      "min": 2.087,
+      "max": 2.119
+    }
+  },
+  "39_IgM_7K0C.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 22540,
+    "chains": 13,
+    "heavy_checked": 22540,
+    "conect": 38,
+    "gaps": 7,
+    "chiral_centers": 3203,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 2898,
+    "intra": {
+      "n": 20183,
+      "min": 1.183,
+      "max": 1.847,
+      "max_deviation": 0.1
+    },
+    "peptide": {
+      "n": 2879,
+      "min": 1.231,
+      "max": 1.482
+    },
+    "ss": {
+      "n": 36,
+      "min": 2.006,
+      "max": 2.062
+    }
+  },
+  "40_Fc6-C1q.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 39938,
+    "chains": 30,
+    "heavy_checked": 39614,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 5206,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 324,
+    "standard_residues": 5032,
+    "intra": {
+      "n": 35644,
+      "min": 1.209,
+      "max": 1.835,
+      "max_deviation": 0.071
+    },
+    "peptide": {
+      "n": 5002,
+      "min": 1.328,
+      "max": 1.332
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "41_Ferritin_6GSR_bio1.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 45308,
+    "chains": 26,
+    "heavy_checked": 45308,
+    "conect": 0,
+    "gaps": 2,
+    "chiral_centers": 5802,
+    "errors": 6,
+    "review": 19,
+    "by_kind": {
+      "short_heavy": 6,
+      "unassigned_close": 17,
+      "unassigned_ss": 2
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 5394,
+    "intra": {
+      "n": 41085,
+      "min": 1.216,
+      "max": 1.817,
+      "max_deviation": 0.061
+    },
+    "peptide": {
+      "n": 5414,
+      "min": 1.315,
+      "max": 1.349
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "42_AAV2_1LP3_bio1_part01.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 87192,
+    "chains": 21,
+    "heavy_checked": 87192,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 11466,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 10899,
+    "intra": {
+      "n": 78897,
+      "min": 1.185,
+      "max": 1.929,
+      "max_deviation": 0.137
+    },
+    "peptide": {
+      "n": 10878,
+      "min": 1.298,
+      "max": 1.37
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "42_AAV2_1LP3_bio1_part02.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 87192,
+    "chains": 21,
+    "heavy_checked": 87192,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 11466,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 10899,
+    "intra": {
+      "n": 78897,
+      "min": 1.185,
+      "max": 1.929,
+      "max_deviation": 0.137
+    },
+    "peptide": {
+      "n": 10878,
+      "min": 1.298,
+      "max": 1.37
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "42_AAV2_1LP3_bio1_part03.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 74736,
+    "chains": 18,
+    "heavy_checked": 74736,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 9828,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 9342,
+    "intra": {
+      "n": 67626,
+      "min": 1.185,
+      "max": 1.929,
+      "max_deviation": 0.137
+    },
+    "peptide": {
+      "n": 9324,
+      "min": 1.298,
+      "max": 1.37
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "43_Nucleosome.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 54304,
+    "chains": 37,
+    "heavy_checked": 54304,
+    "conect": 1,
+    "gaps": 24,
+    "chiral_centers": 3444,
+    "errors": 5,
+    "review": 5,
+    "by_kind": {
+      "unassigned_close": 5,
+      "peptide_length": 4,
+      "excess_degree": 1
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 3252,
+    "intra": {
+      "n": 22965,
+      "min": 1.194,
+      "max": 1.93,
+      "max_deviation": 0.12
+    },
+    "peptide": {
+      "n": 3195,
+      "min": 1.306,
+      "max": 5.58
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "43_Nucleosome_1ZBB_bio1.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 53702,
+    "chains": 36,
+    "heavy_checked": 53702,
+    "conect": 0,
+    "gaps": 24,
+    "chiral_centers": 3360,
+    "errors": 16,
+    "review": 36,
+    "by_kind": {
+      "short_heavy": 12,
+      "unassigned_close": 36,
+      "peptide_length": 4
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 3176,
+    "intra": {
+      "n": 22432,
+      "min": 1.194,
+      "max": 1.93,
+      "max_deviation": 0.12
+    },
+    "peptide": {
+      "n": 3120,
+      "min": 1.306,
+      "max": 5.58
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "43_Nucleosome_6JMA.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 14060,
+    "chains": 12,
+    "heavy_checked": 14060,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 1245,
+    "errors": 0,
+    "review": 5,
+    "by_kind": {
+      "unassigned_close": 5
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1170,
+    "intra": {
+      "n": 8356,
+      "min": 1.156,
+      "max": 1.933,
+      "max_deviation": 0.123
+    },
+    "peptide": {
+      "n": 1160,
+      "min": 1.271,
+      "max": 1.441
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "44_Collagen.pdb": {
+    "representation": "trace",
+    "archive": false,
+    "atoms": 6271,
+    "chains": 7,
+    "heavy_checked": 0,
+    "conect": 4,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 3,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "44_Collagen_3HR2.pdb": {
+    "representation": "trace",
+    "archive": true,
+    "atoms": 3134,
+    "chains": 3,
+    "heavy_checked": 0,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "45_MZ1.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 9746,
+    "chains": 7,
+    "heavy_checked": 9746,
+    "conect": 0,
+    "gaps": 17,
+    "chiral_centers": 1288,
+    "errors": 0,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1208,
+    "intra": {
+      "n": 8678,
+      "min": 1.218,
+      "max": 1.817,
+      "max_deviation": 0.051
+    },
+    "peptide": {
+      "n": 1185,
+      "min": 1.306,
+      "max": 1.357
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "45_MZ1_5T35_bio1.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 3730,
+    "chains": 9,
+    "heavy_checked": 3730,
+    "conect": 0,
+    "gaps": 1,
+    "chiral_centers": 478,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 451,
+    "intra": {
+      "n": 3242,
+      "min": 1.218,
+      "max": 1.817,
+      "max_deviation": 0.048
+    },
+    "peptide": {
+      "n": 446,
+      "min": 1.32,
+      "max": 1.356
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "46_Abraxane.pdb": {
+    "representation": "beads",
+    "archive": false,
+    "atoms": 5386,
+    "chains": 12,
+    "heavy_checked": 0,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 5386,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "46_Abraxane_albumin.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 4599,
+    "chains": 1,
+    "heavy_checked": 4599,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 603,
+    "errors": 0,
+    "review": 17,
+    "by_kind": {
+      "unassigned_ss": 17
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 578,
+    "intra": {
+      "n": 4111,
+      "min": 1.194,
+      "max": 1.925,
+      "max_deviation": 0.115
+    },
+    "peptide": {
+      "n": 577,
+      "min": 1.309,
+      "max": 1.362
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "46_Abraxane_paclitaxel.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 62,
+    "chains": 1,
+    "heavy_checked": 62,
+    "conect": 68,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part01.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 87538,
+    "chains": 56,
+    "heavy_checked": 87538,
+    "conect": 0,
+    "gaps": 19,
+    "chiral_centers": 11443,
+    "errors": 0,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 11091,
+    "intra": {
+      "n": 77805,
+      "min": 1.204,
+      "max": 1.818,
+      "max_deviation": 0.145
+    },
+    "peptide": {
+      "n": 11044,
+      "min": 1.278,
+      "max": 1.376
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part02.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 86794,
+    "chains": 60,
+    "heavy_checked": 86794,
+    "conect": 0,
+    "gaps": 24,
+    "chiral_centers": 11316,
+    "errors": 0,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 10971,
+    "intra": {
+      "n": 77066,
+      "min": 1.206,
+      "max": 1.83,
+      "max_deviation": 0.092
+    },
+    "peptide": {
+      "n": 10918,
+      "min": 1.268,
+      "max": 1.381
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part03.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 89945,
+    "chains": 56,
+    "heavy_checked": 89945,
+    "conect": 0,
+    "gaps": 18,
+    "chiral_centers": 11774,
+    "errors": 0,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 11390,
+    "intra": {
+      "n": 79964,
+      "min": 1.205,
+      "max": 1.831,
+      "max_deviation": 0.082
+    },
+    "peptide": {
+      "n": 11343,
+      "min": 1.273,
+      "max": 1.376
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part04.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 84809,
+    "chains": 62,
+    "heavy_checked": 84809,
+    "conect": 0,
+    "gaps": 14,
+    "chiral_centers": 11051,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 10697,
+    "intra": {
+      "n": 75356,
+      "min": 1.206,
+      "max": 1.817,
+      "max_deviation": 0.083
+    },
+    "peptide": {
+      "n": 10654,
+      "min": 1.292,
+      "max": 1.377
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part05.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 80591,
+    "chains": 62,
+    "heavy_checked": 80591,
+    "conect": 0,
+    "gaps": 9,
+    "chiral_centers": 10500,
+    "errors": 0,
+    "review": 2,
+    "by_kind": {
+      "unassigned_close": 2
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 10145,
+    "intra": {
+      "n": 71460,
+      "min": 1.208,
+      "max": 1.83,
+      "max_deviation": 0.095
+    },
+    "peptide": {
+      "n": 10107,
+      "min": 1.245,
+      "max": 1.375
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part06.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 86888,
+    "chains": 56,
+    "heavy_checked": 86888,
+    "conect": 0,
+    "gaps": 14,
+    "chiral_centers": 11386,
+    "errors": 0,
+    "review": 2,
+    "by_kind": {
+      "unassigned_close": 2
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 11015,
+    "intra": {
+      "n": 77199,
+      "min": 1.207,
+      "max": 1.831,
+      "max_deviation": 0.123
+    },
+    "peptide": {
+      "n": 10973,
+      "min": 1.272,
+      "max": 1.379
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part07.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 81121,
+    "chains": 62,
+    "heavy_checked": 81121,
+    "conect": 0,
+    "gaps": 13,
+    "chiral_centers": 10687,
+    "errors": 0,
+    "review": 2,
+    "by_kind": {
+      "unassigned_close": 2
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 10327,
+    "intra": {
+      "n": 71899,
+      "min": 1.207,
+      "max": 1.83,
+      "max_deviation": 0.086
+    },
+    "peptide": {
+      "n": 10286,
+      "min": 1.272,
+      "max": 1.378
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part08.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 87777,
+    "chains": 62,
+    "heavy_checked": 87777,
+    "conect": 0,
+    "gaps": 16,
+    "chiral_centers": 11523,
+    "errors": 0,
+    "review": 2,
+    "by_kind": {
+      "unassigned_close": 2
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 11132,
+    "intra": {
+      "n": 77957,
+      "min": 1.206,
+      "max": 1.831,
+      "max_deviation": 0.088
+    },
+    "peptide": {
+      "n": 11086,
+      "min": 1.264,
+      "max": 1.379
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part09.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 87799,
+    "chains": 62,
+    "heavy_checked": 87799,
+    "conect": 0,
+    "gaps": 13,
+    "chiral_centers": 11513,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 11149,
+    "intra": {
+      "n": 77913,
+      "min": 1.204,
+      "max": 1.813,
+      "max_deviation": 0.08
+    },
+    "peptide": {
+      "n": 11108,
+      "min": 1.261,
+      "max": 1.379
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part10.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 84569,
+    "chains": 62,
+    "heavy_checked": 84569,
+    "conect": 0,
+    "gaps": 18,
+    "chiral_centers": 11057,
+    "errors": 0,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 10732,
+    "intra": {
+      "n": 75131,
+      "min": 1.21,
+      "max": 1.831,
+      "max_deviation": 0.083
+    },
+    "peptide": {
+      "n": 10686,
+      "min": 1.233,
+      "max": 1.377
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part11.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 87409,
+    "chains": 62,
+    "heavy_checked": 87409,
+    "conect": 0,
+    "gaps": 17,
+    "chiral_centers": 11454,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 11091,
+    "intra": {
+      "n": 77426,
+      "min": 1.205,
+      "max": 1.815,
+      "max_deviation": 0.087
+    },
+    "peptide": {
+      "n": 11045,
+      "min": 1.269,
+      "max": 1.377
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part12.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 88497,
+    "chains": 60,
+    "heavy_checked": 88497,
+    "conect": 0,
+    "gaps": 11,
+    "chiral_centers": 11607,
+    "errors": 0,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 11238,
+    "intra": {
+      "n": 78496,
+      "min": 1.204,
+      "max": 1.817,
+      "max_deviation": 0.081
+    },
+    "peptide": {
+      "n": 11200,
+      "min": 1.266,
+      "max": 1.378
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part13.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 86275,
+    "chains": 62,
+    "heavy_checked": 86275,
+    "conect": 0,
+    "gaps": 15,
+    "chiral_centers": 11246,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 10930,
+    "intra": {
+      "n": 76542,
+      "min": 1.208,
+      "max": 1.817,
+      "max_deviation": 0.082
+    },
+    "peptide": {
+      "n": 10887,
+      "min": 1.276,
+      "max": 1.378
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part14.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 84241,
+    "chains": 62,
+    "heavy_checked": 84241,
+    "conect": 0,
+    "gaps": 10,
+    "chiral_centers": 11002,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 10658,
+    "intra": {
+      "n": 74692,
+      "min": 1.206,
+      "max": 1.818,
+      "max_deviation": 0.084
+    },
+    "peptide": {
+      "n": 10618,
+      "min": 1.272,
+      "max": 1.378
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part15.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 86011,
+    "chains": 62,
+    "heavy_checked": 86011,
+    "conect": 0,
+    "gaps": 11,
+    "chiral_centers": 11248,
+    "errors": 0,
+    "review": 3,
+    "by_kind": {
+      "unassigned_close": 3
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 10889,
+    "intra": {
+      "n": 76210,
+      "min": 1.202,
+      "max": 1.815,
+      "max_deviation": 0.08
+    },
+    "peptide": {
+      "n": 10850,
+      "min": 1.274,
+      "max": 1.379
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "47_Microtubule_6U42_bio1_part16.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 68283,
+    "chains": 53,
+    "heavy_checked": 68283,
+    "conect": 0,
+    "gaps": 18,
+    "chiral_centers": 8874,
+    "errors": 0,
+    "review": 3,
+    "by_kind": {
+      "unassigned_close": 3
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 8599,
+    "intra": {
+      "n": 60589,
+      "min": 1.201,
+      "max": 1.815,
+      "max_deviation": 0.083
+    },
+    "peptide": {
+      "n": 8558,
+      "min": 1.276,
+      "max": 1.374
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "48_Ex3_9IP8.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 5610,
+    "chains": 3,
+    "heavy_checked": 5610,
+    "conect": 0,
+    "gaps": 9,
+    "chiral_centers": 1038,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1143,
+    "intra": {
+      "n": 4467,
+      "min": 1.223,
+      "max": 1.547,
+      "max_deviation": 0.046
+    },
+    "peptide": {
+      "n": 1131,
+      "min": 1.315,
+      "max": 1.34
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "48_Ex3_9IP9.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 5610,
+    "chains": 3,
+    "heavy_checked": 5610,
+    "conect": 0,
+    "gaps": 9,
+    "chiral_centers": 1038,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1143,
+    "intra": {
+      "n": 4467,
+      "min": 1.212,
+      "max": 1.547,
+      "max_deviation": 0.033
+    },
+    "peptide": {
+      "n": 1131,
+      "min": 1.275,
+      "max": 1.347
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "48_Ex3_9IPA.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 5610,
+    "chains": 3,
+    "heavy_checked": 5610,
+    "conect": 0,
+    "gaps": 9,
+    "chiral_centers": 1038,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1143,
+    "intra": {
+      "n": 4467,
+      "min": 1.214,
+      "max": 1.547,
+      "max_deviation": 0.04
+    },
+    "peptide": {
+      "n": 1131,
+      "min": 1.258,
+      "max": 1.345
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "48_Ex3_9IPC.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 5758,
+    "chains": 3,
+    "heavy_checked": 5758,
+    "conect": 0,
+    "gaps": 6,
+    "chiral_centers": 1066,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1172,
+    "intra": {
+      "n": 4585,
+      "min": 1.227,
+      "max": 1.547,
+      "max_deviation": 0.026
+    },
+    "peptide": {
+      "n": 1165,
+      "min": 1.316,
+      "max": 1.341
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "48_Ex3_9IPD.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 5753,
+    "chains": 3,
+    "heavy_checked": 5753,
+    "conect": 0,
+    "gaps": 6,
+    "chiral_centers": 1065,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1172,
+    "intra": {
+      "n": 4581,
+      "min": 1.221,
+      "max": 1.548,
+      "max_deviation": 0.046
+    },
+    "peptide": {
+      "n": 1163,
+      "min": 1.309,
+      "max": 1.343
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "48_Ex3_9IPE.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 5753,
+    "chains": 3,
+    "heavy_checked": 5753,
+    "conect": 0,
+    "gaps": 6,
+    "chiral_centers": 1065,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1172,
+    "intra": {
+      "n": 4581,
+      "min": 1.226,
+      "max": 1.547,
+      "max_deviation": 0.039
+    },
+    "peptide": {
+      "n": 1163,
+      "min": 1.315,
+      "max": 1.339
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "49_Tarlatamab.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 7411,
+    "chains": 1,
+    "heavy_checked": 7411,
+    "conect": 13,
+    "gaps": 0,
+    "chiral_centers": 952,
+    "errors": 85,
+    "review": 7,
+    "by_kind": {
+      "unassigned_close": 7,
+      "intra_length": 85
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 982,
+    "intra": {
+      "n": 6627,
+      "min": 1.2,
+      "max": 3.941,
+      "max_deviation": 2.492
+    },
+    "peptide": {
+      "n": 981,
+      "min": 1.32,
+      "max": 1.387
+    },
+    "ss": {
+      "n": 13,
+      "min": 2.056,
+      "max": 2.07
+    }
+  },
+  "50_Tebentafusp.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 5365,
+    "chains": 2,
+    "heavy_checked": 5365,
+    "conect": 7,
+    "gaps": 0,
+    "chiral_centers": 695,
+    "errors": 61,
+    "review": 3,
+    "by_kind": {
+      "unassigned_close": 3,
+      "chirality": 1,
+      "intra_length": 60
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 695,
+    "intra": {
+      "n": 4797,
+      "min": 1.199,
+      "max": 3.852,
+      "max_deviation": 2.403
+    },
+    "peptide": {
+      "n": 693,
+      "min": 1.323,
+      "max": 1.381
+    },
+    "ss": {
+      "n": 7,
+      "min": 2.067,
+      "max": 2.071
+    }
+  },
+  "51_Amivantamab.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 10271,
+    "chains": 4,
+    "heavy_checked": 10271,
+    "conect": 16,
+    "gaps": 0,
+    "chiral_centers": 1382,
+    "errors": 108,
+    "review": 7,
+    "by_kind": {
+      "unassigned_close": 7,
+      "intra_length": 108
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1332,
+    "intra": {
+      "n": 9201,
+      "min": 1.192,
+      "max": 3.767,
+      "max_deviation": 2.318
+    },
+    "peptide": {
+      "n": 1328,
+      "min": 1.308,
+      "max": 1.387
+    },
+    "ss": {
+      "n": 16,
+      "min": 2.063,
+      "max": 2.071
+    }
+  },
+  "52_Faricimab.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 10316,
+    "chains": 4,
+    "heavy_checked": 10316,
+    "conect": 17,
+    "gaps": 0,
+    "chiral_centers": 1378,
+    "errors": 98,
+    "review": 4,
+    "by_kind": {
+      "unassigned_close": 4,
+      "intra_length": 98
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1343,
+    "intra": {
+      "n": 9253,
+      "min": 1.194,
+      "max": 3.832,
+      "max_deviation": 2.383
+    },
+    "peptide": {
+      "n": 1339,
+      "min": 1.323,
+      "max": 1.42
+    },
+    "ss": {
+      "n": 17,
+      "min": 2.065,
+      "max": 2.073
+    }
+  },
+  "53_Ozoralizumab_21TV.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 6549,
+    "chains": 5,
+    "heavy_checked": 6549,
+    "conect": 0,
+    "gaps": 6,
+    "chiral_centers": 1245,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1326,
+    "intra": {
+      "n": 5223,
+      "min": 1.191,
+      "max": 1.556,
+      "max_deviation": 0.056
+    },
+    "peptide": {
+      "n": 1315,
+      "min": 1.313,
+      "max": 1.36
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "54_Caplacizumab.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 1960,
+    "chains": 1,
+    "heavy_checked": 1960,
+    "conect": 2,
+    "gaps": 0,
+    "chiral_centers": 249,
+    "errors": 24,
+    "review": 0,
+    "by_kind": {
+      "intra_length": 24
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 259,
+    "intra": {
+      "n": 1741,
+      "min": 1.213,
+      "max": 2.152,
+      "max_deviation": 0.703
+    },
+    "peptide": {
+      "n": 258,
+      "min": 1.326,
+      "max": 1.335
+    },
+    "ss": {
+      "n": 2,
+      "min": 2.067,
+      "max": 2.068
+    }
+  },
+  "55_Rilonacept.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 14174,
+    "chains": 2,
+    "heavy_checked": 14174,
+    "conect": 26,
+    "gaps": 0,
+    "chiral_centers": 1904,
+    "errors": 134,
+    "review": 8,
+    "by_kind": {
+      "unassigned_close": 8,
+      "chirality": 1,
+      "intra_length": 133
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1760,
+    "intra": {
+      "n": 12794,
+      "min": 1.191,
+      "max": 3.806,
+      "max_deviation": 2.357
+    },
+    "peptide": {
+      "n": 1758,
+      "min": 1.32,
+      "max": 1.385
+    },
+    "ss": {
+      "n": 26,
+      "min": 2.065,
+      "max": 2.071
+    }
+  },
+  "56_Abatacept.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 5552,
+    "chains": 2,
+    "heavy_checked": 5552,
+    "conect": 9,
+    "gaps": 0,
+    "chiral_centers": 750,
+    "errors": 60,
+    "review": 4,
+    "by_kind": {
+      "unassigned_close": 4,
+      "intra_length": 60
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 716,
+    "intra": {
+      "n": 4978,
+      "min": 1.202,
+      "max": 3.785,
+      "max_deviation": 2.336
+    },
+    "peptide": {
+      "n": 714,
+      "min": 1.319,
+      "max": 1.384
+    },
+    "ss": {
+      "n": 9,
+      "min": 2.059,
+      "max": 2.07
+    }
+  },
+  "57_Asfotase.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 11338,
+    "chains": 2,
+    "heavy_checked": 11338,
+    "conect": 10,
+    "gaps": 0,
+    "chiral_centers": 1488,
+    "errors": 71,
+    "review": 3,
+    "by_kind": {
+      "unassigned_close": 3,
+      "intra_length": 71
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1452,
+    "intra": {
+      "n": 10166,
+      "min": 1.194,
+      "max": 3.84,
+      "max_deviation": 2.391
+    },
+    "peptide": {
+      "n": 1450,
+      "min": 1.313,
+      "max": 1.383
+    },
+    "ss": {
+      "n": 10,
+      "min": 2.067,
+      "max": 2.072
+    }
+  },
+  "58_Vutrisiran.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 1082,
+    "chains": 3,
+    "heavy_checked": 1082,
+    "conect": 162,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "58_Vutrisiran_ASGPR.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 2162,
+    "chains": 4,
+    "heavy_checked": 2162,
+    "conect": 162,
+    "gaps": 0,
+    "chiral_centers": 124,
+    "errors": 0,
+    "review": 5,
+    "by_kind": {
+      "unassigned_close": 2,
+      "unassigned_ss": 3
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 129,
+    "intra": {
+      "n": 992,
+      "min": 1.215,
+      "max": 1.817,
+      "max_deviation": 0.051
+    },
+    "peptide": {
+      "n": 128,
+      "min": 1.313,
+      "max": 1.365
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "59_Nedosiran.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 1388,
+    "chains": 6,
+    "heavy_checked": 1388,
+    "conect": 156,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 3,
+    "by_kind": {
+      "unassigned_close": 3
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "60_Givosiran.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 1078,
+    "chains": 3,
+    "heavy_checked": 1078,
+    "conect": 155,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "60_Givosiran_ASGPR.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 2158,
+    "chains": 4,
+    "heavy_checked": 2158,
+    "conect": 155,
+    "gaps": 0,
+    "chiral_centers": 124,
+    "errors": 0,
+    "review": 6,
+    "by_kind": {
+      "unassigned_close": 3,
+      "unassigned_ss": 3
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 129,
+    "intra": {
+      "n": 992,
+      "min": 1.215,
+      "max": 1.817,
+      "max_deviation": 0.051
+    },
+    "peptide": {
+      "n": 128,
+      "min": 1.313,
+      "max": 1.366
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "61_Patisiran.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 890,
+    "chains": 2,
+    "heavy_checked": 890,
+    "conect": 11,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "62_Ago2_4W5O.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 7491,
+    "chains": 3,
+    "heavy_checked": 7491,
+    "conect": 18,
+    "gaps": 5,
+    "chiral_centers": 855,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 801,
+    "metal_contacts": 18,
+    "intra": {
+      "n": 5775,
+      "min": 1.216,
+      "max": 1.843,
+      "max_deviation": 0.059
+    },
+    "peptide": {
+      "n": 795,
+      "min": 1.318,
+      "max": 1.357
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "63_Nusinersen.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 457,
+    "chains": 1,
+    "heavy_checked": 457,
+    "conect": 72,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "64_Eteplirsen.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 693,
+    "chains": 1,
+    "heavy_checked": 693,
+    "conect": 769,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 7,
+    "by_kind": {
+      "unassigned_close": 7
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "65_Eplontersen.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 562,
+    "chains": 2,
+    "heavy_checked": 562,
+    "conect": 147,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "66_Avacincaptad.pdb": {
+    "representation": "hybrid",
+    "archive": false,
+    "atoms": 1751,
+    "chains": 3,
+    "heavy_checked": 841,
+    "conect": 927,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1
+    },
+    "beads": 910,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "67_circRNA.pdb": {
+    "representation": "trace",
+    "archive": false,
+    "atoms": 65,
+    "chains": 1,
+    "heavy_checked": 0,
+    "conect": 65,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "67_circRNA_7SLQ.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 5451,
+    "chains": 3,
+    "heavy_checked": 5451,
+    "conect": 1,
+    "gaps": 4,
+    "chiral_centers": 582,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 558,
+    "intra": {
+      "n": 3876,
+      "min": 1.21,
+      "max": 1.811,
+      "max_deviation": 0.069
+    },
+    "peptide": {
+      "n": 552,
+      "min": 1.294,
+      "max": 1.38
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "68_Cyclosporin_1MF8.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 5522,
+    "chains": 4,
+    "heavy_checked": 5453,
+    "conect": 36,
+    "gaps": 0,
+    "chiral_centers": 695,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 69,
+    "standard_residues": 682,
+    "metal_contacts": 25,
+    "intra": {
+      "n": 4818,
+      "min": 1.203,
+      "max": 1.836,
+      "max_deviation": 0.09
+    },
+    "peptide": {
+      "n": 677,
+      "min": 1.301,
+      "max": 1.364
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "69_Etelcalcetide_7M3G.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 13298,
+    "chains": 9,
+    "heavy_checked": 13298,
+    "conect": 61,
+    "gaps": 6,
+    "chiral_centers": 1757,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1627,
+    "metal_contacts": 11,
+    "intra": {
+      "n": 11600,
+      "min": 1.219,
+      "max": 1.825,
+      "max_deviation": 0.123
+    },
+    "peptide": {
+      "n": 1617,
+      "min": 1.317,
+      "max": 1.368
+    },
+    "ss": {
+      "n": 17,
+      "min": 2.021,
+      "max": 2.042
+    }
+  },
+  "70_Linaclotide.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 101,
+    "chains": 1,
+    "heavy_checked": 101,
+    "conect": 106,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "71_Lanreotide_7Q5A_bio1_part01.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 4774,
+    "chains": 62,
+    "heavy_checked": 4774,
+    "conect": 310,
+    "gaps": 0,
+    "chiral_centers": 434,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 372,
+    "intra": {
+      "n": 2604,
+      "min": 1.21,
+      "max": 1.815,
+      "max_deviation": 0.047
+    },
+    "peptide": {
+      "n": 248,
+      "min": 1.319,
+      "max": 1.332
+    },
+    "ss": {
+      "n": 62,
+      "min": 2.039,
+      "max": 2.041
+    }
+  },
+  "71_Lanreotide_7Q5A_bio1_part02.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 4774,
+    "chains": 62,
+    "heavy_checked": 4774,
+    "conect": 310,
+    "gaps": 0,
+    "chiral_centers": 434,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 372,
+    "intra": {
+      "n": 2604,
+      "min": 1.207,
+      "max": 1.814,
+      "max_deviation": 0.047
+    },
+    "peptide": {
+      "n": 248,
+      "min": 1.319,
+      "max": 1.332
+    },
+    "ss": {
+      "n": 62,
+      "min": 2.04,
+      "max": 2.041
+    }
+  },
+  "71_Lanreotide_7Q5A_bio1_part03.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 4774,
+    "chains": 62,
+    "heavy_checked": 4774,
+    "conect": 310,
+    "gaps": 0,
+    "chiral_centers": 434,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 372,
+    "intra": {
+      "n": 2604,
+      "min": 1.207,
+      "max": 1.811,
+      "max_deviation": 0.046
+    },
+    "peptide": {
+      "n": 248,
+      "min": 1.32,
+      "max": 1.328
+    },
+    "ss": {
+      "n": 62,
+      "min": 2.039,
+      "max": 2.041
+    }
+  },
+  "71_Lanreotide_7Q5A_bio1_part04.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 4774,
+    "chains": 62,
+    "heavy_checked": 4774,
+    "conect": 310,
+    "gaps": 0,
+    "chiral_centers": 434,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 372,
+    "intra": {
+      "n": 2604,
+      "min": 1.207,
+      "max": 1.814,
+      "max_deviation": 0.048
+    },
+    "peptide": {
+      "n": 248,
+      "min": 1.319,
+      "max": 1.328
+    },
+    "ss": {
+      "n": 62,
+      "min": 2.037,
+      "max": 2.041
+    }
+  },
+  "71_Lanreotide_7Q5A_bio1_part05.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 4774,
+    "chains": 62,
+    "heavy_checked": 4774,
+    "conect": 310,
+    "gaps": 0,
+    "chiral_centers": 434,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 372,
+    "intra": {
+      "n": 2604,
+      "min": 1.208,
+      "max": 1.814,
+      "max_deviation": 0.05
+    },
+    "peptide": {
+      "n": 248,
+      "min": 1.319,
+      "max": 1.326
+    },
+    "ss": {
+      "n": 62,
+      "min": 2.036,
+      "max": 2.039
+    }
+  },
+  "71_Lanreotide_7Q5A_bio1_part06.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 4774,
+    "chains": 62,
+    "heavy_checked": 4774,
+    "conect": 310,
+    "gaps": 0,
+    "chiral_centers": 434,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 372,
+    "intra": {
+      "n": 2604,
+      "min": 1.21,
+      "max": 1.806,
+      "max_deviation": 0.05
+    },
+    "peptide": {
+      "n": 248,
+      "min": 1.321,
+      "max": 1.326
+    },
+    "ss": {
+      "n": 62,
+      "min": 2.036,
+      "max": 2.038
+    }
+  },
+  "71_Lanreotide_7Q5A_bio1_part07.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 4774,
+    "chains": 62,
+    "heavy_checked": 4774,
+    "conect": 310,
+    "gaps": 0,
+    "chiral_centers": 434,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 372,
+    "intra": {
+      "n": 2604,
+      "min": 1.209,
+      "max": 1.813,
+      "max_deviation": 0.05
+    },
+    "peptide": {
+      "n": 248,
+      "min": 1.321,
+      "max": 1.331
+    },
+    "ss": {
+      "n": 62,
+      "min": 2.035,
+      "max": 2.038
+    }
+  },
+  "71_Lanreotide_7Q5A_bio1_part08.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 4774,
+    "chains": 62,
+    "heavy_checked": 4774,
+    "conect": 310,
+    "gaps": 0,
+    "chiral_centers": 434,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 372,
+    "intra": {
+      "n": 2604,
+      "min": 1.209,
+      "max": 1.813,
+      "max_deviation": 0.048
+    },
+    "peptide": {
+      "n": 248,
+      "min": 1.324,
+      "max": 1.331
+    },
+    "ss": {
+      "n": 62,
+      "min": 2.035,
+      "max": 2.036
+    }
+  },
+  "71_Lanreotide_7Q5A_bio1_part09.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 4774,
+    "chains": 62,
+    "heavy_checked": 4774,
+    "conect": 310,
+    "gaps": 0,
+    "chiral_centers": 434,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 372,
+    "intra": {
+      "n": 2604,
+      "min": 1.21,
+      "max": 1.815,
+      "max_deviation": 0.047
+    },
+    "peptide": {
+      "n": 248,
+      "min": 1.319,
+      "max": 1.331
+    },
+    "ss": {
+      "n": 62,
+      "min": 2.033,
+      "max": 2.036
+    }
+  },
+  "71_Lanreotide_7Q5A_bio1_part10.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 4774,
+    "chains": 62,
+    "heavy_checked": 4774,
+    "conect": 310,
+    "gaps": 0,
+    "chiral_centers": 434,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 372,
+    "intra": {
+      "n": 2604,
+      "min": 1.209,
+      "max": 1.831,
+      "max_deviation": 0.043
+    },
+    "peptide": {
+      "n": 248,
+      "min": 1.319,
+      "max": 1.331
+    },
+    "ss": {
+      "n": 62,
+      "min": 2.033,
+      "max": 2.04
+    }
+  },
+  "71_Lanreotide_7Q5A_bio1_part11.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 4774,
+    "chains": 62,
+    "heavy_checked": 4774,
+    "conect": 310,
+    "gaps": 0,
+    "chiral_centers": 434,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 372,
+    "intra": {
+      "n": 2604,
+      "min": 1.209,
+      "max": 1.832,
+      "max_deviation": 0.043
+    },
+    "peptide": {
+      "n": 248,
+      "min": 1.319,
+      "max": 1.326
+    },
+    "ss": {
+      "n": 62,
+      "min": 2.038,
+      "max": 2.04
+    }
+  },
+  "71_Lanreotide_7Q5A_bio1_part12.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 4774,
+    "chains": 62,
+    "heavy_checked": 4774,
+    "conect": 310,
+    "gaps": 0,
+    "chiral_centers": 434,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 372,
+    "intra": {
+      "n": 2604,
+      "min": 1.205,
+      "max": 1.831,
+      "max_deviation": 0.042
+    },
+    "peptide": {
+      "n": 248,
+      "min": 1.319,
+      "max": 1.327
+    },
+    "ss": {
+      "n": 62,
+      "min": 2.035,
+      "max": 2.04
+    }
+  },
+  "71_Lanreotide_7Q5A_bio1_part13.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 4312,
+    "chains": 56,
+    "heavy_checked": 4312,
+    "conect": 280,
+    "gaps": 0,
+    "chiral_centers": 392,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 336,
+    "intra": {
+      "n": 2352,
+      "min": 1.205,
+      "max": 1.82,
+      "max_deviation": 0.042
+    },
+    "peptide": {
+      "n": 224,
+      "min": 1.321,
+      "max": 1.327
+    },
+    "ss": {
+      "n": 56,
+      "min": 2.035,
+      "max": 2.037
+    }
+  },
+  "72_Glatiramer_sample1.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 346,
+    "chains": 1,
+    "heavy_checked": 346,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 45,
+    "errors": 2,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1,
+      "intra_length": 2
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 45,
+    "intra": {
+      "n": 301,
+      "min": 1.2,
+      "max": 1.713,
+      "max_deviation": 0.191
+    },
+    "peptide": {
+      "n": 44,
+      "min": 1.305,
+      "max": 1.363
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "72_Glatiramer_sample2.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 405,
+    "chains": 1,
+    "heavy_checked": 405,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 50,
+    "errors": 2,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1,
+      "intra_length": 2
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 50,
+    "intra": {
+      "n": 365,
+      "min": 1.209,
+      "max": 1.678,
+      "max_deviation": 0.156
+    },
+    "peptide": {
+      "n": 49,
+      "min": 1.283,
+      "max": 1.361
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "72_Glatiramer_sample3.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 438,
+    "chains": 1,
+    "heavy_checked": 438,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 55,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 55,
+    "intra": {
+      "n": 389,
+      "min": 1.199,
+      "max": 1.601,
+      "max_deviation": 0.127
+    },
+    "peptide": {
+      "n": 54,
+      "min": 1.301,
+      "max": 1.364
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "72_Glatiramer_sample4.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 425,
+    "chains": 1,
+    "heavy_checked": 425,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 60,
+    "errors": 3,
+    "review": 0,
+    "by_kind": {
+      "intra_length": 3
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 60,
+    "intra": {
+      "n": 369,
+      "min": 1.199,
+      "max": 1.673,
+      "max_deviation": 0.187
+    },
+    "peptide": {
+      "n": 59,
+      "min": 1.199,
+      "max": 1.414
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "72_Glatiramer_sample5.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 479,
+    "chains": 1,
+    "heavy_checked": 479,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 65,
+    "errors": 5,
+    "review": 1,
+    "by_kind": {
+      "unassigned_close": 1,
+      "intra_length": 5
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 65,
+    "intra": {
+      "n": 421,
+      "min": 1.212,
+      "max": 1.662,
+      "max_deviation": 0.197
+    },
+    "peptide": {
+      "n": 64,
+      "min": 1.2,
+      "max": 1.358
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "73_Enoxaparin.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 210,
+    "chains": 1,
+    "heavy_checked": 210,
+    "conect": 11,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "73_Enoxaparin_1TB6.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 6324,
+    "chains": 7,
+    "heavy_checked": 6324,
+    "conect": 35,
+    "gaps": 2,
+    "chiral_centers": 746,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 714,
+    "intra": {
+      "n": 5103,
+      "min": 1.179,
+      "max": 1.835,
+      "max_deviation": 0.082
+    },
+    "peptide": {
+      "n": 709,
+      "min": 1.316,
+      "max": 1.347
+    },
+    "ss": {
+      "n": 8,
+      "min": 2.026,
+      "max": 2.059
+    }
+  },
+  "74_Cisplatin_3LPV.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 1130,
+    "chains": 4,
+    "heavy_checked": 1130,
+    "conect": 28,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "metal_contacts": 28,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "75_Sotorasib_6OIM.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 1613,
+    "chains": 1,
+    "heavy_checked": 1613,
+    "conect": 7,
+    "gaps": 1,
+    "chiral_centers": 179,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 167,
+    "metal_contacts": 6,
+    "intra": {
+      "n": 1191,
+      "min": 1.182,
+      "max": 1.809,
+      "max_deviation": 0.054
+    },
+    "peptide": {
+      "n": 165,
+      "min": 1.3,
+      "max": 1.35
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "76_Lenalidomide_5FQD.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 23544,
+    "chains": 6,
+    "heavy_checked": 23544,
+    "conect": 8,
+    "gaps": 14,
+    "chiral_centers": 3085,
+    "errors": 8,
+    "review": 0,
+    "by_kind": {
+      "intra_length": 8
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 2915,
+    "metal_contacts": 8,
+    "intra": {
+      "n": 20778,
+      "min": 1.196,
+      "max": 1.963,
+      "max_deviation": 0.253
+    },
+    "peptide": {
+      "n": 2895,
+      "min": 1.301,
+      "max": 1.38
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "77_Doxil.pdb": {
+    "representation": "beads",
+    "archive": false,
+    "atoms": 16209,
+    "chains": 4,
+    "heavy_checked": 0,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 16209,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "77_Doxil_doxorubicin.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 39,
+    "chains": 1,
+    "heavy_checked": 39,
+    "conect": 43,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "78_Ferumoxytol.pdb": {
+    "representation": "beads",
+    "archive": false,
+    "atoms": 6562,
+    "chains": 12,
+    "heavy_checked": 0,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 0,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 6562,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "intra": {
+      "n": 0
+    },
+    "peptide": {
+      "n": 0
+    },
+    "ss": {
+      "n": 0
+    }
+  },
+  "79_Cilta-cel.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 3589,
+    "chains": 1,
+    "heavy_checked": 3589,
+    "conect": 2,
+    "gaps": 0,
+    "chiral_centers": 460,
+    "errors": 29,
+    "review": 6,
+    "by_kind": {
+      "unassigned_close": 6,
+      "chirality": 1,
+      "intra_length": 28
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 465,
+    "intra": {
+      "n": 3198,
+      "min": 1.205,
+      "max": 3.946,
+      "max_deviation": 2.497
+    },
+    "peptide": {
+      "n": 464,
+      "min": 1.321,
+      "max": 1.38
+    },
+    "ss": {
+      "n": 2,
+      "min": 2.063,
+      "max": 2.071
+    }
+  },
+  "80_Lecanemab.pdb": {
+    "representation": "atomistic",
+    "archive": false,
+    "atoms": 10366,
+    "chains": 4,
+    "heavy_checked": 10366,
+    "conect": 16,
+    "gaps": 0,
+    "chiral_centers": 1376,
+    "errors": 113,
+    "review": 9,
+    "by_kind": {
+      "unassigned_close": 9,
+      "chirality": 2,
+      "intra_length": 111
+    },
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 1346,
+    "intra": {
+      "n": 9296,
+      "min": 1.194,
+      "max": 3.772,
+      "max_deviation": 2.323
+    },
+    "peptide": {
+      "n": 1342,
+      "min": 1.317,
+      "max": 1.386
+    },
+    "ss": {
+      "n": 16,
+      "min": 2.062,
+      "max": 2.076
+    }
+  },
+  "80_Lecanemab_7Q4B.pdb": {
+    "representation": "atomistic",
+    "archive": true,
+    "atoms": 2580,
+    "chains": 10,
+    "heavy_checked": 2580,
+    "conect": 0,
+    "gaps": 0,
+    "chiral_centers": 310,
+    "errors": 0,
+    "review": 0,
+    "by_kind": {},
+    "beads": 0,
+    "hydrogen": 0,
+    "zero_occupancy": 0,
+    "standard_residues": 340,
+    "intra": {
+      "n": 2220,
+      "min": 1.221,
+      "max": 1.796,
+      "max_deviation": 0.077
+    },
+    "peptide": {
+      "n": 330,
+      "min": 1.32,
+      "max": 1.332
+    },
+    "ss": {
+      "n": 0
+    }
+  }
+}

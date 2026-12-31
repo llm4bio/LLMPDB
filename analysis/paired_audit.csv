@@ -1,0 +1,144 @@
+filename,before_errors,after_errors,before_review,after_review,before_SS,after_SS,before_gaps,after_gaps,original_flags
+01_MariTide.pdb,86,0,1,0,18,21,0,0,"{""unassigned_close"": 1, ""chirality"": 1, ""intra_length"": 85}"
+01_MariTide_scaffold.pdb,86,0,1,0,18,21,0,0,"{""unassigned_close"": 1, ""intra_length"": 86}"
+02_Semaglutide_7KI0.pdb,0,0,4,0,0,4,2,2,"{""unassigned_ss"": 4}"
+03_T-DM1.pdb,101,0,6,0,16,39,4,0,"{""unassigned_close"": 6, ""intra_length"": 101}"
+04_T-DXd.pdb,106,0,7,0,12,35,4,0,"{""unassigned_close"": 7, ""intra_length"": 106}"
+05_Pegcetacoplan.pdb,0,0,0,0,2,12,1,0,{}
+06_Mim8.pdb,106,0,3,0,16,31,0,0,"{""unassigned_close"": 3, ""chirality"": 1, ""intra_length"": 105}"
+07_BIVV001.pdb,0,0,0,0,0,0,0,0,{}
+07_BIVV001_7KWO.pdb,1,0,0,0,32,32,12,12,"{""ss_length"": 1}"
+08_SpyTag.pdb,0,0,0,0,0,0,0,0,{}
+08_SpyTag_4MLI.pdb,0,0,0,0,0,0,0,0,{}
+09_Tirzepatide_7RBT.pdb,0,0,6,0,0,4,1,1,"{""unassigned_close"": 2, ""unassigned_ss"": 4}"
+09_Tirzepatide_7RGP.pdb,0,0,6,0,0,4,3,3,"{""unassigned_close"": 2, ""unassigned_ss"": 4}"
+10_Retatrutide_8YW3.pdb,0,0,4,0,0,4,2,2,"{""unassigned_ss"": 4}"
+10_Retatrutide_8YW4.pdb,0,0,1,0,0,1,3,3,"{""unassigned_ss"": 1}"
+10_Retatrutide_8YW5.pdb,0,0,6,0,0,3,2,2,"{""unassigned_close"": 3, ""unassigned_ss"": 3}"
+11_Icodec_8RRP.pdb,0,0,0,0,3,3,0,0,{}
+12_Degludec.pdb,0,0,0,0,54,54,0,0,{}
+12_Degludec_4AJX_bio1.pdb,0,0,20,0,0,18,0,0,"{""unassigned_close"": 2, ""unassigned_ss"": 18}"
+12_Degludec_4AJZ_bio1.pdb,9,0,9,0,0,9,0,0,"{""short_heavy"": 9, ""unassigned_ss"": 9}"
+13_Dulaglutide.pdb,41,0,5,0,6,6,0,0,"{""unassigned_close"": 5, ""intra_length"": 41}"
+14_Efsitora.pdb,49,0,5,0,12,12,0,0,"{""unassigned_close"": 5, ""intra_length"": 49}"
+15_Romiplostim.pdb,39,0,3,0,6,6,0,0,"{""unassigned_close"": 3, ""intra_length"": 39}"
+16_Icotrokinra.pdb,0,0,0,0,0,0,0,0,{}
+17_Sacituzumab-Govitecan.pdb,93,0,4,0,12,24,6,0,"{""unassigned_close"": 4, ""intra_length"": 93}"
+18_Del-desiran.pdb,104,0,4,0,16,16,0,0,"{""unassigned_close"": 4, ""chirality"": 2, ""intra_length"": 102}"
+18_Del-desiran_scaffold.pdb,104,0,4,0,16,16,0,0,"{""unassigned_close"": 4, ""chirality"": 2, ""intra_length"": 102}"
+19_Inclisiran.pdb,0,0,0,0,0,0,0,0,{}
+19_Inclisiran_ASGPR.pdb,0,0,4,0,0,3,0,0,"{""unassigned_close"": 1, ""unassigned_ss"": 3}"
+20_Lu-PSMA617.pdb,0,0,19,0,0,0,1,1,"{""unassigned_close"": 19}"
+21_Certolizumab.pdb,0,0,7,0,0,7,5,0,"{""unassigned_ss"": 7}"
+22_Pegfilgrastim.pdb,17,0,3,0,2,9,1,0,"{""unassigned_close"": 3, ""intra_length"": 17}"
+23_Pegaspargase.pdb,0,0,4,0,0,4,0,0,"{""unassigned_ss"": 4}"
+24_Pegvisomant.pdb,7,0,1,0,2,5,2,0,"{""unassigned_close"": 1, ""intra_length"": 7}"
+25_Darbepoetin.pdb,5,0,1,0,2,6,0,0,"{""unassigned_close"": 1, ""intra_length"": 5}"
+26_Avalglucosidase.pdb,0,0,4,0,0,5,3,0,"{""unassigned_close"": 4}"
+27_Fc-Glycans.pdb,0,0,7,0,0,7,0,0,"{""unassigned_ss"": 7}"
+28_Emicizumab.pdb,110,0,6,0,16,16,0,0,"{""unassigned_close"": 6, ""chirality"": 1, ""intra_length"": 109}"
+29_Teclistamab.pdb,118,0,2,0,16,16,0,0,"{""unassigned_close"": 2, ""chirality"": 1, ""intra_length"": 117}"
+30_Blinatumomab.pdb,30,0,3,0,4,4,0,0,"{""unassigned_close"": 3, ""intra_length"": 30}"
+31_Glofitamab.pdb,118,0,3,0,22,22,0,0,"{""unassigned_close"": 3, ""intra_length"": 118}"
+32_Zanidatamab.pdb,82,0,6,0,13,13,0,0,"{""unassigned_close"": 6, ""chirality"": 1, ""intra_length"": 81}"
+32_Zanidatamab_8FFJ.pdb,0,0,0,0,30,30,1,1,{}
+33_Etanercept.pdb,99,0,10,0,29,29,0,0,"{""unassigned_close"": 10, ""chirality"": 1, ""intra_length"": 98}"
+34_Aflibercept.pdb,72,0,7,0,10,10,0,0,"{""unassigned_close"": 7, ""intra_length"": 72}"
+35_Luspatercept.pdb,56,0,5,0,16,16,0,0,"{""unassigned_close"": 5, ""intra_length"": 56}"
+36_Branched-Ub_7NBB_bio1.pdb,0,0,0,0,1,1,0,0,{}
+37_Benenodin_5TJ1.pdb,0,0,0,0,0,0,0,0,{}
+37_Benenodin_6B5W.pdb,0,0,0,0,0,0,0,0,{}
+38_TfR1-Bicycle.pdb,0,0,2,0,0,2,0,0,"{""unassigned_ss"": 2}"
+38_TfR1-Bicycle_9GH7.pdb,0,0,0,0,2,2,0,0,{}
+39_IgM_7K0C.pdb,0,0,0,0,36,36,7,7,{}
+40_Fc6-C1q.pdb,0,0,0,0,0,42,0,0,{}
+41_Ferritin_6GSR_bio1.pdb,6,0,19,0,0,2,2,2,"{""short_heavy"": 6, ""unassigned_close"": 17, ""unassigned_ss"": 2}"
+42_AAV2_1LP3_bio1_part01.pdb,0,0,0,0,0,0,0,0,{}
+42_AAV2_1LP3_bio1_part02.pdb,0,0,0,0,0,0,0,0,{}
+42_AAV2_1LP3_bio1_part03.pdb,0,0,0,0,0,0,0,0,{}
+43_Nucleosome.pdb,5,0,5,0,0,0,24,0,"{""unassigned_close"": 5, ""peptide_length"": 4, ""excess_degree"": 1}"
+43_Nucleosome_1ZBB_bio1.pdb,16,0,36,0,0,0,24,24,"{""short_heavy"": 12, ""unassigned_close"": 36, ""peptide_length"": 4}"
+43_Nucleosome_6JMA.pdb,0,0,5,0,0,0,0,0,"{""unassigned_close"": 5}"
+44_Collagen.pdb,0,0,0,0,0,0,0,0,{}
+44_Collagen_3HR2.pdb,0,0,0,0,0,0,0,0,{}
+45_MZ1.pdb,0,0,1,0,0,0,17,0,"{""unassigned_close"": 1}"
+45_MZ1_5T35_bio1.pdb,0,0,0,0,0,0,1,1,{}
+46_Abraxane.pdb,0,0,0,0,0,0,0,0,{}
+46_Abraxane_albumin.pdb,0,0,17,0,0,17,0,0,"{""unassigned_ss"": 17}"
+46_Abraxane_paclitaxel.pdb,0,0,0,0,0,0,0,0,{}
+47_Microtubule_6U42_bio1_part01.pdb,0,0,1,0,0,0,19,19,"{""unassigned_close"": 1}"
+47_Microtubule_6U42_bio1_part02.pdb,0,0,1,0,0,0,24,24,"{""unassigned_close"": 1}"
+47_Microtubule_6U42_bio1_part03.pdb,0,0,1,0,0,0,18,18,"{""unassigned_close"": 1}"
+47_Microtubule_6U42_bio1_part04.pdb,0,0,0,0,0,0,14,14,{}
+47_Microtubule_6U42_bio1_part05.pdb,0,0,2,0,0,0,9,9,"{""unassigned_close"": 2}"
+47_Microtubule_6U42_bio1_part06.pdb,0,0,2,0,0,0,14,14,"{""unassigned_close"": 2}"
+47_Microtubule_6U42_bio1_part07.pdb,0,0,2,0,0,0,13,13,"{""unassigned_close"": 2}"
+47_Microtubule_6U42_bio1_part08.pdb,0,0,2,0,0,0,16,16,"{""unassigned_close"": 2}"
+47_Microtubule_6U42_bio1_part09.pdb,0,0,0,0,0,0,13,13,{}
+47_Microtubule_6U42_bio1_part10.pdb,0,0,1,0,0,0,18,18,"{""unassigned_close"": 1}"
+47_Microtubule_6U42_bio1_part11.pdb,0,0,0,0,0,1,17,17,{}
+47_Microtubule_6U42_bio1_part12.pdb,0,0,1,0,0,1,11,11,"{""unassigned_close"": 1}"
+47_Microtubule_6U42_bio1_part13.pdb,0,0,0,0,0,1,15,15,{}
+47_Microtubule_6U42_bio1_part14.pdb,0,0,0,0,0,0,10,10,{}
+47_Microtubule_6U42_bio1_part15.pdb,0,0,3,0,0,0,11,11,"{""unassigned_close"": 3}"
+47_Microtubule_6U42_bio1_part16.pdb,0,0,3,0,0,0,18,18,"{""unassigned_close"": 3}"
+48_Ex3_9IP8.pdb,0,0,0,0,0,0,9,9,{}
+48_Ex3_9IP9.pdb,0,0,0,0,0,0,9,9,{}
+48_Ex3_9IPA.pdb,0,0,0,0,0,0,9,9,{}
+48_Ex3_9IPC.pdb,0,0,0,0,0,0,6,6,{}
+48_Ex3_9IPD.pdb,0,0,0,0,0,0,6,6,{}
+48_Ex3_9IPE.pdb,0,0,0,0,0,0,6,6,{}
+49_Tarlatamab.pdb,85,0,7,0,13,13,0,0,"{""unassigned_close"": 7, ""intra_length"": 85}"
+50_Tebentafusp.pdb,61,0,3,0,7,7,0,0,"{""unassigned_close"": 3, ""chirality"": 1, ""intra_length"": 60}"
+51_Amivantamab.pdb,108,0,7,0,16,16,0,0,"{""unassigned_close"": 7, ""intra_length"": 108}"
+52_Faricimab.pdb,98,0,4,0,17,17,0,0,"{""unassigned_close"": 4, ""intra_length"": 98}"
+53_Ozoralizumab_21TV.pdb,0,0,0,0,0,0,6,6,{}
+54_Caplacizumab.pdb,24,0,0,0,2,2,0,0,"{""intra_length"": 24}"
+55_Rilonacept.pdb,134,0,8,0,26,26,0,0,"{""unassigned_close"": 8, ""chirality"": 1, ""intra_length"": 133}"
+56_Abatacept.pdb,60,0,4,0,9,9,0,0,"{""unassigned_close"": 4, ""intra_length"": 60}"
+57_Asfotase.pdb,71,0,3,0,10,10,0,0,"{""unassigned_close"": 3, ""intra_length"": 71}"
+58_Vutrisiran.pdb,0,0,1,0,0,0,0,0,"{""unassigned_close"": 1}"
+58_Vutrisiran_ASGPR.pdb,0,0,5,0,0,3,0,0,"{""unassigned_close"": 2, ""unassigned_ss"": 3}"
+59_Nedosiran.pdb,0,0,3,0,0,0,0,0,"{""unassigned_close"": 3}"
+60_Givosiran.pdb,0,0,1,0,0,0,0,0,"{""unassigned_close"": 1}"
+60_Givosiran_ASGPR.pdb,0,0,6,0,0,3,0,0,"{""unassigned_close"": 3, ""unassigned_ss"": 3}"
+61_Patisiran.pdb,0,0,0,0,0,0,0,0,{}
+62_Ago2_4W5O.pdb,0,0,0,0,0,0,5,5,{}
+63_Nusinersen.pdb,0,0,1,0,0,0,0,0,"{""unassigned_close"": 1}"
+64_Eteplirsen.pdb,0,0,7,0,0,0,0,0,"{""unassigned_close"": 7}"
+65_Eplontersen.pdb,0,0,0,0,0,0,0,0,{}
+66_Avacincaptad.pdb,0,0,1,0,0,0,0,0,"{""unassigned_close"": 1}"
+67_circRNA.pdb,0,0,0,0,0,0,0,0,{}
+67_circRNA_7SLQ.pdb,0,0,0,0,0,0,4,4,{}
+68_Cyclosporin_1MF8.pdb,0,0,0,0,0,0,0,0,{}
+69_Etelcalcetide_7M3G.pdb,0,0,0,0,17,17,6,6,{}
+70_Linaclotide.pdb,0,0,0,0,0,0,0,0,{}
+71_Lanreotide_7Q5A_bio1_part01.pdb,0,0,0,0,62,62,0,0,{}
+71_Lanreotide_7Q5A_bio1_part02.pdb,0,0,0,0,62,62,0,0,{}
+71_Lanreotide_7Q5A_bio1_part03.pdb,0,0,0,0,62,62,0,0,{}
+71_Lanreotide_7Q5A_bio1_part04.pdb,0,0,0,0,62,62,0,0,{}
+71_Lanreotide_7Q5A_bio1_part05.pdb,0,0,0,0,62,62,0,0,{}
+71_Lanreotide_7Q5A_bio1_part06.pdb,0,0,0,0,62,62,0,0,{}
+71_Lanreotide_7Q5A_bio1_part07.pdb,0,0,0,0,62,62,0,0,{}
+71_Lanreotide_7Q5A_bio1_part08.pdb,0,0,0,0,62,62,0,0,{}
+71_Lanreotide_7Q5A_bio1_part09.pdb,0,0,0,0,62,62,0,0,{}
+71_Lanreotide_7Q5A_bio1_part10.pdb,0,0,0,0,62,62,0,0,{}
+71_Lanreotide_7Q5A_bio1_part11.pdb,0,0,0,0,62,62,0,0,{}
+71_Lanreotide_7Q5A_bio1_part12.pdb,0,0,0,0,62,62,0,0,{}
+71_Lanreotide_7Q5A_bio1_part13.pdb,0,0,0,0,56,56,0,0,{}
+72_Glatiramer_sample1.pdb,2,0,1,0,0,0,0,0,"{""unassigned_close"": 1, ""intra_length"": 2}"
+72_Glatiramer_sample2.pdb,2,0,1,0,0,0,0,0,"{""unassigned_close"": 1, ""intra_length"": 2}"
+72_Glatiramer_sample3.pdb,0,0,0,0,0,0,0,0,{}
+72_Glatiramer_sample4.pdb,3,0,0,0,0,0,0,0,"{""intra_length"": 3}"
+72_Glatiramer_sample5.pdb,5,0,1,0,0,0,0,0,"{""unassigned_close"": 1, ""intra_length"": 5}"
+73_Enoxaparin.pdb,0,0,0,0,0,0,0,0,{}
+73_Enoxaparin_1TB6.pdb,0,0,0,0,8,8,2,2,{}
+74_Cisplatin_3LPV.pdb,0,0,0,0,0,0,0,0,{}
+75_Sotorasib_6OIM.pdb,0,0,0,0,0,0,1,1,{}
+76_Lenalidomide_5FQD.pdb,8,0,0,0,0,0,14,14,"{""intra_length"": 8}"
+77_Doxil.pdb,0,0,0,0,0,0,0,0,{}
+77_Doxil_doxorubicin.pdb,0,0,0,0,0,0,0,0,{}
+78_Ferumoxytol.pdb,0,0,0,0,0,0,0,0,{}
+79_Cilta-cel.pdb,29,0,6,0,2,2,0,0,"{""unassigned_close"": 6, ""chirality"": 1, ""intra_length"": 28}"
+80_Lecanemab.pdb,113,0,9,0,16,16,0,0,"{""unassigned_close"": 9, ""chirality"": 2, ""intra_length"": 111}"
+80_Lecanemab_7Q4B.pdb,0,0,0,0,0,0,0,0,{}
