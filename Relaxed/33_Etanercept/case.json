@@ -1,0 +1,71 @@
+{
+  "id": 33,
+  "name": "Etanercept",
+  "scenario": "Etanercept · TNFR2–Fc",
+  "kind": "序列装配",
+  "sources": "1E4K 3ALQ+ ChEMBL:etanercept",
+  "scope": "TNFR2 胞外区与 Fc，膜近端缺失段为插值链。每链 467 aa。保留序列，缺失区和结构域之间的摆放为计算假设，省略糖链。采用 ChEMBL 序列，其中 292/303/314/332/335 为 Q/Q/Q/N/D，与 KEGG D00742 有差异。",
+  "source_urls": {
+    "1E4K": "https://www.rcsb.org/structure/1E4K",
+    "3ALQ+": "https://www.rcsb.org/structure/3ALQ",
+    "CHEMBL1201572": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201572"
+  },
+  "modality": "融合蛋白",
+  "group": "计算建模",
+  "primary": "33_Etanercept.pdb",
+  "refinement": {
+    "33_Etanercept.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 1172379.4,
+      "after": 96242.2,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0328,
+      "inversions": 0,
+      "final_geometry_potential": [
+        22690.39,
+        18200.68
+      ]
+    }
+  },
+  "quality": {
+    "33_Etanercept.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 7158,
+      "chains": 2,
+      "heavy_checked": 7158,
+      "conect": 29,
+      "gaps": 0,
+      "chiral_centers": 986,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 934,
+      "intra": {
+        "n": 6424,
+        "min": 1.223,
+        "max": 1.825,
+        "max_deviation": 0.029
+      },
+      "peptide": [
+        1.328,
+        1.367
+      ],
+      "ss": {
+        "n": 29,
+        "min": 2.024,
+        "max": 2.047
+      },
+      "omega_dev": 4.79,
+      "angle_dev": 8.12,
+      "SS_chi3": [
+        85.34,
+        100.73
+      ]
+    }
+  }
+}

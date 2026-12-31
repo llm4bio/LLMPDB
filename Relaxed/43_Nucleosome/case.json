@@ -1,0 +1,284 @@
+{
+  "id": 43,
+  "name": "Nucleosome",
+  "scenario": "核小体阵列 · 指定位点组蛋白修饰",
+  "kind": "模板装配",
+  "sources": "1ZBB+ 6JMA",
+  "scope": "四核小体阵列中，将 6JMA 的泛素按 H2B 叠合到 K 链 Lys117（模板编号），小写 z 链 Gly76 连接。局部取向为假说。附两个独立实验参照。I、J、Y、Z 链的 Ser128–Lys129 已重建，泛素 Gly76 成键后删去 OXT。",
+  "source_urls": {
+    "1ZBB+": "https://www.rcsb.org/structure/1ZBB",
+    "6JMA": "https://www.rcsb.org/structure/6JMA"
+  },
+  "modality": "拓扑与大组装",
+  "group": "计算建模",
+  "primary": "43_Nucleosome.pdb",
+  "refinement": {
+    "43_Nucleosome.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。",
+      "before": 1243314.22,
+      "after": 175132.96,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [
+        [
+          "G",
+          22,
+          23,
+          "LR"
+        ],
+        [
+          "I",
+          121,
+          127,
+          "ESSKSAK"
+        ],
+        [
+          "I",
+          13,
+          14,
+          "KA"
+        ],
+        [
+          "K",
+          14,
+          21,
+          "AVTKTQKK"
+        ],
+        [
+          "O",
+          13,
+          15,
+          "GGA"
+        ],
+        [
+          "O",
+          6,
+          10,
+          "GGKGL"
+        ],
+        [
+          "W",
+          22,
+          23,
+          "LR"
+        ],
+        [
+          "Y",
+          121,
+          127,
+          "ESSKSAK"
+        ],
+        [
+          "Y",
+          13,
+          14,
+          "KA"
+        ],
+        [
+          "a",
+          14,
+          21,
+          "AVTKTQKK"
+        ],
+        [
+          "e",
+          13,
+          15,
+          "GGA"
+        ],
+        [
+          "e",
+          6,
+          10,
+          "GGKGL"
+        ],
+        [
+          "H",
+          22,
+          23,
+          "LR"
+        ],
+        [
+          "J",
+          121,
+          127,
+          "ESSKSAK"
+        ],
+        [
+          "J",
+          13,
+          14,
+          "KA"
+        ],
+        [
+          "L",
+          14,
+          21,
+          "AVTKTQKK"
+        ],
+        [
+          "P",
+          13,
+          15,
+          "GGA"
+        ],
+        [
+          "P",
+          6,
+          10,
+          "GGKGL"
+        ],
+        [
+          "X",
+          22,
+          23,
+          "LR"
+        ],
+        [
+          "Z",
+          121,
+          127,
+          "ESSKSAK"
+        ],
+        [
+          "Z",
+          13,
+          14,
+          "KA"
+        ],
+        [
+          "b",
+          14,
+          21,
+          "AVTKTQKK"
+        ],
+        [
+          "f",
+          13,
+          15,
+          "GGA"
+        ],
+        [
+          "f",
+          6,
+          10,
+          "GGKGL"
+        ]
+      ],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 0,
+      "max_bond_error": 0.0289,
+      "inversions": 0
+    },
+    "43_Nucleosome_1ZBB_bio1.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 12 对，4 处 C–N 约 5.58 Å",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 512 原子，最大 4.96 Å，重建 C–N 约 1.33 Å",
+      "method": "以 K 链 Ser11–Lys12 重建 I/J/Y/Z 的 Ser128–Lys129，受限优化局部碰撞",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。重建二肽为推测构象。"
+    },
+    "43_Nucleosome_6JMA.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 167 原子，最大 1.52 Å",
+      "method": "受限优化核小体复合物的短接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    }
+  },
+  "quality": {
+    "43_Nucleosome.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 55051,
+      "chains": 37,
+      "heavy_checked": 55051,
+      "conect": 1,
+      "gaps": 0,
+      "chiral_centers": 3540,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 3360,
+      "intra": {
+        "n": 23604,
+        "min": 1.225,
+        "max": 1.814,
+        "max_deviation": 0.028
+      },
+      "peptide": [
+        1.332,
+        1.36
+      ],
+      "ss": {
+        "n": 0
+      },
+      "omega_dev": 2.47,
+      "angle_dev": 7.9,
+      "SS_chi3": []
+    },
+    "43_Nucleosome_1ZBB_bio1.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 53702,
+      "chains": 36,
+      "heavy_checked": 53702,
+      "conect": 0,
+      "gaps": 24,
+      "chiral_centers": 3360,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 3176,
+      "intra": {
+        "n": 22432,
+        "min": 1.194,
+        "max": 1.93,
+        "max_deviation": 0.12
+      },
+      "peptide": {
+        "n": 3120,
+        "min": 1.306,
+        "max": 1.362
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "43_Nucleosome_6JMA.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 14060,
+      "chains": 12,
+      "heavy_checked": 14060,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 1245,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1170,
+      "intra": {
+        "n": 8356,
+        "min": 1.156,
+        "max": 1.933,
+        "max_deviation": 0.123
+      },
+      "peptide": {
+        "n": 1160,
+        "min": 1.271,
+        "max": 1.441
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

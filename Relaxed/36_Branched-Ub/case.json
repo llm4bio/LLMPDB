@@ -1,0 +1,57 @@
+{
+  "id": 36,
+  "name": "Branched-Ub",
+  "scenario": "K48/K63 分支多聚泛素",
+  "kind": "实验回放",
+  "sources": "7NBB+",
+  "scope": "分支泛素识别复合物，按原条目可见链与连接记录。显式标注 K48、K63 两条异肽键。",
+  "source_urls": {
+    "7NBB+": "https://www.rcsb.org/structure/7NBB"
+  },
+  "modality": "拓扑与大组装",
+  "group": "实验坐标",
+  "primary": "36_Branched-Ub_7NBB_bio1.pdb",
+  "refinement": {
+    "36_Branched-Ub_7NBB_bio1.pdb": {
+      "before": "显式连接 3，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 3，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    }
+  },
+  "quality": {
+    "36_Branched-Ub_7NBB_bio1.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 3057,
+      "chains": 16,
+      "heavy_checked": 3057,
+      "conect": 3,
+      "gaps": 0,
+      "chiral_centers": 371,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 342,
+      "intra": {
+        "n": 2397,
+        "min": 1.223,
+        "max": 1.82,
+        "max_deviation": 0.056
+      },
+      "peptide": {
+        "n": 344,
+        "min": 1.305,
+        "max": 1.345
+      },
+      "ss": {
+        "n": 1,
+        "min": 2.055,
+        "max": 2.055
+      }
+    }
+  }
+}

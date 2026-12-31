@@ -1,0 +1,141 @@
+{
+  "id": 10,
+  "name": "Retatrutide",
+  "scenario": "Retatrutide · 三种受体",
+  "kind": "原子补建",
+  "sources": "8YW3 8YW4 8YW5 D12430",
+  "scope": "分别为 GLP-1R、GIPR、GCGR 结合态，保留 2ML13，Lys17 单 AEEA–γGlu–C20 二酸，补肽尾至酰胺化 Ser39。X 链为计算生成的脂肪酸臂。按空间避碰选择初始构象，再进行分阶段约束优化。",
+  "source_urls": {
+    "8YW3": "https://www.rcsb.org/structure/8YW3",
+    "8YW4": "https://www.rcsb.org/structure/8YW4",
+    "8YW5": "https://www.rcsb.org/structure/8YW5",
+    "D12430": "https://www.kegg.jp/entry/D12430"
+  },
+  "modality": "多肽与胰岛素",
+  "group": "计算建模",
+  "primary": "10_Retatrutide_8YW3.pdb",
+  "refinement": {
+    "10_Retatrutide_8YW3.pdb": {
+      "method": "PDBFixer 补 48 个受体重原子并从同链模板选择侧链构象。保留脂肪酸臂的赖氨酸酰胺键。药物部分加氢做位置约束 MMFF94s，随后对全体系重原子做有键、邻角距离、位置和排斥约束最小化。",
+      "limits": "受体缺段以 TER 分隔，未补整段环区。脂肪酸臂为单一构象。数值为第一阶段药物部分含约束能量（kcal/mol），无显式溶剂。",
+      "before": 2355.2,
+      "after": 1420.75,
+      "unit": "kcal/mol"
+    },
+    "10_Retatrutide_8YW4.pdb": {
+      "method": "PDBFixer 补 21 个受体重原子并从同链模板选择侧链构象。保留脂肪酸臂的赖氨酸酰胺键。药物部分加氢做位置约束 MMFF94s，随后对全体系重原子做有键、邻角距离、位置和排斥约束最小化。",
+      "limits": "受体缺段以 TER 分隔，未补整段环区。脂肪酸臂为单一构象。数值为第一阶段药物部分含约束能量（kcal/mol），无显式溶剂。",
+      "before": 2579.76,
+      "after": 1262.36,
+      "unit": "kcal/mol"
+    },
+    "10_Retatrutide_8YW5.pdb": {
+      "method": "PDBFixer 补 132 个受体重原子并从同链模板选择侧链构象。保留脂肪酸臂的赖氨酸酰胺键。药物部分加氢做位置约束 MMFF94s，随后对全体系重原子做有键、邻角距离、位置和排斥约束最小化。",
+      "limits": "受体缺段以 TER 分隔，未补整段环区。脂肪酸臂为单一构象。Cys81 的 SG 为补建坐标，未假设其与 Cys121 配对。数值为第一阶段药物部分含约束能量（kcal/mol），无显式溶剂。",
+      "before": 3281.63,
+      "after": 1215.94,
+      "unit": "kcal/mol"
+    }
+  },
+  "quality": {
+    "10_Retatrutide_8YW3.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 3508,
+      "chains": 3,
+      "heavy_checked": 3506,
+      "conect": 71,
+      "gaps": 2,
+      "chiral_centers": 443,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 2,
+      "standard_residues": 420,
+      "intra": {
+        "n": 3131,
+        "min": 1.218,
+        "max": 1.811,
+        "max_deviation": 0.098
+      },
+      "peptide": {
+        "n": 413,
+        "min": 1.327,
+        "max": 1.393
+      },
+      "ss": {
+        "n": 4,
+        "min": 2.034,
+        "max": 2.035
+      }
+    },
+    "10_Retatrutide_8YW4.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 2772,
+      "chains": 3,
+      "heavy_checked": 2772,
+      "conect": 68,
+      "gaps": 3,
+      "chiral_centers": 348,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 329,
+      "intra": {
+        "n": 2452,
+        "min": 1.207,
+        "max": 1.811,
+        "max_deviation": 0.079
+      },
+      "peptide": {
+        "n": 321,
+        "min": 1.294,
+        "max": 1.384
+      },
+      "ss": {
+        "n": 1,
+        "min": 2.037,
+        "max": 2.037
+      }
+    },
+    "10_Retatrutide_8YW5.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 3421,
+      "chains": 3,
+      "heavy_checked": 3421,
+      "conect": 70,
+      "gaps": 2,
+      "chiral_centers": 416,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 415,
+      "intra": {
+        "n": 3045,
+        "min": 1.21,
+        "max": 1.811,
+        "max_deviation": 0.128
+      },
+      "peptide": {
+        "n": 408,
+        "min": 1.327,
+        "max": 1.435
+      },
+      "ss": {
+        "n": 3,
+        "min": 2.035,
+        "max": 2.036
+      }
+    }
+  }
+}

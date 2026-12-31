@@ -1,0 +1,245 @@
+{
+  "id": 48,
+  "name": "Ex3",
+  "scenario": "Ex3 · EGFR × CD3 双抗",
+  "kind": "实验回放",
+  "sources": "9IP8 9IP9 9IPA 9IPC 9IPD 9IPE",
+  "scope": "Ex3 系列装配，保留各条目原有的多聚丙氨酸或简化侧链表示。",
+  "source_urls": {
+    "9IP8": "https://www.rcsb.org/structure/9IP8",
+    "9IP9": "https://www.rcsb.org/structure/9IP9",
+    "9IPA": "https://www.rcsb.org/structure/9IPA",
+    "9IPC": "https://www.rcsb.org/structure/9IPC",
+    "9IPD": "https://www.rcsb.org/structure/9IPD",
+    "9IPE": "https://www.rcsb.org/structure/9IPE"
+  },
+  "modality": "TCE",
+  "group": "实验坐标",
+  "primary": "48_Ex3_9IP8.pdb",
+  "refinement": {
+    "48_Ex3_9IP8.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "48_Ex3_9IP9.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "48_Ex3_9IPA.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "48_Ex3_9IPC.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "48_Ex3_9IPD.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "48_Ex3_9IPE.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    }
+  },
+  "quality": {
+    "48_Ex3_9IP8.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 5610,
+      "chains": 3,
+      "heavy_checked": 5610,
+      "conect": 0,
+      "gaps": 9,
+      "chiral_centers": 1038,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1143,
+      "intra": {
+        "n": 4467,
+        "min": 1.223,
+        "max": 1.547,
+        "max_deviation": 0.046
+      },
+      "peptide": {
+        "n": 1131,
+        "min": 1.315,
+        "max": 1.34
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "48_Ex3_9IP9.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 5610,
+      "chains": 3,
+      "heavy_checked": 5610,
+      "conect": 0,
+      "gaps": 9,
+      "chiral_centers": 1038,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1143,
+      "intra": {
+        "n": 4467,
+        "min": 1.212,
+        "max": 1.547,
+        "max_deviation": 0.033
+      },
+      "peptide": {
+        "n": 1131,
+        "min": 1.275,
+        "max": 1.347
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "48_Ex3_9IPA.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 5610,
+      "chains": 3,
+      "heavy_checked": 5610,
+      "conect": 0,
+      "gaps": 9,
+      "chiral_centers": 1038,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1143,
+      "intra": {
+        "n": 4467,
+        "min": 1.214,
+        "max": 1.547,
+        "max_deviation": 0.04
+      },
+      "peptide": {
+        "n": 1131,
+        "min": 1.258,
+        "max": 1.345
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "48_Ex3_9IPC.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 5758,
+      "chains": 3,
+      "heavy_checked": 5758,
+      "conect": 0,
+      "gaps": 6,
+      "chiral_centers": 1066,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1172,
+      "intra": {
+        "n": 4585,
+        "min": 1.227,
+        "max": 1.547,
+        "max_deviation": 0.026
+      },
+      "peptide": {
+        "n": 1165,
+        "min": 1.316,
+        "max": 1.341
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "48_Ex3_9IPD.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 5753,
+      "chains": 3,
+      "heavy_checked": 5753,
+      "conect": 0,
+      "gaps": 6,
+      "chiral_centers": 1065,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1172,
+      "intra": {
+        "n": 4581,
+        "min": 1.221,
+        "max": 1.548,
+        "max_deviation": 0.046
+      },
+      "peptide": {
+        "n": 1163,
+        "min": 1.309,
+        "max": 1.343
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "48_Ex3_9IPE.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 5753,
+      "chains": 3,
+      "heavy_checked": 5753,
+      "conect": 0,
+      "gaps": 6,
+      "chiral_centers": 1065,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1172,
+      "intra": {
+        "n": 4581,
+        "min": 1.226,
+        "max": 1.547,
+        "max_deviation": 0.039
+      },
+      "peptide": {
+        "n": 1163,
+        "min": 1.315,
+        "max": 1.339
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

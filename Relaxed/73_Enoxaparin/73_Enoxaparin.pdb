@@ -1,0 +1,455 @@
+REMARK 900 LLMPDB 73 Enoxaparin REPRESENTATIVE HEPARIN FRAGMENT
+REMARK 900 SOURCE 1HPN 1BFC
+REMARK 900 SEE case.json FOR SCOPE AND LIMITATIONS
+REMARK 902 RESTRAINED DRUG MMFF94S THEN HEAVY-ATOM GEOMETRY MINIMIZATION
+HET    SGN  A   1      20                                                       
+HET    IDS  A   2      16                                                       
+HET    SGN  A   3      19                                                       
+HET    IDS  A   4      16                                                       
+HET    SGN  A   5      19                                                       
+HET    IDS  A   6      16                                                       
+HET    SGN  A   7      19                                                       
+HET    IDS  A   8      16                                                       
+HET    SGN  A   9      19                                                       
+HET    IDS  A  10      16                                                       
+HET    SGN  A  11      19                                                       
+HET    UAP  A  12      15                                                       
+HETATM    1  C1  SGN A   1       9.016   8.400   2.712  1.00  0.00           C  
+HETATM    2  C2  SGN A   1       8.199   8.038   1.461  1.00  0.00           C  
+HETATM    3  C3  SGN A   1       6.716   8.353   1.713  1.00  0.00           C  
+HETATM    4  C4  SGN A   1       6.210   7.642   2.986  1.00  0.00           C  
+HETATM    5  C5  SGN A   1       7.173   7.886   4.164  1.00  0.00           C  
+HETATM    6  C6  SGN A   1       6.817   7.040   5.396  1.00  0.00           C  
+HETATM    7  N2  SGN A   1       8.652   8.763   0.211  1.00  0.00           N  
+HETATM    8  O1  SGN A   1       8.913   9.763   3.107  1.00  0.00           O  
+HETATM    9  O3  SGN A   1       5.954   7.967   0.534  1.00  0.00           O  
+HETATM   10  O4  SGN A   1       4.952   8.226   3.310  1.00  0.00           O  
+HETATM   11  O5  SGN A   1       8.536   7.602   3.792  1.00  0.00           O  
+HETATM   12  O6  SGN A   1       6.597   5.689   5.000  1.00  0.00           O  
+HETATM   13  S1  SGN A   1       9.814   7.992  -0.732  1.00  0.00           S  
+HETATM   14  O1S SGN A   1      10.876   7.488   0.108  1.00  0.00           O  
+HETATM   15  O2S SGN A   1       9.085   7.161  -1.664  1.00  0.00           O  
+HETATM   16  O3S SGN A   1      10.424   9.258  -1.518  1.00  0.00           O  
+HETATM   17  S2  SGN A   1       6.126   4.579   6.092  1.00  0.00           S  
+HETATM   18  O4S SGN A   1       4.947   5.070   6.771  1.00  0.00           O  
+HETATM   19  O5S SGN A   1       6.143   3.285   5.440  1.00  0.00           O  
+HETATM   20  O6S SGN A   1       7.302   4.613   7.205  1.00  0.00           O  
+HETATM   21  C1  IDS A   2       3.931   7.300   3.633  1.00  0.00           C  
+HETATM   22  C2  IDS A   2       2.653   8.079   4.000  1.00  0.00           C  
+HETATM   23  C3  IDS A   2       1.419   7.229   3.621  1.00  0.00           C  
+HETATM   24  C4  IDS A   2       1.407   6.812   2.125  1.00  0.00           C  
+HETATM   25  C5  IDS A   2       2.828   6.897   1.561  1.00  0.00           C  
+HETATM   26  C6  IDS A   2       3.043   6.199   0.230  1.00  0.00           C  
+HETATM   27  O2  IDS A   2       2.686   8.280   5.416  1.00  0.00           O  
+HETATM   28  O3  IDS A   2       0.223   7.966   3.899  1.00  0.00           O  
+HETATM   29  O4  IDS A   2       0.932   5.459   2.061  1.00  0.00           O  
+HETATM   30  O5  IDS A   2       3.736   6.403   2.543  1.00  0.00           O  
+HETATM   31  O6A IDS A   2       2.231   5.964  -0.648  1.00  0.00           O  
+HETATM   32  O6B IDS A   2       4.368   5.913   0.020  1.00  0.00           O  
+HETATM   33  S   IDS A   2       2.827   9.767   6.076  1.00  0.00           S  
+HETATM   34  O1S IDS A   2       2.665   9.615   7.506  1.00  0.00           O  
+HETATM   35  O2S IDS A   2       3.979  10.456   5.534  1.00  0.00           O  
+HETATM   36  O3S IDS A   2       1.494  10.539   5.582  1.00  0.00           O  
+HETATM   37  C1  SGN A   3      -0.491   5.368   2.077  1.00  0.00           C  
+HETATM   38  C2  SGN A   3      -1.021   4.312   3.044  1.00  0.00           C  
+HETATM   39  C3  SGN A   3      -0.474   2.933   2.683  1.00  0.00           C  
+HETATM   40  C4  SGN A   3      -0.866   2.586   1.242  1.00  0.00           C  
+HETATM   41  C5  SGN A   3      -0.439   3.733   0.302  1.00  0.00           C  
+HETATM   42  C6  SGN A   3      -0.931   3.505  -1.136  1.00  0.00           C  
+HETATM   43  N2  SGN A   3      -0.721   4.541   4.479  1.00  0.00           N  
+HETATM   44  O3  SGN A   3      -1.036   1.989   3.621  1.00  0.00           O  
+HETATM   45  O4  SGN A   3      -0.155   1.413   0.872  1.00  0.00           O  
+HETATM   46  O5  SGN A   3      -0.949   5.000   0.764  1.00  0.00           O  
+HETATM   47  O6  SGN A   3      -2.312   3.157  -1.115  1.00  0.00           O  
+HETATM   48  S1  SGN A   3      -1.672   5.609   5.343  1.00  0.00           S  
+HETATM   49  O1S SGN A   3      -2.431   6.477   4.478  1.00  0.00           O  
+HETATM   50  O2S SGN A   3      -2.293   4.866   6.411  1.00  0.00           O  
+HETATM   51  O3S SGN A   3      -0.544   6.555   5.989  1.00  0.00           O  
+HETATM   52  S2  SGN A   3      -3.091   2.797  -2.492  1.00  0.00           S  
+HETATM   53  O4S SGN A   3      -2.393   1.727  -3.174  1.00  0.00           O  
+HETATM   54  O5S SGN A   3      -4.499   2.707  -2.172  1.00  0.00           O  
+HETATM   55  O6S SGN A   3      -2.920   4.163  -3.337  1.00  0.00           O  
+HETATM   56  C1  IDS A   4      -0.961   0.406   0.288  1.00  0.00           C  
+HETATM   57  C2  IDS A   4      -0.036  -0.775  -0.047  1.00  0.00           C  
+HETATM   58  C3  IDS A   4      -0.885  -2.061  -0.069  1.00  0.00           C  
+HETATM   59  C4  IDS A   4      -1.649  -2.326   1.255  1.00  0.00           C  
+HETATM   60  C5  IDS A   4      -1.819  -1.007   2.031  1.00  0.00           C  
+HETATM   61  C6  IDS A   4      -2.849  -1.176   3.139  1.00  0.00           C  
+HETATM   62  O2  IDS A   4       0.508  -0.494  -1.343  1.00  0.00           O  
+HETATM   63  O3  IDS A   4      -0.072  -3.205  -0.410  1.00  0.00           O  
+HETATM   64  O4  IDS A   4      -2.942  -2.868   0.910  1.00  0.00           O  
+HETATM   65  O5  IDS A   4      -2.068   0.049   1.114  1.00  0.00           O  
+HETATM   66  O6A IDS A   4      -2.817  -2.037   4.007  1.00  0.00           O  
+HETATM   67  O6B IDS A   4      -3.848  -0.274   3.160  1.00  0.00           O  
+HETATM   68  S   IDS A   4       2.098  -0.300  -1.625  1.00  0.00           S  
+HETATM   69  O1S IDS A   4       2.285  -0.207  -3.058  1.00  0.00           O  
+HETATM   70  O2S IDS A   4       2.635   0.710  -0.740  1.00  0.00           O  
+HETATM   71  O3S IDS A   4       2.727  -1.696  -1.112  1.00  0.00           O  
+HETATM   72  C1  SGN A   5      -2.930  -4.284   0.703  1.00  0.00           C  
+HETATM   73  C2  SGN A   5      -3.682  -4.735  -0.560  1.00  0.00           C  
+HETATM   74  C3  SGN A   5      -5.153  -4.300  -0.491  1.00  0.00           C  
+HETATM   75  C4  SGN A   5      -5.807  -4.850   0.790  1.00  0.00           C  
+HETATM   76  C5  SGN A   5      -4.938  -4.513   2.019  1.00  0.00           C  
+HETATM   77  C6  SGN A   5      -5.465  -5.201   3.289  1.00  0.00           C  
+HETATM   78  N2  SGN A   5      -3.074  -4.208  -1.822  1.00  0.00           N  
+HETATM   79  O3  SGN A   5      -5.833  -4.766  -1.691  1.00  0.00           O  
+HETATM   80  O4  SGN A   5      -7.070  -4.209   0.929  1.00  0.00           O  
+HETATM   81  O5  SGN A   5      -3.571  -4.922   1.818  1.00  0.00           O  
+HETATM   82  O6  SGN A   5      -5.704  -6.579   3.011  1.00  0.00           O  
+HETATM   83  S1  SGN A   5      -1.889  -5.128  -2.575  1.00  0.00           S  
+HETATM   84  O1S SGN A   5      -1.316  -6.087  -1.658  1.00  0.00           O  
+HETATM   85  O2S SGN A   5      -2.463  -5.529  -3.839  1.00  0.00           O  
+HETATM   86  O3S SGN A   5      -0.766  -3.998  -2.824  1.00  0.00           O  
+HETATM   87  S2  SGN A   5      -6.323  -7.556   4.151  1.00  0.00           S  
+HETATM   88  O4S SGN A   5      -7.562  -7.001   4.648  1.00  0.00           O  
+HETATM   89  O5S SGN A   5      -6.264  -8.917   3.665  1.00  0.00           O  
+HETATM   90  O6S SGN A   5      -5.267  -7.470   5.369  1.00  0.00           O  
+HETATM   91  C1  IDS A   6      -8.152  -5.084   1.199  1.00  0.00           C  
+HETATM   92  C2  IDS A   6      -9.443  -4.257   1.342  1.00  0.00           C  
+HETATM   93  C3  IDS A   6     -10.648  -5.127   0.919  1.00  0.00           C  
+HETATM   94  C4  IDS A   6     -10.512  -5.690  -0.521  1.00  0.00           C  
+HETATM   95  C5  IDS A   6      -9.038  -5.680  -0.937  1.00  0.00           C  
+HETATM   96  C6  IDS A   6      -8.706  -6.519  -2.158  1.00  0.00           C  
+HETATM   97  O2  IDS A   6      -9.559  -3.913   2.726  1.00  0.00           O  
+HETATM   98  O3  IDS A   6     -11.852  -4.356   0.996  1.00  0.00           O  
+HETATM   99  O4  IDS A   6     -11.012  -7.035  -0.502  1.00  0.00           O  
+HETATM  100  O5  IDS A   6      -8.243  -6.076   0.179  1.00  0.00           O  
+HETATM  101  O6A IDS A   6      -9.429  -6.824  -3.091  1.00  0.00           O  
+HETATM  102  O6B IDS A   6      -7.376  -6.853  -2.197  1.00  0.00           O  
+HETATM  103  S   IDS A   6      -9.459  -2.368   3.245  1.00  0.00           S  
+HETATM  104  O1S IDS A   6      -9.774  -2.373   4.657  1.00  0.00           O  
+HETATM  105  O2S IDS A   6      -8.243  -1.748   2.762  1.00  0.00           O  
+HETATM  106  O3S IDS A   6     -10.717  -1.638   2.535  1.00  0.00           O  
+HETATM  107  C1  SGN A   7     -12.430  -7.103  -0.635  1.00  0.00           C  
+HETATM  108  C2  SGN A   7     -13.093  -8.042   0.368  1.00  0.00           C  
+HETATM  109  C3  SGN A   7     -12.547  -9.460   0.214  1.00  0.00           C  
+HETATM  110  C4  SGN A   7     -12.789  -9.948  -1.218  1.00  0.00           C  
+HETATM  111  C5  SGN A   7     -12.231  -8.915  -2.218  1.00  0.00           C  
+HETATM  112  C6  SGN A   7     -12.572  -9.290  -3.668  1.00  0.00           C  
+HETATM  113  N2  SGN A   7     -12.952  -7.672   1.797  1.00  0.00           N  
+HETATM  114  O3  SGN A   7     -13.234 -10.292   1.175  1.00  0.00           O  
+HETATM  115  O4  SGN A   7     -12.075 -11.165  -1.385  1.00  0.00           O  
+HETATM  116  O5  SGN A   7     -12.750  -7.598  -1.948  1.00  0.00           O  
+HETATM  117  O6  SGN A   7     -13.972  -9.553  -3.774  1.00  0.00           O  
+HETATM  118  S1  SGN A   7     -13.958  -6.498   2.436  1.00  0.00           S  
+HETATM  119  O1S SGN A   7     -14.627  -5.758   1.393  1.00  0.00           O  
+HETATM  120  O2S SGN A   7     -14.677  -7.120   3.522  1.00  0.00           O  
+HETATM  121  O3S SGN A   7     -12.864  -5.535   3.127  1.00  0.00           O  
+HETATM  122  S2  SGN A   7     -14.615 -10.096  -5.163  1.00  0.00           S  
+HETATM  123  O4S SGN A   7     -13.832 -11.212  -5.651  1.00  0.00           O  
+HETATM  124  O5S SGN A   7     -16.044 -10.201  -4.962  1.00  0.00           O  
+HETATM  125  O6S SGN A   7     -14.425  -8.840  -6.164  1.00  0.00           O  
+HETATM  126  C1  IDS A   8     -12.847 -12.211  -1.943  1.00  0.00           C  
+HETATM  127  C2  IDS A   8     -11.932 -13.440  -2.068  1.00  0.00           C  
+HETATM  128  C3  IDS A   8     -12.833 -14.689  -2.070  1.00  0.00           C  
+HETATM  129  C4  IDS A   8     -13.692 -14.813  -0.784  1.00  0.00           C  
+HETATM  130  C5  IDS A   8     -13.909 -13.422  -0.161  1.00  0.00           C  
+HETATM  131  C6  IDS A   8     -15.056 -13.466   0.840  1.00  0.00           C  
+HETATM  132  O2  IDS A   8     -11.247 -13.294  -3.317  1.00  0.00           O  
+HETATM  133  O3  IDS A   8     -12.022 -15.870  -2.234  1.00  0.00           O  
+HETATM  134  O4  IDS A   8     -14.960 -15.377  -1.169  1.00  0.00           O  
+HETATM  135  O5  IDS A   8     -14.039 -12.460  -1.199  1.00  0.00           O  
+HETATM  136  O6A IDS A   8     -15.129 -14.225   1.797  1.00  0.00           O  
+HETATM  137  O6B IDS A   8     -16.037 -12.563   0.655  1.00  0.00           O  
+HETATM  138  S   IDS A   8      -9.629 -13.167  -3.444  1.00  0.00           S  
+HETATM  139  O1S IDS A   8      -9.291 -13.228  -4.851  1.00  0.00           O  
+HETATM  140  O2S IDS A   8      -9.156 -12.082  -2.614  1.00  0.00           O  
+HETATM  141  O3S IDS A   8      -9.104 -14.515  -2.727  1.00  0.00           O  
+HETATM  142  C1  SGN A   9     -14.959 -16.807  -1.211  1.00  0.00           C  
+HETATM  143  C2  SGN A   9     -15.592 -17.381  -2.490  1.00  0.00           C  
+HETATM  144  C3  SGN A   9     -17.065 -16.942  -2.595  1.00  0.00           C  
+HETATM  145  C4  SGN A   9     -17.820 -17.300  -1.312  1.00  0.00           C  
+HETATM  146  C5  SGN A   9     -17.073 -16.844  -0.060  1.00  0.00           C  
+HETATM  147  C6  SGN A   9     -17.761 -17.409   1.195  1.00  0.00           C  
+HETATM  148  N2  SGN A   9     -14.838 -16.986  -3.720  1.00  0.00           N  
+HETATM  149  O3  SGN A   9     -17.717 -17.635  -3.693  1.00  0.00           O  
+HETATM  150  O4  SGN A   9     -19.078 -16.638  -1.372  1.00  0.00           O  
+HETATM  151  O5  SGN A   9     -15.710 -17.303  -0.091  1.00  0.00           O  
+HETATM  152  O6  SGN A   9     -18.002 -18.802   1.005  1.00  0.00           O  
+HETATM  153  S1  SGN A   9     -13.656 -18.023  -4.305  1.00  0.00           S  
+HETATM  154  O1S SGN A   9     -13.164 -18.890  -3.259  1.00  0.00           O  
+HETATM  155  O2S SGN A   9     -14.163 -18.536  -5.557  1.00  0.00           O  
+HETATM  156  O3S SGN A   9     -12.499 -16.940  -4.594  1.00  0.00           O  
+HETATM  157  S2  SGN A   9     -18.804 -19.667   2.120  1.00  0.00           S  
+HETATM  158  O4S SGN A   9     -20.078 -19.042   2.394  1.00  0.00           O  
+HETATM  159  O5S SGN A   9     -18.728 -21.064   1.754  1.00  0.00           O  
+HETATM  160  O6S SGN A   9     -17.919 -19.506   3.459  1.00  0.00           O  
+HETATM  161  C1  IDS A  10     -20.192 -17.509  -1.438  1.00  0.00           C  
+HETATM  162  C2  IDS A  10     -21.468 -16.653  -1.446  1.00  0.00           C  
+HETATM  163  C3  IDS A  10     -22.656 -17.551  -1.843  1.00  0.00           C  
+HETATM  164  C4  IDS A  10     -22.450 -18.267  -3.195  1.00  0.00           C  
+HETATM  165  C5  IDS A  10     -20.976 -18.264  -3.621  1.00  0.00           C  
+HETATM  166  C6  IDS A  10     -20.683 -19.290  -4.708  1.00  0.00           C  
+HETATM  167  O2  IDS A  10     -21.649 -16.183  -0.103  1.00  0.00           O  
+HETATM  168  O3  IDS A  10     -23.844 -16.750  -1.935  1.00  0.00           O  
+HETATM  169  O4  IDS A  10     -22.940 -19.612  -3.052  1.00  0.00           O  
+HETATM  170  O5  IDS A  10     -20.058 -18.399  -2.533  1.00  0.00           O  
+HETATM  171  O6A IDS A  10     -21.372 -19.526  -5.689  1.00  0.00           O  
+HETATM  172  O6B IDS A  10     -19.443 -19.835  -4.641  1.00  0.00           O  
+HETATM  173  S   IDS A  10     -21.660 -14.593   0.277  1.00  0.00           S  
+HETATM  174  O1S IDS A  10     -22.132 -14.484   1.641  1.00  0.00           O  
+HETATM  175  O2S IDS A  10     -20.417 -13.968  -0.125  1.00  0.00           O  
+HETATM  176  O3S IDS A  10     -22.852 -13.978  -0.627  1.00  0.00           O  
+HETATM  177  C1  SGN A  11     -24.343 -19.717  -3.313  1.00  0.00           C  
+HETATM  178  C2  SGN A  11     -25.102 -20.554  -2.285  1.00  0.00           C  
+HETATM  179  C3  SGN A  11     -24.560 -21.991  -2.249  1.00  0.00           C  
+HETATM  180  C4  SGN A  11     -24.634 -22.623  -3.651  1.00  0.00           C  
+HETATM  181  C5  SGN A  11     -24.003 -21.668  -4.686  1.00  0.00           C  
+HETATM  182  C6  SGN A  11     -24.218 -22.194  -6.114  1.00  0.00           C  
+HETATM  183  N2  SGN A  11     -25.082 -19.991  -0.905  1.00  0.00           N  
+HETATM  184  O3  SGN A  11     -25.367 -22.744  -1.312  1.00  0.00           O  
+HETATM  185  O4  SGN A  11     -23.856 -23.821  -3.667  1.00  0.00           O  
+HETATM  186  O5  SGN A  11     -24.545 -20.339  -4.592  1.00  0.00           O  
+HETATM  187  O6  SGN A  11     -25.608 -22.434  -6.332  1.00  0.00           O  
+HETATM  188  S1  SGN A  11     -26.146 -18.742  -0.548  1.00  0.00           S  
+HETATM  189  O1S SGN A  11     -26.662 -18.109  -1.737  1.00  0.00           O  
+HETATM  190  O2S SGN A  11     -27.009 -19.282   0.475  1.00  0.00           O  
+HETATM  191  O3S SGN A  11     -25.111 -17.733   0.158  1.00  0.00           O  
+HETATM  192  S2  SGN A  11     -26.129 -23.058  -7.738  1.00  0.00           S  
+HETATM  193  O4S SGN A  11     -25.344 -24.231  -8.057  1.00  0.00           O  
+HETATM  194  O5S SGN A  11     -27.575 -23.103  -7.679  1.00  0.00           O  
+HETATM  195  O6S SGN A  11     -25.792 -21.888  -8.802  1.00  0.00           O  
+HETATM  196  S   UAP A  12     -23.744 -28.228  -5.668  1.00 30.05           S  
+HETATM  197  C1  UAP A  12     -24.604 -25.006  -3.906  1.00 23.10           C  
+HETATM  198  C2  UAP A  12     -23.639 -26.202  -3.920  1.00 23.62           C  
+HETATM  199  O2  UAP A  12     -24.362 -27.308  -4.482  1.00 29.50           O  
+HETATM  200  C3  UAP A  12     -23.212 -26.581  -2.500  1.00 22.44           C  
+HETATM  201  O3  UAP A  12     -22.083 -25.849  -2.043  1.00 23.70           O  
+HETATM  202  C4  UAP A  12     -24.330 -26.438  -1.525  1.00 21.20           C  
+HETATM  203  C5  UAP A  12     -25.496 -25.852  -1.842  1.00 28.06           C  
+HETATM  204  O5  UAP A  12     -25.711 -25.174  -3.018  1.00 27.87           O  
+HETATM  205  C6  UAP A  12     -26.687 -26.014  -0.963  1.00 30.32           C  
+HETATM  206  O1S UAP A  12     -23.701 -27.237  -6.947  1.00 33.38           O  
+HETATM  207  O2S UAP A  12     -24.697 -29.283  -5.953  1.00 30.40           O  
+HETATM  208  O3S UAP A  12     -22.361 -28.529  -5.371  1.00 29.83           O  
+HETATM  209  O6B UAP A  12     -26.423 -26.584   0.227  1.00 31.49           O  
+HETATM  210  O6A UAP A  12     -27.833 -25.711  -1.253  1.00 30.28           O  
+CONECT    1    2    8   11                                                      
+CONECT    2    1    3    7                                                      
+CONECT    3    2    4    9                                                      
+CONECT    4    3    5   10                                                      
+CONECT    5    4    6   11                                                      
+CONECT    6    5   12                                                           
+CONECT    7    2   13                                                           
+CONECT    8    1                                                                
+CONECT    9    3                                                                
+CONECT   10    4   21                                                           
+CONECT   11    1    5                                                           
+CONECT   12    6   17                                                           
+CONECT   13    7   14   14   15                                                 
+CONECT   13   15   16                                                           
+CONECT   14   13   13                                                           
+CONECT   15   13   13                                                           
+CONECT   16   13                                                                
+CONECT   17   12   18   18   19                                                 
+CONECT   17   19   20                                                           
+CONECT   18   17   17                                                           
+CONECT   19   17   17                                                           
+CONECT   20   17                                                                
+CONECT   21   10   22   30                                                      
+CONECT   22   21   23   27                                                      
+CONECT   23   22   24   28                                                      
+CONECT   24   23   25   29                                                      
+CONECT   25   24   26   30                                                      
+CONECT   26   25   31   31   32                                                 
+CONECT   27   22   33                                                           
+CONECT   28   23                                                                
+CONECT   29   24   37                                                           
+CONECT   30   21   25                                                           
+CONECT   31   26   26                                                           
+CONECT   32   26                                                                
+CONECT   33   27   34   34   35                                                 
+CONECT   33   35   36                                                           
+CONECT   34   33   33                                                           
+CONECT   35   33   33                                                           
+CONECT   36   33                                                                
+CONECT   37   29   38   46                                                      
+CONECT   38   37   39   43                                                      
+CONECT   39   38   40   44                                                      
+CONECT   40   39   41   45                                                      
+CONECT   41   40   42   46                                                      
+CONECT   42   41   47                                                           
+CONECT   43   38   48                                                           
+CONECT   44   39                                                                
+CONECT   45   40   56                                                           
+CONECT   46   37   41                                                           
+CONECT   47   42   52                                                           
+CONECT   48   43   49   49   50                                                 
+CONECT   48   50   51                                                           
+CONECT   49   48   48                                                           
+CONECT   50   48   48                                                           
+CONECT   51   48                                                                
+CONECT   52   47   53   53   54                                                 
+CONECT   52   54   55                                                           
+CONECT   53   52   52                                                           
+CONECT   54   52   52                                                           
+CONECT   55   52                                                                
+CONECT   56   45   57   65                                                      
+CONECT   57   56   58   62                                                      
+CONECT   58   57   59   63                                                      
+CONECT   59   58   60   64                                                      
+CONECT   60   59   61   65                                                      
+CONECT   61   60   66   66   67                                                 
+CONECT   62   57   68                                                           
+CONECT   63   58                                                                
+CONECT   64   59   72                                                           
+CONECT   65   56   60                                                           
+CONECT   66   61   61                                                           
+CONECT   67   61                                                                
+CONECT   68   62   69   69   70                                                 
+CONECT   68   70   71                                                           
+CONECT   69   68   68                                                           
+CONECT   70   68   68                                                           
+CONECT   71   68                                                                
+CONECT   72   64   73   81                                                      
+CONECT   73   72   74   78                                                      
+CONECT   74   73   75   79                                                      
+CONECT   75   74   76   80                                                      
+CONECT   76   75   77   81                                                      
+CONECT   77   76   82                                                           
+CONECT   78   73   83                                                           
+CONECT   79   74                                                                
+CONECT   80   75   91                                                           
+CONECT   81   72   76                                                           
+CONECT   82   77   87                                                           
+CONECT   83   78   84   84   85                                                 
+CONECT   83   85   86                                                           
+CONECT   84   83   83                                                           
+CONECT   85   83   83                                                           
+CONECT   86   83                                                                
+CONECT   87   82   88   88   89                                                 
+CONECT   87   89   90                                                           
+CONECT   88   87   87                                                           
+CONECT   89   87   87                                                           
+CONECT   90   87                                                                
+CONECT   91   80   92  100                                                      
+CONECT   92   91   93   97                                                      
+CONECT   93   92   94   98                                                      
+CONECT   94   93   95   99                                                      
+CONECT   95   94   96  100                                                      
+CONECT   96   95  101  101  102                                                 
+CONECT   97   92  103                                                           
+CONECT   98   93                                                                
+CONECT   99   94  107                                                           
+CONECT  100   91   95                                                           
+CONECT  101   96   96                                                           
+CONECT  102   96                                                                
+CONECT  103   97  104  104  105                                                 
+CONECT  103  105  106                                                           
+CONECT  104  103  103                                                           
+CONECT  105  103  103                                                           
+CONECT  106  103                                                                
+CONECT  107   99  108  116                                                      
+CONECT  108  107  109  113                                                      
+CONECT  109  108  110  114                                                      
+CONECT  110  109  111  115                                                      
+CONECT  111  110  112  116                                                      
+CONECT  112  111  117                                                           
+CONECT  113  108  118                                                           
+CONECT  114  109                                                                
+CONECT  115  110  126                                                           
+CONECT  116  107  111                                                           
+CONECT  117  112  122                                                           
+CONECT  118  113  119  119  120                                                 
+CONECT  118  120  121                                                           
+CONECT  119  118  118                                                           
+CONECT  120  118  118                                                           
+CONECT  121  118                                                                
+CONECT  122  117  123  123  124                                                 
+CONECT  122  124  125                                                           
+CONECT  123  122  122                                                           
+CONECT  124  122  122                                                           
+CONECT  125  122                                                                
+CONECT  126  115  127  135                                                      
+CONECT  127  126  128  132                                                      
+CONECT  128  127  129  133                                                      
+CONECT  129  128  130  134                                                      
+CONECT  130  129  131  135                                                      
+CONECT  131  130  136  136  137                                                 
+CONECT  132  127  138                                                           
+CONECT  133  128                                                                
+CONECT  134  129  142                                                           
+CONECT  135  126  130                                                           
+CONECT  136  131  131                                                           
+CONECT  137  131                                                                
+CONECT  138  132  139  139  140                                                 
+CONECT  138  140  141                                                           
+CONECT  139  138  138                                                           
+CONECT  140  138  138                                                           
+CONECT  141  138                                                                
+CONECT  142  134  143  151                                                      
+CONECT  143  142  144  148                                                      
+CONECT  144  143  145  149                                                      
+CONECT  145  144  146  150                                                      
+CONECT  146  145  147  151                                                      
+CONECT  147  146  152                                                           
+CONECT  148  143  153                                                           
+CONECT  149  144                                                                
+CONECT  150  145  161                                                           
+CONECT  151  142  146                                                           
+CONECT  152  147  157                                                           
+CONECT  153  148  154  154  155                                                 
+CONECT  153  155  156                                                           
+CONECT  154  153  153                                                           
+CONECT  155  153  153                                                           
+CONECT  156  153                                                                
+CONECT  157  152  158  158  159                                                 
+CONECT  157  159  160                                                           
+CONECT  158  157  157                                                           
+CONECT  159  157  157                                                           
+CONECT  160  157                                                                
+CONECT  161  150  162  170                                                      
+CONECT  162  161  163  167                                                      
+CONECT  163  162  164  168                                                      
+CONECT  164  163  165  169                                                      
+CONECT  165  164  166  170                                                      
+CONECT  166  165  171  171  172                                                 
+CONECT  167  162  173                                                           
+CONECT  168  163                                                                
+CONECT  169  164  177                                                           
+CONECT  170  161  165                                                           
+CONECT  171  166  166                                                           
+CONECT  172  166                                                                
+CONECT  173  167  174  174  175                                                 
+CONECT  173  175  176                                                           
+CONECT  174  173  173                                                           
+CONECT  175  173  173                                                           
+CONECT  176  173                                                                
+CONECT  177  169  178  186                                                      
+CONECT  178  177  179  183                                                      
+CONECT  179  178  180  184                                                      
+CONECT  180  179  181  185                                                      
+CONECT  181  180  182  186                                                      
+CONECT  182  181  187                                                           
+CONECT  183  178  188                                                           
+CONECT  184  179                                                                
+CONECT  185  180  197                                                           
+CONECT  186  177  181                                                           
+CONECT  187  182  192                                                           
+CONECT  188  183  189  189  190                                                 
+CONECT  188  190  191                                                           
+CONECT  189  188  188                                                           
+CONECT  190  188  188                                                           
+CONECT  191  188                                                                
+CONECT  192  187  193  193  194                                                 
+CONECT  192  194  195                                                           
+CONECT  193  192  192                                                           
+CONECT  194  192  192                                                           
+CONECT  195  192                                                                
+CONECT  196  199  206  207  207                                                 
+CONECT  196  208  208                                                           
+CONECT  197  185  198  204                                                      
+CONECT  198  197  199  200                                                      
+CONECT  199  196  198                                                           
+CONECT  200  198  201  202                                                      
+CONECT  201  200                                                                
+CONECT  202  200  203  203                                                      
+CONECT  203  202  202  204  205                                                 
+CONECT  204  197  203                                                           
+CONECT  205  203  209  210  210                                                 
+CONECT  206  196                                                                
+CONECT  207  196  196                                                           
+CONECT  208  196  196                                                           
+CONECT  209  205                                                                
+CONECT  210  205  205                                                           
+END                                                                             

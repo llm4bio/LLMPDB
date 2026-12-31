@@ -1,0 +1,50 @@
+{
+  "id": 66,
+  "name": "Avacincaptad",
+  "scenario": "Avacincaptad pegol · PEG–适配体",
+  "kind": "混合精度",
+  "sources": "1RNA D11748",
+  "scope": "按核苷序列给出伸展参照，嘧啶 2′-F、嘌呤 2′-OMe 为简化规则，末端 dT 方向近似。另加双臂 PEG 粗粒。未折叠至 C5 结合态。由 1RNA 螺旋步长构造。未加入反离子。修饰见 sequence.txt。",
+  "source_urls": {
+    "1RNA": "https://www.rcsb.org/structure/1RNA",
+    "D11748": "https://www.kegg.jp/entry/D11748"
+  },
+  "modality": "siRNA 与核酸",
+  "group": "混合与简化",
+  "primary": "66_Avacincaptad.pdb",
+  "refinement": {
+    "66_Avacincaptad.pdb": {
+      "method": "按化学拓扑约束键长、键角、手性和平面性，加入短程排斥与位置约束，L-BFGS 分阶段优化。仅优化核酸，双臂 PEG 虚拟珠 PGB 移除共价连线。",
+      "limits": "修饰与末端方向近似，未建 PEG 连接化学和 C5 结合态。指标仅覆盖核酸。",
+      "before": "键长最大偏差 0.123 Å，键角偏差 >15° 共 38 处，非键距 <2.2 Å 共 9 对，手性偏差 0 处",
+      "after": "键长最大偏差 0.015 Å，键角偏差 >15° 共 0 处，非键距 <2.2 Å 共 0 对，手性偏差 0 处"
+    }
+  },
+  "quality": {
+    "66_Avacincaptad.pdb": {
+      "representation": "hybrid",
+      "archive": false,
+      "atoms": 1751,
+      "chains": 3,
+      "heavy_checked": 841,
+      "conect": 935,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 910,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

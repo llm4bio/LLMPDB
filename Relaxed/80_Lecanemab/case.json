@@ -1,0 +1,108 @@
+{
+  "id": 80,
+  "name": "Lecanemab",
+  "scenario": "Lecanemab · 抗体与异质聚集体",
+  "kind": "序列装配",
+  "sources": "1HZH 7Q4B ChEMBL:lecanemab",
+  "scope": "H/L 与 K/M 分别为两臂。抗 Aβ 全抗体。游离态，Fv 使用 ABodyBuilder2 单模型。附 Aβ42 纤维独立参照，未指定结合界面。抗体按序列重建，未加 Fc 糖链。",
+  "source_urls": {
+    "1HZH": "https://www.rcsb.org/structure/1HZH",
+    "7Q4B": "https://www.rcsb.org/structure/7Q4B",
+    "CHEMBL3833321": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3833321"
+  },
+  "modality": "BsAb 与多价抗体",
+  "group": "计算建模",
+  "primary": "80_Lecanemab.pdb",
+  "refinement": {
+    "80_Lecanemab.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 757055.56,
+      "after": 154349.15,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0324,
+      "inversions": 0,
+      "final_geometry_potential": [
+        25986.86,
+        23569.59
+      ]
+    },
+    "80_Lecanemab_7Q4B.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    }
+  },
+  "quality": {
+    "80_Lecanemab.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 10366,
+      "chains": 4,
+      "heavy_checked": 10366,
+      "conect": 16,
+      "gaps": 0,
+      "chiral_centers": 1376,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1346,
+      "intra": {
+        "n": 9296,
+        "min": 1.226,
+        "max": 1.816,
+        "max_deviation": 0.03
+      },
+      "peptide": [
+        1.335,
+        1.367
+      ],
+      "ss": {
+        "n": 16,
+        "min": 2.032,
+        "max": 2.039
+      },
+      "omega_dev": 3.31,
+      "angle_dev": 7.36,
+      "SS_chi3": [
+        86.12,
+        93.4
+      ]
+    },
+    "80_Lecanemab_7Q4B.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 2580,
+      "chains": 10,
+      "heavy_checked": 2580,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 310,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 340,
+      "intra": {
+        "n": 2220,
+        "min": 1.221,
+        "max": 1.796,
+        "max_deviation": 0.077
+      },
+      "peptide": {
+        "n": 330,
+        "min": 1.32,
+        "max": 1.332
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

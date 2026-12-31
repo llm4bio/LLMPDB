@@ -1,0 +1,71 @@
+{
+  "id": 13,
+  "name": "Dulaglutide",
+  "scenario": "度拉糖肽 · Dulaglutide",
+  "kind": "序列装配",
+  "sources": "1E4K 7KI0 D09889",
+  "scope": "双 GLP-1 类似肽–Fc，含两条富 Gly 连接肽。每链 275 aa。保留序列，缺失区和结构域之间的摆放为计算假设，省略糖链。",
+  "source_urls": {
+    "1E4K": "https://www.rcsb.org/structure/1E4K",
+    "7KI0": "https://www.rcsb.org/structure/7KI0",
+    "D09889": "https://www.kegg.jp/entry/D09889"
+  },
+  "modality": "融合蛋白",
+  "group": "计算建模",
+  "primary": "13_Dulaglutide.pdb",
+  "refinement": {
+    "13_Dulaglutide.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 309697.38,
+      "after": 61555.21,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0323,
+      "inversions": 0,
+      "final_geometry_potential": [
+        11285.75,
+        10185.68
+      ]
+    }
+  },
+  "quality": {
+    "13_Dulaglutide.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 4204,
+      "chains": 2,
+      "heavy_checked": 4204,
+      "conect": 6,
+      "gaps": 0,
+      "chiral_centers": 534,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 550,
+      "intra": {
+        "n": 3770,
+        "min": 1.225,
+        "max": 1.824,
+        "max_deviation": 0.033
+      },
+      "peptide": [
+        1.333,
+        1.368
+      ],
+      "ss": {
+        "n": 6,
+        "min": 2.029,
+        "max": 2.036
+      },
+      "omega_dev": 3.02,
+      "angle_dev": 7.46,
+      "SS_chi3": [
+        85.0,
+        97.27
+      ]
+    }
+  }
+}

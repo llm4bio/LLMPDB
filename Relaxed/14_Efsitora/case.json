@@ -1,0 +1,71 @@
+{
+  "id": 14,
+  "name": "Efsitora",
+  "scenario": "Efsitora alfa · 胰岛素–Fc",
+  "kind": "序列装配",
+  "sources": "1E4K 8RRP D13028",
+  "scope": "单链胰岛素 B 段、连接肽、A 段和 Fc 的同源二聚体。每链 299 aa。保留序列，缺失区和结构域之间的摆放为计算假设，省略糖链。",
+  "source_urls": {
+    "1E4K": "https://www.rcsb.org/structure/1E4K",
+    "8RRP": "https://www.rcsb.org/structure/8RRP",
+    "D13028": "https://www.kegg.jp/entry/D13028"
+  },
+  "modality": "融合蛋白",
+  "group": "计算建模",
+  "primary": "14_Efsitora.pdb",
+  "refinement": {
+    "14_Efsitora.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 748748.82,
+      "after": 67418.44,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.032,
+      "inversions": 0,
+      "final_geometry_potential": [
+        13393.06,
+        11511.89
+      ]
+    }
+  },
+  "quality": {
+    "14_Efsitora.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 4500,
+      "chains": 2,
+      "heavy_checked": 4500,
+      "conect": 12,
+      "gaps": 0,
+      "chiral_centers": 558,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 598,
+      "intra": {
+        "n": 4022,
+        "min": 1.223,
+        "max": 1.821,
+        "max_deviation": 0.027
+      },
+      "peptide": [
+        1.334,
+        1.367
+      ],
+      "ss": {
+        "n": 12,
+        "min": 2.029,
+        "max": 2.04
+      },
+      "omega_dev": 3.24,
+      "angle_dev": 8.14,
+      "SS_chi3": [
+        83.56,
+        96.49
+      ]
+    }
+  }
+}

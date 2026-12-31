@@ -1,0 +1,69 @@
+{
+  "id": 30,
+  "name": "Blinatumomab",
+  "scenario": "Blinatumomab · CD19 × CD3",
+  "kind": "序列装配",
+  "sources": " ChEMBL:blinatumomab",
+  "scope": "串联 CD19 × CD3 scFv，采用含末端 His 标签的 ChEMBL 504 aa 版本。scFv 来自 ABodyBuilder2。域间角度为假设。",
+  "source_urls": {
+    "CHEMBL1742992": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1742992"
+  },
+  "modality": "TCE",
+  "group": "计算建模",
+  "primary": "30_Blinatumomab.pdb",
+  "refinement": {
+    "30_Blinatumomab.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 280877.01,
+      "after": 50784.33,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0329,
+      "inversions": 0,
+      "final_geometry_potential": [
+        9425.49,
+        8858.16
+      ]
+    }
+  },
+  "quality": {
+    "30_Blinatumomab.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 3807,
+      "chains": 1,
+      "heavy_checked": 3807,
+      "conect": 4,
+      "gaps": 0,
+      "chiral_centers": 496,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 504,
+      "intra": {
+        "n": 3401,
+        "min": 1.225,
+        "max": 1.814,
+        "max_deviation": 0.026
+      },
+      "peptide": [
+        1.335,
+        1.368
+      ],
+      "ss": {
+        "n": 4,
+        "min": 2.033,
+        "max": 2.037
+      },
+      "omega_dev": 2.54,
+      "angle_dev": 6.31,
+      "SS_chi3": [
+        88.0,
+        91.84
+      ]
+    }
+  }
+}

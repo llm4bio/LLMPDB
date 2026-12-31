@@ -1,0 +1,71 @@
+{
+  "id": 55,
+  "name": "Rilonacept",
+  "scenario": "Rilonacept · 双受体域 IL-1 Trap",
+  "kind": "序列装配",
+  "sources": "1E4K 4DEP ChEMBL:rilonacept",
+  "scope": "IL1RAcP 和 IL1R1 两个胞外域串联，域间连接采用开放态假说。每链 880 aa。保留序列，缺失区和结构域之间的摆放为计算假设，省略糖链。",
+  "source_urls": {
+    "1E4K": "https://www.rcsb.org/structure/1E4K",
+    "4DEP": "https://www.rcsb.org/structure/4DEP",
+    "CHEMBL1201830": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201830"
+  },
+  "modality": "融合蛋白",
+  "group": "计算建模",
+  "primary": "55_Rilonacept.pdb",
+  "refinement": {
+    "55_Rilonacept.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 1052960.99,
+      "after": 199631.56,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0328,
+      "inversions": 0,
+      "final_geometry_potential": [
+        40909.91,
+        35980.62
+      ]
+    }
+  },
+  "quality": {
+    "55_Rilonacept.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 14174,
+      "chains": 2,
+      "heavy_checked": 14174,
+      "conect": 26,
+      "gaps": 0,
+      "chiral_centers": 1904,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1760,
+      "intra": {
+        "n": 12794,
+        "min": 1.225,
+        "max": 1.822,
+        "max_deviation": 0.03
+      },
+      "peptide": [
+        1.333,
+        1.368
+      ],
+      "ss": {
+        "n": 26,
+        "min": 2.03,
+        "max": 2.046
+      },
+      "omega_dev": 5.52,
+      "angle_dev": 11.34,
+      "SS_chi3": [
+        85.0,
+        95.53
+      ]
+    }
+  }
+}

@@ -1,0 +1,177 @@
+REMARK 902 HEAVY ATOM RESTRAINTS / MMFF94S RELAX / SEE SDF FOR BOND ORDERS
+REMARK 900 COMPUTATIONAL CONFORMER / RDKIT / SEE case.json
+HETATM    1  C1  LIN A   1       3.082  -0.275  -3.640  1.00  0.00           C  
+HETATM    2  C2  LIN A   1       3.472   0.613  -2.474  1.00  0.00           C  
+HETATM    3  C3  LIN A   1       2.320   1.290  -1.691  1.00  0.00           C  
+HETATM    4  O1  LIN A   1       2.550   1.875  -0.625  1.00  0.00           O  
+HETATM    5  N1  LIN A   1       1.030   1.258  -2.211  1.00  0.00           N  
+HETATM    6  C4  LIN A   1       0.081   2.263  -1.707  1.00  0.00           C  
+HETATM    7  C5  LIN A   1       0.423   3.574  -2.483  1.00  0.00           C  
+HETATM    8  S1  LIN A   1      -0.022   5.159  -1.710  1.00  0.00           S  
+HETATM    9  S2  LIN A   1      -0.033   6.431  -3.334  1.00  0.00           S  
+HETATM   10  C6  LIN A   1      -1.808   6.770  -3.770  1.00  0.00           C  
+HETATM   11  C7  LIN A   1      -2.807   5.584  -3.826  1.00  0.00           C  
+HETATM   12  C8  LIN A   1      -2.360   4.654  -5.011  1.00  0.00           C  
+HETATM   13  O2  LIN A   1      -2.135   5.145  -6.122  1.00  0.00           O  
+HETATM   14  N2  LIN A   1      -2.201   3.292  -4.816  1.00  0.00           N  
+HETATM   15  C9  LIN A   1      -1.658   2.428  -5.887  1.00  0.00           C  
+HETATM   16  C10 LIN A   1      -1.768   0.863  -5.782  1.00  0.00           C  
+HETATM   17  O3  LIN A   1      -1.867   0.193  -6.812  1.00  0.00           O  
+HETATM   18  N3  LIN A   1      -1.520   0.230  -4.571  1.00  0.00           N  
+HETATM   19  C11 LIN A   1      -1.430  -1.256  -4.518  1.00  0.00           C  
+HETATM   20  C12 LIN A   1      -1.448  -1.849  -3.073  1.00  0.00           C  
+HETATM   21  O4  LIN A   1      -2.451  -2.391  -2.604  1.00  0.00           O  
+HETATM   22  N4  LIN A   1      -0.316  -1.709  -2.308  1.00  0.00           N  
+HETATM   23  C13 LIN A   1      -0.120  -2.379  -0.993  1.00  0.00           C  
+HETATM   24  C14 LIN A   1       0.656  -3.689  -1.196  1.00  0.00           C  
+HETATM   25  S3  LIN A   1       1.263  -4.579   0.290  1.00  0.00           S  
+HETATM   26  S4  LIN A   1      -0.436  -5.182   1.269  1.00  0.00           S  
+HETATM   27  C15 LIN A   1      -0.502  -4.034   2.700  1.00  0.00           C  
+HETATM   28  C16 LIN A   1      -1.891  -3.995   3.362  1.00  0.00           C  
+HETATM   29  N5  LIN A   1      -2.997  -3.812   2.407  1.00  0.00           N  
+HETATM   30  C17 LIN A   1      -3.035  -2.727   1.575  1.00  0.00           C  
+HETATM   31  O5  LIN A   1      -2.141  -1.880   1.592  1.00  0.00           O  
+HETATM   32  C18 LIN A   1      -4.216  -2.650   0.615  1.00  0.00           C  
+HETATM   33  N6  LIN A   1      -3.881  -1.690  -0.425  1.00  0.00           N  
+HETATM   34  C19 LIN A   1      -4.036  -0.345  -0.200  1.00  0.00           C  
+HETATM   35  O6  LIN A   1      -4.579   0.081   0.817  1.00  0.00           O  
+HETATM   36  C20 LIN A   1      -3.521   0.619  -1.287  1.00  0.00           C  
+HETATM   37  N7  LIN A   1      -2.012   0.753  -1.383  1.00  0.00           N  
+HETATM   38  C21 LIN A   1      -1.436   1.918  -1.840  1.00  0.00           C  
+HETATM   39  O7  LIN A   1      -2.196   2.765  -2.307  1.00  0.00           O  
+HETATM   40  C22 LIN A   1      -4.279   0.367  -2.621  1.00  0.00           C  
+HETATM   41  C23 LIN A   1      -5.801   0.371  -2.458  1.00  0.00           C  
+HETATM   42  O8  LIN A   1      -3.964   1.377  -3.590  1.00  0.00           O  
+HETATM   43  C24 LIN A   1      -2.049  -2.894   4.442  1.00  0.00           C  
+HETATM   44  O9  LIN A   1      -3.159  -2.440   4.730  1.00  0.00           O  
+HETATM   45  N8  LIN A   1      -0.927  -2.484   5.117  1.00  0.00           N  
+HETATM   46  C25 LIN A   1      -1.001  -1.400   6.109  1.00  0.00           C  
+HETATM   47  C26 LIN A   1      -1.582  -1.895   7.442  1.00  0.00           C  
+HETATM   48  C27 LIN A   1      -1.977  -0.780   8.381  1.00  0.00           C  
+HETATM   49  C28 LIN A   1      -1.242  -0.527   9.547  1.00  0.00           C  
+HETATM   50  C29 LIN A   1      -1.636   0.485  10.424  1.00  0.00           C  
+HETATM   51  C30 LIN A   1      -2.764   1.246  10.138  1.00  0.00           C  
+HETATM   52  C31 LIN A   1      -3.499   1.021   8.979  1.00  0.00           C  
+HETATM   53  C32 LIN A   1      -3.107   0.006   8.103  1.00  0.00           C  
+HETATM   54  O10 LIN A   1      -3.128   2.209  11.034  1.00  0.00           O  
+HETATM   55  C33 LIN A   1       0.422  -0.900   6.320  1.00  0.00           C  
+HETATM   56  O11 LIN A   1       1.340  -1.570   6.776  1.00  0.00           O  
+HETATM   57  O12 LIN A   1       0.619   0.335   5.810  1.00  0.00           O  
+HETATM   58  C34 LIN A   1       0.684  -1.379  -0.149  1.00  0.00           C  
+HETATM   59  O13 LIN A   1       1.859  -1.131  -0.414  1.00  0.00           O  
+HETATM   60  N9  LIN A   1      -0.023  -0.691   0.811  1.00  0.00           N  
+HETATM   61  C35 LIN A   1       0.554   0.391   1.620  1.00  0.00           C  
+HETATM   62  C36 LIN A   1      -0.421   1.039   2.623  1.00  0.00           C  
+HETATM   63  S5  LIN A   1      -1.993   1.701   1.928  1.00  0.00           S  
+HETATM   64  S6  LIN A   1      -1.643   3.646   1.343  1.00  0.00           S  
+HETATM   65  C37 LIN A   1      -3.235   4.115   0.501  1.00  0.00           C  
+HETATM   66  C38 LIN A   1      -3.265   5.575   0.014  1.00  0.00           C  
+HETATM   67  C39 LIN A   1      -3.661   5.833  -1.493  1.00  0.00           C  
+HETATM   68  O14 LIN A   1      -4.369   6.795  -1.809  1.00  0.00           O  
+HETATM   69  N10 LIN A   1      -3.044   5.075  -2.467  1.00  0.00           N  
+HETATM   70  N11 LIN A   1      -4.206   6.342   0.870  1.00  0.00           N  
+HETATM   71  C40 LIN A   1       1.738  -0.198   2.426  1.00  0.00           C  
+HETATM   72  O15 LIN A   1       1.613  -1.175   3.161  1.00  0.00           O  
+HETATM   73  N12 LIN A   1       2.930   0.442   2.183  1.00  0.00           N  
+HETATM   74  C41 LIN A   1       4.233   0.189   2.811  1.00  0.00           C  
+HETATM   75  C42 LIN A   1       5.268   0.061   1.672  1.00  0.00           C  
+HETATM   76  O16 LIN A   1       6.030   1.005   1.443  1.00  0.00           O  
+HETATM   77  N13 LIN A   1       5.277  -1.056   0.864  1.00  0.00           N  
+HETATM   78  C43 LIN A   1       4.619  -2.336   1.083  1.00  0.00           C  
+HETATM   79  C44 LIN A   1       4.892  -3.139  -0.181  1.00  0.00           C  
+HETATM   80  C45 LIN A   1       6.235  -2.594  -0.655  1.00  0.00           C  
+HETATM   81  C46 LIN A   1       6.157  -1.106  -0.315  1.00  0.00           C  
+HETATM   82  C47 LIN A   1       5.581  -0.313  -1.513  1.00  0.00           C  
+HETATM   83  O17 LIN A   1       6.264   0.015  -2.481  1.00  0.00           O  
+HETATM   84  N14 LIN A   1       4.217  -0.143  -1.484  1.00  0.00           N  
+HETATM   85  C48 LIN A   1       4.387  -0.901   3.868  1.00  0.00           C  
+HETATM   86  C49 LIN A   1       3.913  -0.458   5.233  1.00  0.00           C  
+HETATM   87  O18 LIN A   1       3.190   0.511   5.447  1.00  0.00           O  
+HETATM   88  N15 LIN A   1       4.312  -1.275   6.252  1.00  0.00           N  
+HETATM   89  C50 LIN A   1      -0.221  -1.814  -5.317  1.00  0.00           C  
+HETATM   90  C51 LIN A   1      -0.025  -3.313  -5.228  1.00  0.00           C  
+HETATM   91  C52 LIN A   1       1.220  -3.840  -4.851  1.00  0.00           C  
+HETATM   92  C53 LIN A   1       1.405  -5.220  -4.744  1.00  0.00           C  
+HETATM   93  C54 LIN A   1       0.352  -6.080  -5.027  1.00  0.00           C  
+HETATM   94  C55 LIN A   1      -0.880  -5.583  -5.436  1.00  0.00           C  
+HETATM   95  C56 LIN A   1      -1.065  -4.201  -5.545  1.00  0.00           C  
+HETATM   96  O19 LIN A   1       0.573  -7.420  -4.901  1.00  0.00           O  
+HETATM   97  C57 LIN A   1      -0.155   2.745  -6.104  1.00  0.00           C  
+HETATM   98  C58 LIN A   1       0.335   2.410  -7.516  1.00  0.00           C  
+HETATM   99  C59 LIN A   1       1.753   2.861  -7.747  1.00  0.00           C  
+HETATM  100  O20 LIN A   1       2.181   3.414  -8.745  1.00  0.00           O  
+HETATM  101  O21 LIN A   1       2.590   2.526  -6.742  1.00  0.00           O  
+CONECT    1    2
+CONECT    2    3   84
+CONECT    3    4    4    5
+CONECT    5    6
+CONECT    6    7   38
+CONECT    7    8
+CONECT    8    9
+CONECT    9   10
+CONECT   10   11
+CONECT   11   12   69
+CONECT   12   13   13   14
+CONECT   14   15
+CONECT   15   16   97
+CONECT   16   17   17   18
+CONECT   18   19
+CONECT   19   20   89
+CONECT   20   21   21   22
+CONECT   22   23
+CONECT   23   24   58
+CONECT   24   25
+CONECT   25   26
+CONECT   26   27
+CONECT   27   28
+CONECT   28   29   43
+CONECT   29   30
+CONECT   30   31   31   32
+CONECT   32   33
+CONECT   33   34
+CONECT   34   35   35   36
+CONECT   36   37   40
+CONECT   37   38
+CONECT   38   39   39
+CONECT   40   41   42
+CONECT   43   44   44   45
+CONECT   45   46
+CONECT   46   47   55
+CONECT   47   48
+CONECT   48   49   49   53
+CONECT   49   50
+CONECT   50   51   51
+CONECT   51   52   54
+CONECT   52   53   53
+CONECT   55   56   56   57
+CONECT   58   59   59   60
+CONECT   60   61
+CONECT   61   62   71
+CONECT   62   63
+CONECT   63   64
+CONECT   64   65
+CONECT   65   66
+CONECT   66   67   70
+CONECT   67   68   68   69
+CONECT   71   72   72   73
+CONECT   73   74
+CONECT   74   75   85
+CONECT   75   76   76   77
+CONECT   77   78   81
+CONECT   78   79
+CONECT   79   80
+CONECT   80   81
+CONECT   81   82
+CONECT   82   83   83   84
+CONECT   85   86
+CONECT   86   87   87   88
+CONECT   89   90
+CONECT   90   91   91   95
+CONECT   91   92
+CONECT   92   93   93
+CONECT   93   94   96
+CONECT   94   95   95
+CONECT   97   98
+CONECT   98   99
+CONECT   99  100  100  101
+END

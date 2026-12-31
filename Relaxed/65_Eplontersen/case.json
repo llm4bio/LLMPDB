@@ -1,0 +1,50 @@
+{
+  "id": 65,
+  "name": "Eplontersen",
+  "scenario": "Eplontersen · GalNAc–ASO",
+  "kind": "核酸构象",
+  "sources": "1RNA D12754",
+  "scope": "20 nt，5–10–5 MOE gapmer，13 个硫代磷酸酯，5′ 三价 GalNAc。由 1RNA 螺旋步长构造。硫代位点采用单一示意方向，未加入反离子。修饰见 sequence.txt。",
+  "source_urls": {
+    "1RNA": "https://www.rcsb.org/structure/1RNA",
+    "D12754": "https://www.kegg.jp/entry/D12754"
+  },
+  "modality": "siRNA 与核酸",
+  "group": "计算建模",
+  "primary": "65_Eplontersen.pdb",
+  "refinement": {
+    "65_Eplontersen.pdb": {
+      "method": "按化学拓扑约束键长、键角、手性和平面性，加入短程排斥与位置约束，L-BFGS 分阶段优化。",
+      "limits": "重原子单构象，未模拟溶剂、反离子及硫代磷异构体分布。",
+      "before": "键长最大偏差 0.124 Å，键角偏差 >15° 共 19 处，非键距 <2.2 Å 共 4 对，手性偏差 0 处",
+      "after": "键长最大偏差 0.015 Å，键角偏差 >15° 共 0 处，非键距 <2.2 Å 共 0 对，手性偏差 0 处"
+    }
+  },
+  "quality": {
+    "65_Eplontersen.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 562,
+      "chains": 2,
+      "heavy_checked": 562,
+      "conect": 612,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

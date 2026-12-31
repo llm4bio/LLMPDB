@@ -1,0 +1,70 @@
+{
+  "id": 50,
+  "name": "Tebentafusp",
+  "scenario": "Tebentafusp · TCR–抗 CD3 融合物",
+  "kind": "序列装配",
+  "sources": "6VM7 ChEMBL:tebentafusp",
+  "scope": "TCR α 链与抗 CD3 scFv–TCR β 融合链。6VM7 仅提供 TCR 折叠参照，未引入异源肽。scFv 来自 ABodyBuilder2。域间角度为假设。",
+  "source_urls": {
+    "6VM7": "https://www.rcsb.org/structure/6VM7",
+    "CHEMBL4297990": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297990"
+  },
+  "modality": "TCE",
+  "group": "计算建模",
+  "primary": "50_Tebentafusp.pdb",
+  "refinement": {
+    "50_Tebentafusp.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 399048.77,
+      "after": 53076.17,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0348,
+      "inversions": 0,
+      "final_geometry_potential": [
+        11871.67,
+        10598.66
+      ]
+    }
+  },
+  "quality": {
+    "50_Tebentafusp.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 5365,
+      "chains": 2,
+      "heavy_checked": 5365,
+      "conect": 7,
+      "gaps": 0,
+      "chiral_centers": 695,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 695,
+      "intra": {
+        "n": 4797,
+        "min": 1.228,
+        "max": 1.824,
+        "max_deviation": 0.026
+      },
+      "peptide": [
+        1.336,
+        1.37
+      ],
+      "ss": {
+        "n": 7,
+        "min": 2.032,
+        "max": 2.037
+      },
+      "omega_dev": 3.0,
+      "angle_dev": 4.65,
+      "SS_chi3": [
+        86.31,
+        93.53
+      ]
+    }
+  }
+}

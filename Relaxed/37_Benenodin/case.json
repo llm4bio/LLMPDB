@@ -1,0 +1,93 @@
+{
+  "id": 37,
+  "name": "Benenodin",
+  "scenario": "套索肽 Benenodin-1 · 双穿环态",
+  "kind": "实验回放",
+  "sources": "5TJ1 6B5W",
+  "scope": "Benenodin-1-dC5 两个穿环态。各 PDB 取首个构象，CIF 含完整 NMR 集合。",
+  "source_urls": {
+    "5TJ1": "https://www.rcsb.org/structure/5TJ1",
+    "6B5W": "https://www.rcsb.org/structure/6B5W"
+  },
+  "modality": "拓扑与大组装",
+  "group": "实验坐标",
+  "primary": "37_Benenodin_5TJ1.pdb",
+  "refinement": {
+    "37_Benenodin_5TJ1.pdb": {
+      "before": "显式连接 1，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 1，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "37_Benenodin_6B5W.pdb": {
+      "before": "显式连接 1，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 1，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    }
+  },
+  "quality": {
+    "37_Benenodin_5TJ1.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 282,
+      "chains": 1,
+      "heavy_checked": 141,
+      "conect": 1,
+      "gaps": 0,
+      "chiral_centers": 18,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 141,
+      "zero_occupancy": 0,
+      "standard_residues": 19,
+      "intra": {
+        "n": 125,
+        "min": 1.228,
+        "max": 1.81,
+        "max_deviation": 0.02
+      },
+      "peptide": {
+        "n": 18,
+        "min": 1.334,
+        "max": 1.336
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "37_Benenodin_6B5W.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 282,
+      "chains": 1,
+      "heavy_checked": 141,
+      "conect": 1,
+      "gaps": 0,
+      "chiral_centers": 18,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 141,
+      "zero_occupancy": 0,
+      "standard_residues": 19,
+      "intra": {
+        "n": 125,
+        "min": 1.228,
+        "max": 1.811,
+        "max_deviation": 0.021
+      },
+      "peptide": {
+        "n": 18,
+        "min": 1.334,
+        "max": 1.336
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

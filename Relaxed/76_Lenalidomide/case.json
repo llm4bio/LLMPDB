@@ -1,0 +1,56 @@
+{
+  "id": 76,
+  "name": "Lenalidomide",
+  "scenario": "Lenalidomide · 分子胶",
+  "kind": "实验回放",
+  "sources": "5FQD",
+  "scope": "来那度胺介导的 CRBN–CK1α 招募复合物。",
+  "source_urls": {
+    "5FQD": "https://www.rcsb.org/structure/5FQD"
+  },
+  "modality": "小分子与金属药物",
+  "group": "实验坐标",
+  "primary": "76_Lenalidomide_5FQD.pdb",
+  "refinement": {
+    "76_Lenalidomide_5FQD.pdb": {
+      "before": "显式连接 8，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 8，重原子 <1.15 Å 有 0 对，调整 8 原子，最大 0.25 Å",
+      "method": "沿原键轴将 8 处 Met / Ile 末端键长调整至参考值，保留原始位移参数",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。金属连接表示配位。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    }
+  },
+  "quality": {
+    "76_Lenalidomide_5FQD.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 23544,
+      "chains": 6,
+      "heavy_checked": 23544,
+      "conect": 8,
+      "gaps": 14,
+      "chiral_centers": 3085,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 2915,
+      "metal_contacts": 8,
+      "intra": {
+        "n": 20778,
+        "min": 1.196,
+        "max": 1.958,
+        "max_deviation": 0.148
+      },
+      "peptide": {
+        "n": 2895,
+        "min": 1.301,
+        "max": 1.38
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

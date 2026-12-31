@@ -1,0 +1,248 @@
+{
+  "id": 72,
+  "name": "Glatiramer",
+  "scenario": "Glatiramer acetate · 随机多肽混合物",
+  "kind": "序列装配",
+  "sources": "COPAXONE",
+  "scope": "按 Glu/Ala/Tyr/Lys 的 0.141/0.427/0.095/0.338 摩尔比例归一化抽样。5 条示例链长 45–65 aa，序列和构象均为模拟样本，不代表批次组成。",
+  "source_urls": {
+    "COPAXONE": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aa88f583-4f5f-433b-80b4-1f4c9fb28357"
+  },
+  "modality": "特殊多肽",
+  "group": "计算建模",
+  "primary": "72_Glatiramer_sample1.pdb",
+  "refinement": {
+    "72_Glatiramer_sample1.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 28343.32,
+      "after": 11545.86,
+      "unit": "kJ/mol",
+      "polish": [
+        481.15,
+        317.89
+      ],
+      "max_bond_error": 0.0157,
+      "inversions": 0
+    },
+    "72_Glatiramer_sample2.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 53098.72,
+      "after": 10776.68,
+      "unit": "kJ/mol",
+      "polish": [
+        1660.24,
+        1340.37
+      ],
+      "max_bond_error": 0.0276,
+      "inversions": 0
+    },
+    "72_Glatiramer_sample3.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 38722.94,
+      "after": 14838.2,
+      "unit": "kJ/mol",
+      "polish": [
+        1421.18,
+        1083.48
+      ],
+      "max_bond_error": 0.0252,
+      "inversions": 0
+    },
+    "72_Glatiramer_sample4.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 37088.18,
+      "after": 14303.08,
+      "unit": "kJ/mol",
+      "polish": [
+        1026.02,
+        795.85
+      ],
+      "max_bond_error": 0.0234,
+      "inversions": 0
+    },
+    "72_Glatiramer_sample5.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 55441.14,
+      "after": 15663.51,
+      "unit": "kJ/mol",
+      "polish": [
+        1272.6,
+        1044.27
+      ],
+      "max_bond_error": 0.0255,
+      "inversions": 0
+    }
+  },
+  "quality": {
+    "72_Glatiramer_sample1.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 346,
+      "chains": 1,
+      "heavy_checked": 346,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 45,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 45,
+      "intra": {
+        "n": 301,
+        "min": 1.229,
+        "max": 1.537,
+        "max_deviation": 0.021
+      },
+      "peptide": [
+        1.336,
+        1.346
+      ],
+      "ss": {
+        "n": 0
+      },
+      "omega_dev": 2.12,
+      "angle_dev": 3.97,
+      "SS_chi3": []
+    },
+    "72_Glatiramer_sample2.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 405,
+      "chains": 1,
+      "heavy_checked": 405,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 50,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 50,
+      "intra": {
+        "n": 365,
+        "min": 1.226,
+        "max": 1.544,
+        "max_deviation": 0.028
+      },
+      "peptide": [
+        1.336,
+        1.347
+      ],
+      "ss": {
+        "n": 0
+      },
+      "omega_dev": 2.2,
+      "angle_dev": 7.9,
+      "SS_chi3": []
+    },
+    "72_Glatiramer_sample3.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 438,
+      "chains": 1,
+      "heavy_checked": 438,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 55,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 55,
+      "intra": {
+        "n": 389,
+        "min": 1.229,
+        "max": 1.547,
+        "max_deviation": 0.025
+      },
+      "peptide": [
+        1.335,
+        1.351
+      ],
+      "ss": {
+        "n": 0
+      },
+      "omega_dev": 3.2,
+      "angle_dev": 5.97,
+      "SS_chi3": []
+    },
+    "72_Glatiramer_sample4.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 425,
+      "chains": 1,
+      "heavy_checked": 425,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 60,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 60,
+      "intra": {
+        "n": 369,
+        "min": 1.229,
+        "max": 1.539,
+        "max_deviation": 0.024
+      },
+      "peptide": [
+        1.336,
+        1.349
+      ],
+      "ss": {
+        "n": 0
+      },
+      "omega_dev": 2.74,
+      "angle_dev": 4.87,
+      "SS_chi3": []
+    },
+    "72_Glatiramer_sample5.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 479,
+      "chains": 1,
+      "heavy_checked": 479,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 65,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 65,
+      "intra": {
+        "n": 421,
+        "min": 1.229,
+        "max": 1.549,
+        "max_deviation": 0.026
+      },
+      "peptide": [
+        1.332,
+        1.351
+      ],
+      "ss": {
+        "n": 0
+      },
+      "omega_dev": 2.56,
+      "angle_dev": 8.09,
+      "SS_chi3": []
+    }
+  }
+}

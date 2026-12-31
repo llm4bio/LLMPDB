@@ -1,0 +1,70 @@
+{
+  "id": 23,
+  "name": "Pegaspargase",
+  "scenario": "Pegaspargase · 四聚体酶",
+  "kind": "混合精度",
+  "sources": "3ECA+ ONCASPAR",
+  "scope": "大肠杆菌天冬酰胺酶四聚体，每条链选 18 个 Lys，共 72 条约 5 kDa PEG。共用 P 链编号，每 114 珠为一臂。每个 PEG 珠代表一个乙二醇重复单元。柔性链以随机游走初始化。",
+  "source_urls": {
+    "3ECA+": "https://www.rcsb.org/structure/3ECA",
+    "ONCASPAR": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ac7b6a6f-6ddb-48c6-8088-d8a8e3fea6ce"
+  },
+  "modality": "聚合物与糖链",
+  "group": "混合与简化",
+  "primary": "23_Pegaspargase.pdb",
+  "refinement": {
+    "23_Pegaspargase.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。 X 代表虚拟珠，连接表单独保存。",
+      "before": 214742.13,
+      "after": 19345.8,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 4,
+      "max_bond_error": 0.0257,
+      "inversions": 0
+    }
+  },
+  "quality": {
+    "23_Pegaspargase.pdb": {
+      "representation": "hybrid",
+      "archive": false,
+      "atoms": 17932,
+      "chains": 5,
+      "heavy_checked": 9724,
+      "conect": 4,
+      "gaps": 0,
+      "chiral_centers": 1380,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 8208,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1304,
+      "intra": {
+        "n": 8572,
+        "min": 1.226,
+        "max": 1.814,
+        "max_deviation": 0.026
+      },
+      "peptide": [
+        1.333,
+        1.36
+      ],
+      "ss": {
+        "n": 4,
+        "min": 2.031,
+        "max": 2.033
+      },
+      "omega_dev": 2.45,
+      "angle_dev": 3.77,
+      "SS_chi3": [
+        87.74,
+        88.81
+      ]
+    }
+  }
+}

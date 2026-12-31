@@ -1,0 +1,86 @@
+{
+  "id": 67,
+  "name": "circRNA",
+  "scenario": "环状 RNA · 闭合拓扑",
+  "kind": "骨架模型",
+  "sources": "7SLQ",
+  "scope": "独立的 65 点闭环演示，每核苷以 C4′ 表示。7SLQ 的 R 链仅见 51 个核苷，缺实体位置 8–21。为展示闭环而重排两端和缺口。端部连接是示意，未复原真实端基化学。另附原始 RNP。",
+  "source_urls": {
+    "7SLQ": "https://www.rcsb.org/structure/7SLQ"
+  },
+  "modality": "siRNA 与核酸",
+  "group": "混合与简化",
+  "primary": "67_circRNA.pdb",
+  "refinement": {
+    "67_circRNA.pdb": {
+      "method": "约束相邻点步长、局部弯曲及原位，加入非相邻点排斥，分阶段 L-BFGS 优化。虚拟路径另存 CSV。",
+      "limits": "仅 C4′ 闭环轨迹，闭环端基和缺失区为示意。",
+      "before": "轨迹步长最大偏差 0.017 Å，非相邻点最短距离 7.15 Å",
+      "after": "轨迹步长最大偏差 0.001 Å，非相邻点最短距离 7.16 Å"
+    },
+    "67_circRNA_7SLQ.pdb": {
+      "before": "显式连接 1，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 1，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    }
+  },
+  "quality": {
+    "67_circRNA.pdb": {
+      "representation": "trace",
+      "archive": false,
+      "atoms": 65,
+      "chains": 1,
+      "heavy_checked": 0,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "67_circRNA_7SLQ.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 5451,
+      "chains": 3,
+      "heavy_checked": 5451,
+      "conect": 1,
+      "gaps": 4,
+      "chiral_centers": 582,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 558,
+      "intra": {
+        "n": 3876,
+        "min": 1.21,
+        "max": 1.811,
+        "max_deviation": 0.069
+      },
+      "peptide": {
+        "n": 552,
+        "min": 1.294,
+        "max": 1.38
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

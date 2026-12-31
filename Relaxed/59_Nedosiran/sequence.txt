@@ -1,0 +1,3 @@
+S 5prime to 3prime: Am Um Gf Um Uf Gm Um Cf Cf Uf Uf Um Uf Um Af Um Cf Um Gm Am Gm Cm Am Gm Cm Cm Gz Az Az Az Gm Gm Cm Um Gm Cm; PS after [1, 2]
+G 5prime to 3prime: Um Cf Af Gf Af Um Af Am Af Af Am Gm Gm Af Cm Af Am Cf Am Um Gm Gm; PS after [1, 2, 21, 20]
+m OMe; f F; d deoxy; e MOE; x deoxy; z GalNAc; T thymine.

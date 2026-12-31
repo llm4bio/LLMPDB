@@ -1,0 +1,56 @@
+{
+  "id": 68,
+  "name": "Cyclosporin",
+  "scenario": "环孢素 A · 首尾成环",
+  "kind": "实验回放",
+  "sources": "1MF8",
+  "scope": "环孢素 A、亲环素与钙调神经磷酸酶。",
+  "source_urls": {
+    "1MF8": "https://www.rcsb.org/structure/1MF8"
+  },
+  "modality": "特殊多肽",
+  "group": "实验坐标",
+  "primary": "68_Cyclosporin_1MF8.pdb",
+  "refinement": {
+    "68_Cyclosporin_1MF8.pdb": {
+      "before": "显式连接 36，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 34，重原子 <1.15 Å 有 0 对",
+      "method": "保留实验坐标，省略 2 条超过 2.75 Å 的弱钙配位 CONECT",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。金属连接表示配位。完整配位记录见原始 CIF。"
+    }
+  },
+  "quality": {
+    "68_Cyclosporin_1MF8.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 5522,
+      "chains": 4,
+      "heavy_checked": 5453,
+      "conect": 34,
+      "gaps": 0,
+      "chiral_centers": 695,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 69,
+      "standard_residues": 682,
+      "metal_contacts": 23,
+      "intra": {
+        "n": 4818,
+        "min": 1.203,
+        "max": 1.836,
+        "max_deviation": 0.09
+      },
+      "peptide": {
+        "n": 677,
+        "min": 1.301,
+        "max": 1.364
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

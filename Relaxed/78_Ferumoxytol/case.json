@@ -1,0 +1,49 @@
+{
+  "id": 78,
+  "name": "Ferumoxytol",
+  "scenario": "Ferumoxytol · 无机核与聚糖外壳",
+  "kind": "粗粒示意",
+  "sources": "FERAHEME",
+  "scope": "23 nm 颗粒示例，约 7 nm 氧化铁核心 FER，GLY 代表外层多糖的体积采样。采样点数量只控制图形密度，不能解读为实际化学计量。",
+  "source_urls": {
+    "FERAHEME": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=32b0e320-a739-11dc-a704-0002a5d5c51b"
+  },
+  "modality": "纳米制剂与细胞药物",
+  "group": "混合与简化",
+  "primary": "78_Ferumoxytol.pdb",
+  "refinement": {
+    "78_Ferumoxytol.pdb": {
+      "method": "近邻弹簧、径向与原位约束、分类型短程排斥，分阶段 L-BFGS 优化采样点间距。",
+      "limits": "粒子点代表体积或表面采样，排斥阈值按示意尺度设定，无法推断原子成键和化学计量。",
+      "before": "最近点距 9.15 Å，短于各类点排斥阈值 98% 的点对 43 对",
+      "after": "最近点距 9.94 Å，短于各类点排斥阈值 98% 的点对 0 对"
+    }
+  },
+  "quality": {
+    "78_Ferumoxytol.pdb": {
+      "representation": "beads",
+      "archive": false,
+      "atoms": 6562,
+      "chains": 12,
+      "heavy_checked": 0,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 6562,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

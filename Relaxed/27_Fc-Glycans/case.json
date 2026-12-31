@@ -1,0 +1,69 @@
+{
+  "id": 27,
+  "name": "Fc-Glycans",
+  "scenario": "抗体 Fc 不对称糖基化",
+  "kind": "原子补建",
+  "sources": "1E4K",
+  "scope": "A/B 为 Fc，C 为受体。D 保留九糖，E 删除原第 6、9 位末端糖，形成非对称示例。",
+  "source_urls": {
+    "1E4K": "https://www.rcsb.org/structure/1E4K"
+  },
+  "modality": "聚合物与糖链",
+  "group": "计算建模",
+  "primary": "27_Fc-Glycans.pdb",
+  "refinement": {
+    "27_Fc-Glycans.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。",
+      "before": 54148.24,
+      "after": 14839.78,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 7,
+      "max_bond_error": 0.0291,
+      "inversions": 0
+    }
+  },
+  "quality": {
+    "27_Fc-Glycans.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 5021,
+      "chains": 5,
+      "heavy_checked": 5021,
+      "conect": 222,
+      "gaps": 0,
+      "chiral_centers": 632,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 604,
+      "intra": {
+        "n": 4355,
+        "min": 1.227,
+        "max": 1.818,
+        "max_deviation": 0.029
+      },
+      "peptide": [
+        1.331,
+        1.362
+      ],
+      "ss": {
+        "n": 7,
+        "min": 2.032,
+        "max": 2.036
+      },
+      "omega_dev": 3.06,
+      "angle_dev": 10.8,
+      "SS_chi3": [
+        85.67,
+        92.6
+      ]
+    }
+  }
+}

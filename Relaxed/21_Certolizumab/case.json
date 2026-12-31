@@ -1,0 +1,101 @@
+{
+  "id": 21,
+  "name": "Certolizumab",
+  "scenario": "Certolizumab pegol · TNF",
+  "kind": "混合精度",
+  "sources": "5WUX CIMZIA",
+  "scope": "H/L 为 Fab，E/F/G 为 TNF。X 三个珠近似缺失铰链与分叉点，P/Q 各约 20 kDa PEG。每个 PEG 珠代表一个乙二醇重复单元。柔性链以随机游走初始化。",
+  "source_urls": {
+    "5WUX": "https://www.rcsb.org/structure/5WUX",
+    "CIMZIA": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b4c2c9dc-a0bb-4d64-a667-a67ebe88392d"
+  },
+  "modality": "聚合物与糖链",
+  "group": "混合与简化",
+  "primary": "21_Certolizumab.pdb",
+  "refinement": {
+    "21_Certolizumab.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。 X 代表虚拟珠，连接表单独保存。",
+      "before": 450801.61,
+      "after": 19489.45,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [
+        [
+          "H",
+          132,
+          139,
+          "SSKSTSGG"
+        ],
+        [
+          "E",
+          102,
+          110,
+          "QRETPEGAE"
+        ],
+        [
+          "E",
+          29,
+          32,
+          "LNRR"
+        ],
+        [
+          "F",
+          103,
+          110,
+          "RETPEGAE"
+        ],
+        [
+          "G",
+          103,
+          110,
+          "RETPEGAE"
+        ]
+      ],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 7,
+      "max_bond_error": 0.0388,
+      "inversions": 0
+    }
+  },
+  "quality": {
+    "21_Certolizumab.pdb": {
+      "representation": "hybrid",
+      "archive": false,
+      "atoms": 7698,
+      "chains": 8,
+      "heavy_checked": 6785,
+      "conect": 7,
+      "gaps": 0,
+      "chiral_centers": 897,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 913,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 880,
+      "intra": {
+        "n": 6067,
+        "min": 1.22,
+        "max": 1.822,
+        "max_deviation": 0.039
+      },
+      "peptide": [
+        1.323,
+        1.365
+      ],
+      "ss": {
+        "n": 7,
+        "min": 2.032,
+        "max": 2.045
+      },
+      "omega_dev": 3.44,
+      "angle_dev": 12.71,
+      "SS_chi3": [
+        87.41,
+        94.95
+      ]
+    }
+  }
+}

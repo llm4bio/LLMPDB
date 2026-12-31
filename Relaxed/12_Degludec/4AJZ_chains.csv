@@ -1,0 +1,16 @@
+part,pdb_chain,source_chain,atoms
+1,A,A,163
+1,B,AA,163
+1,C,AB,163
+1,D,B,239
+1,E,BA,239
+1,F,BB,239
+1,G,E,1
+1,H,EA,1
+1,I,EB,1
+1,J,I,12
+1,K,IA,12
+1,L,IB,12
+1,M,J,18
+1,N,JA,18
+1,O,JB,18

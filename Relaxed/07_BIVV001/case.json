@@ -1,0 +1,90 @@
+{
+  "id": 7,
+  "name": "BIVV001",
+  "scenario": "BIVV001 · Efanesoctocog alfa",
+  "kind": "骨架模型",
+  "sources": "7KWO 1E4K",
+  "scope": "主文件为成熟片段 Cα 模型，按实体序列编号 A20–1965、V764–1646。实验核心与 Fc 提供坐标约束，XTEN 等缺口插值，硫酸化 Tyr 简化为 Tyr。另附 7KWO 原始实验参照。",
+  "source_urls": {
+    "7KWO": "https://www.rcsb.org/structure/7KWO",
+    "1E4K": "https://www.rcsb.org/structure/1E4K"
+  },
+  "modality": "融合蛋白",
+  "group": "混合与简化",
+  "primary": "07_BIVV001.pdb",
+  "refinement": {
+    "07_BIVV001.pdb": {
+      "method": "约束相邻点步长、局部弯曲及原位，加入非相邻点排斥，分阶段 L-BFGS 优化。虚拟路径另存 CSV。",
+      "limits": "仅 Cα 轨迹，XTEN 和缺失区插值。",
+      "before": "轨迹步长最大偏差 0.017 Å，非相邻点最短距离 2.99 Å",
+      "after": "轨迹步长最大偏差 0.019 Å，非相邻点最短距离 3.99 Å"
+    },
+    "07_BIVV001_7KWO.pdb": {
+      "before": "显式连接 56，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 56，重原子 <1.15 Å 有 0 对，调整 41 原子，最大 0.31 Å",
+      "method": "局部约束优化 Cys776–804 二硫键邻域",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。金属连接表示配位。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    }
+  },
+  "quality": {
+    "07_BIVV001.pdb": {
+      "representation": "trace",
+      "archive": false,
+      "atoms": 2829,
+      "chains": 2,
+      "heavy_checked": 0,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "07_BIVV001_7KWO.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 13469,
+      "chains": 3,
+      "heavy_checked": 13469,
+      "conect": 56,
+      "gaps": 12,
+      "chiral_centers": 1748,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1677,
+      "metal_contacts": 16,
+      "intra": {
+        "n": 12057,
+        "min": 1.215,
+        "max": 1.815,
+        "max_deviation": 0.054
+      },
+      "peptide": {
+        "n": 1662,
+        "min": 1.315,
+        "max": 1.352
+      },
+      "ss": {
+        "n": 32,
+        "min": 2.027,
+        "max": 2.041
+      }
+    }
+  }
+}

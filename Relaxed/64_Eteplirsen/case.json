@@ -1,0 +1,50 @@
+{
+  "id": 64,
+  "name": "Eteplirsen",
+  "scenario": "Eteplirsen · PMO 骨架",
+  "kind": "化学构象",
+  "sources": "D09900 EXONDYS",
+  "scope": "30 个吗啉代单元，二甲氨基磷酰二胺连接，含 5′ 端帽。按说明书分子图生成单链构象。磷手性为随机抽样，未计算杂交态。按单元生成三维结构后拼接，初次有限步 MMFF 未收敛，随后按化学拓扑完成约束几何优化。",
+  "source_urls": {
+    "D09900": "https://www.kegg.jp/entry/D09900",
+    "EXONDYS": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=33bff678-7829-479e-9110-b8e33a0bc0aa"
+  },
+  "modality": "siRNA 与核酸",
+  "group": "计算建模",
+  "primary": "64_Eteplirsen.pdb",
+  "refinement": {
+    "64_Eteplirsen.pdb": {
+      "method": "按化学拓扑约束键长、键角、手性和平面性，加入短程排斥与位置约束，L-BFGS 分阶段优化。",
+      "limits": "磷手性沿用初始采样，单链构象未模拟溶剂与杂交。以 SDF 为键级依据。",
+      "before": "键长最大偏差 0.034 Å，键角偏差 >15° 共 0 处，非键距 <2.2 Å 共 34 对，手性偏差 0 处",
+      "after": "键长最大偏差 0.016 Å，键角偏差 >15° 共 0 处，非键距 <2.2 Å 共 0 对，手性偏差 0 处"
+    }
+  },
+  "quality": {
+    "64_Eteplirsen.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 693,
+      "chains": 1,
+      "heavy_checked": 693,
+      "conect": 769,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

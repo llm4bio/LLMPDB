@@ -1,0 +1,129 @@
+{
+  "id": 42,
+  "name": "AAV2",
+  "scenario": "AAV2 · 壳体装配回放",
+  "kind": "实验回放",
+  "sources": "1LP3+",
+  "scope": "AAV2 生物装配 1，60 个亚基的已解析壳体区域。完整 CIF 含 249,120 个原子，PDB 分为 3 片。",
+  "source_urls": {
+    "1LP3+": "https://www.rcsb.org/structure/1LP3"
+  },
+  "modality": "拓扑与大组装",
+  "group": "实验坐标",
+  "primary": "42_AAV2_1LP3_bio1.cif",
+  "refinement": {
+    "42_AAV2_1LP3_bio1_part01.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "42_AAV2_1LP3_bio1_part02.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "42_AAV2_1LP3_bio1_part03.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    }
+  },
+  "quality": {
+    "42_AAV2_1LP3_bio1_part01.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 87192,
+      "chains": 21,
+      "heavy_checked": 87192,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 11466,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 10899,
+      "intra": {
+        "n": 78897,
+        "min": 1.185,
+        "max": 1.929,
+        "max_deviation": 0.137
+      },
+      "peptide": {
+        "n": 10878,
+        "min": 1.298,
+        "max": 1.37
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "42_AAV2_1LP3_bio1_part02.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 87192,
+      "chains": 21,
+      "heavy_checked": 87192,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 11466,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 10899,
+      "intra": {
+        "n": 78897,
+        "min": 1.185,
+        "max": 1.929,
+        "max_deviation": 0.137
+      },
+      "peptide": {
+        "n": 10878,
+        "min": 1.298,
+        "max": 1.37
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "42_AAV2_1LP3_bio1_part03.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 74736,
+      "chains": 18,
+      "heavy_checked": 74736,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 9828,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 9342,
+      "intra": {
+        "n": 67626,
+        "min": 1.185,
+        "max": 1.929,
+        "max_deviation": 0.137
+      },
+      "peptide": {
+        "n": 9324,
+        "min": 1.298,
+        "max": 1.37
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

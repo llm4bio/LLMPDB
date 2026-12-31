@@ -1,0 +1,77 @@
+{
+  "id": 22,
+  "name": "Pegfilgrastim",
+  "scenario": "Pegfilgrastim · G-CSF",
+  "kind": "混合精度",
+  "sources": "2D9Q+ D06889",
+  "scope": "N 端 20 kDa PEG 的 G-CSF。保留一个受体域。每个 PEG 珠代表一个乙二醇重复单元。柔性链以随机游走初始化。",
+  "source_urls": {
+    "2D9Q+": "https://www.rcsb.org/structure/2D9Q",
+    "D06889": "https://www.kegg.jp/entry/D06889"
+  },
+  "modality": "聚合物与糖链",
+  "group": "混合与简化",
+  "primary": "22_Pegfilgrastim.pdb",
+  "refinement": {
+    "22_Pegfilgrastim.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。 X 代表虚拟珠，连接表单独保存。",
+      "before": 188210.14,
+      "after": 10536.11,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [
+        [
+          "B",
+          215,
+          221,
+          "SPEAAPP"
+        ]
+      ],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 7,
+      "max_bond_error": 0.0278,
+      "inversions": 0
+    }
+  },
+  "quality": {
+    "22_Pegfilgrastim.pdb": {
+      "representation": "hybrid",
+      "archive": false,
+      "atoms": 4152,
+      "chains": 3,
+      "heavy_checked": 3697,
+      "conect": 9,
+      "gaps": 0,
+      "chiral_centers": 491,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 455,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 481,
+      "intra": {
+        "n": 3317,
+        "min": 1.228,
+        "max": 1.818,
+        "max_deviation": 0.027
+      },
+      "peptide": [
+        1.333,
+        1.363
+      ],
+      "ss": {
+        "n": 9,
+        "min": 2.031,
+        "max": 2.037
+      },
+      "omega_dev": 4.46,
+      "angle_dev": 8.05,
+      "SS_chi3": [
+        87.45,
+        95.91
+      ]
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "id": 3,
+  "name": "T-DM1",
+  "scenario": "T-DM1 · 恩美曲妥珠单抗",
+  "kind": "偶联假说",
+  "sources": "1HZH 1N8Z PubChem:11343137 ChEMBL:trastuzumab-emtansine",
+  "scope": "H/L 与 K/M 分别为两臂。A 为 HER2 胞外域。曲妥珠单抗骨架，选取四个表面 Lys 连接 MCC–DM1，DAR4 的一种假设异构体。载荷 P 起按字母顺序对应 H329, L169, K343, M169。新增立体中心与载荷构象仅作示例。抗体按序列重建，未加 Fc 糖链。重链采用 449 aa 版本。",
+  "source_urls": {
+    "1HZH": "https://www.rcsb.org/structure/1HZH",
+    "1N8Z": "https://www.rcsb.org/structure/1N8Z",
+    "PubChem:11343137": "https://pubchem.ncbi.nlm.nih.gov/compound/11343137",
+    "CHEMBL1743082": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1743082"
+  },
+  "modality": "偶联药物",
+  "group": "计算建模",
+  "primary": "03_T-DM1.pdb",
+  "refinement": {
+    "03_T-DM1.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。",
+      "before": 779409.04,
+      "after": 44592.57,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [
+        [
+          "A",
+          581,
+          590,
+          "GVKPDLSYMP"
+        ],
+        [
+          "A",
+          361,
+          364,
+          "GDPA"
+        ],
+        [
+          "A",
+          303,
+          305,
+          "EDG"
+        ],
+        [
+          "A",
+          102,
+          110,
+          "NNTTPVTGA"
+        ]
+      ],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 23,
+      "max_bond_error": 0.0357,
+      "inversions": 0
+    }
+  },
+  "quality": {
+    "03_T-DM1.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 15160,
+      "chains": 9,
+      "heavy_checked": 15160,
+      "conect": 327,
+      "gaps": 0,
+      "chiral_centers": 1994,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1933,
+      "intra": {
+        "n": 13346,
+        "min": 1.225,
+        "max": 1.827,
+        "max_deviation": 0.029
+      },
+      "peptide": [
+        1.328,
+        1.37
+      ],
+      "ss": {
+        "n": 39,
+        "min": 2.032,
+        "max": 2.042
+      },
+      "omega_dev": 6.97,
+      "angle_dev": 7.43,
+      "SS_chi3": [
+        87.41,
+        92.92
+      ]
+    }
+  }
+}

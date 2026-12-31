@@ -1,0 +1,124 @@
+{
+  "id": 1,
+  "name": "MariTide",
+  "scenario": "MariTide · AMG 133",
+  "kind": "混合精度",
+  "sources": "6DKJ 7KI0 1HZH D13331 CHEMBL5314751",
+  "scope": "抗体 H/L、K/M 按与 6DKJ 一致的 D13331 序列，采用 ChEMBL 所示 295–305 二硫键，C 为 GIPR 胞外域。P/Q 使用 7KI0 肽段代理，X/Y 为连接珠。K341 锚点、肽及连接化学为假设，未复原 cafraglutide 的确切结构。重链 68/278/426 和轻链 98 采用 KEGG 及 6DKJ 的 Phe。",
+  "source_urls": {
+    "6DKJ": "https://www.rcsb.org/structure/6DKJ",
+    "7KI0": "https://www.rcsb.org/structure/7KI0",
+    "1HZH": "https://www.rcsb.org/structure/1HZH",
+    "D13331": "https://www.kegg.jp/entry/D13331",
+    "CHEMBL5314751": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5314751"
+  },
+  "modality": "偶联药物",
+  "group": "混合与简化",
+  "primary": "01_MariTide.pdb",
+  "refinement": {
+    "01_MariTide.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。 X 代表虚拟珠，连接表单独保存。",
+      "before": 584706.52,
+      "after": 34755.76,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 3,
+      "max_bond_error": 0.0423,
+      "inversions": 0
+    },
+    "01_MariTide_scaffold.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。",
+      "before": 573329.72,
+      "after": 33313.01,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 3,
+      "max_bond_error": 0.0423,
+      "inversions": 0
+    }
+  },
+  "quality": {
+    "01_MariTide.pdb": {
+      "representation": "hybrid",
+      "archive": false,
+      "atoms": 11496,
+      "chains": 9,
+      "heavy_checked": 11482,
+      "conect": 35,
+      "gaps": 0,
+      "chiral_centers": 1522,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 14,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1488,
+      "intra": {
+        "n": 10286,
+        "min": 1.226,
+        "max": 1.841,
+        "max_deviation": 0.042
+      },
+      "peptide": [
+        1.327,
+        1.373
+      ],
+      "ss": {
+        "n": 21,
+        "min": 2.031,
+        "max": 2.054
+      },
+      "omega_dev": 4.87,
+      "angle_dev": 8.41,
+      "SS_chi3": [
+        83.3,
+        101.24
+      ]
+    },
+    "01_MariTide_scaffold.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 11010,
+      "chains": 5,
+      "heavy_checked": 11010,
+      "conect": 21,
+      "gaps": 0,
+      "chiral_centers": 1464,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1430,
+      "intra": {
+        "n": 9872,
+        "min": 1.226,
+        "max": 1.84,
+        "max_deviation": 0.043
+      },
+      "peptide": [
+        1.327,
+        1.372
+      ],
+      "ss": {
+        "n": 21,
+        "min": 2.031,
+        "max": 2.054
+      },
+      "omega_dev": 4.75,
+      "angle_dev": 8.38,
+      "SS_chi3": [
+        83.32,
+        101.22
+      ]
+    }
+  }
+}

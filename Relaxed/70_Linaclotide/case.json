@@ -1,0 +1,50 @@
+{
+  "id": 70,
+  "name": "Linaclotide",
+  "scenario": "Linaclotide · 指定三对二硫键",
+  "kind": "化学构象",
+  "sources": "PubChem CID 16158208",
+  "scope": "利那洛肽的三对二硫键由输入分子图指定。RDKit ETKDG 单构象，分子式 C59H79N15O21S6。键级和立体标记见 SDF。",
+  "source_urls": {
+    "PubChem:16158208": "https://pubchem.ncbi.nlm.nih.gov/compound/16158208"
+  },
+  "modality": "特殊多肽",
+  "group": "计算建模",
+  "primary": "70_Linaclotide.pdb",
+  "refinement": {
+    "70_Linaclotide.pdb": {
+      "method": "依据 SDF 化学图补氢，MMFF94s 重原子位置约束最小化，移除氢并核对手性与 PDB/SDF 坐标。",
+      "limits": "孤立单构象，无显式溶剂。数值为含约束的力场能量，单位 kcal/mol。",
+      "before": 323.97,
+      "after": 231.04,
+      "unit": "kcal/mol"
+    }
+  },
+  "quality": {
+    "70_Linaclotide.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 101,
+      "chains": 1,
+      "heavy_checked": 101,
+      "conect": 106,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

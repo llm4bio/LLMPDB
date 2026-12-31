@@ -1,0 +1,90 @@
+{
+  "id": 58,
+  "name": "Vutrisiran",
+  "scenario": "Vutrisiran · 三价 GalNAc–siRNA",
+  "kind": "核酸构象",
+  "sources": "1RNA AMVUTTRA 9G76",
+  "scope": "21/23 nt 双链，S 链 3′ 端连接三价 GalNAc，另附 ASGPR 单分支叠合假说。以 X 链 C47 所在糖环为参照，近似叠合至 9G76 的 NGA。未进行多价对接。由 1RNA 螺旋步长构造。硫代位点采用单一示意方向，未加入反离子。修饰见 sequence.txt。",
+  "source_urls": {
+    "1RNA": "https://www.rcsb.org/structure/1RNA",
+    "AMVUTTRA": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=8db0facb-81b6-4006-9239-27dc6409c5d3",
+    "9G76": "https://www.rcsb.org/structure/9G76"
+  },
+  "modality": "siRNA 与核酸",
+  "group": "计算建模",
+  "primary": "58_Vutrisiran.pdb",
+  "refinement": {
+    "58_Vutrisiran.pdb": {
+      "method": "按化学拓扑约束键长、键角、手性和平面性，加入短程排斥与位置约束，L-BFGS 分阶段优化。约束双链部分原有碱基接触。",
+      "limits": "重原子单构象，未模拟溶剂、反离子及硫代磷异构体分布。",
+      "before": "键长最大偏差 0.123 Å，键角偏差 >15° 共 41 处，非键距 <2.2 Å 共 10 对，手性偏差 0 处",
+      "after": "键长最大偏差 0.015 Å，键角偏差 >15° 共 0 处，非键距 <2.2 Å 共 0 对，手性偏差 0 处"
+    },
+    "58_Vutrisiran_ASGPR.pdb": {
+      "method": "按化学拓扑约束键长、键角、手性和平面性，加入短程排斥与位置约束，L-BFGS 分阶段优化。约束双链部分原有碱基接触。固定受体和钙离子，纳入药物与受体间排斥。",
+      "limits": "重原子单构象，未模拟溶剂、反离子及硫代磷异构体分布。单臂叠合的假设复合物，指标不含受体内部。",
+      "before": "键长最大偏差 2.094 Å，键角偏差 >15° 共 43 处，非键距 <2.2 Å 共 35 对，手性偏差 1 处",
+      "after": "键长最大偏差 0.030 Å，键角偏差 >15° 共 0 处，非键距 <2.2 Å 共 0 对，手性偏差 0 处"
+    }
+  },
+  "quality": {
+    "58_Vutrisiran.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 1082,
+      "chains": 3,
+      "heavy_checked": 1082,
+      "conect": 1193,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "58_Vutrisiran_ASGPR.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 2162,
+      "chains": 4,
+      "heavy_checked": 2162,
+      "conect": 1196,
+      "gaps": 0,
+      "chiral_centers": 124,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 129,
+      "intra": {
+        "n": 992,
+        "min": 1.215,
+        "max": 1.817,
+        "max_deviation": 0.051
+      },
+      "peptide": {
+        "n": 128,
+        "min": 1.313,
+        "max": 1.365
+      },
+      "ss": {
+        "n": 3,
+        "min": 2.02,
+        "max": 2.092
+      }
+    }
+  }
+}

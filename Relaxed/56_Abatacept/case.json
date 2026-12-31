@@ -1,0 +1,71 @@
+{
+  "id": 56,
+  "name": "Abatacept",
+  "scenario": "Abatacept · CTLA-4–Fc",
+  "kind": "序列装配",
+  "sources": "1E4K 1I8L ChEMBL:abatacept",
+  "scope": "CTLA4–Fc，同源二聚体。去除 ChEMBL 前体前 25 位。每链 358 aa。保留序列，缺失区和结构域之间的摆放为计算假设，省略糖链。",
+  "source_urls": {
+    "1E4K": "https://www.rcsb.org/structure/1E4K",
+    "1I8L": "https://www.rcsb.org/structure/1I8L",
+    "CHEMBL1201823": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL1201823"
+  },
+  "modality": "融合蛋白",
+  "group": "计算建模",
+  "primary": "56_Abatacept.pdb",
+  "refinement": {
+    "56_Abatacept.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 432275.93,
+      "after": 73290.72,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.031,
+      "inversions": 0,
+      "final_geometry_potential": [
+        14241.71,
+        12534.56
+      ]
+    }
+  },
+  "quality": {
+    "56_Abatacept.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 5552,
+      "chains": 2,
+      "heavy_checked": 5552,
+      "conect": 9,
+      "gaps": 0,
+      "chiral_centers": 750,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 716,
+      "intra": {
+        "n": 4978,
+        "min": 1.227,
+        "max": 1.817,
+        "max_deviation": 0.028
+      },
+      "peptide": [
+        1.331,
+        1.366
+      ],
+      "ss": {
+        "n": 9,
+        "min": 2.029,
+        "max": 2.038
+      },
+      "omega_dev": 3.46,
+      "angle_dev": 8.71,
+      "SS_chi3": [
+        85.2,
+        91.55
+      ]
+    }
+  }
+}

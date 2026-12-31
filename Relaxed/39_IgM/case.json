@@ -1,0 +1,57 @@
+{
+  "id": 39,
+  "name": "IgM",
+  "scenario": "分泌型 IgM 与 IgA",
+  "kind": "实验参照",
+  "sources": "7K0C",
+  "scope": "分泌型 IgM 核心，包含 J 链与分泌组分，不含完整 Fab 阵列。",
+  "source_urls": {
+    "7K0C": "https://www.rcsb.org/structure/7K0C"
+  },
+  "modality": "拓扑与大组装",
+  "group": "实验坐标",
+  "primary": "39_IgM_7K0C.pdb",
+  "refinement": {
+    "39_IgM_7K0C.pdb": {
+      "before": "显式连接 38，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 38，重原子 <1.15 Å 有 0 对，调整 553 原子，最大 0.49 Å",
+      "method": "受限优化 IgM 界面近接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    }
+  },
+  "quality": {
+    "39_IgM_7K0C.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 22540,
+      "chains": 13,
+      "heavy_checked": 22540,
+      "conect": 38,
+      "gaps": 7,
+      "chiral_centers": 3203,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 2898,
+      "intra": {
+        "n": 20183,
+        "min": 1.183,
+        "max": 1.847,
+        "max_deviation": 0.1
+      },
+      "peptide": {
+        "n": 2879,
+        "min": 1.231,
+        "max": 1.482
+      },
+      "ss": {
+        "n": 36,
+        "min": 2.006,
+        "max": 2.062
+      }
+    }
+  }
+}

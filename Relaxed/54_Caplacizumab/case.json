@@ -1,0 +1,70 @@
+{
+  "id": 54,
+  "name": "Caplacizumab",
+  "scenario": "Caplacizumab · 串联纳米抗体",
+  "kind": "序列装配",
+  "sources": "7EOW ChEMBL:caplacizumab",
+  "scope": "两个 VHH 经 AAA 串联，259 aa。域间角度为假设。",
+  "source_urls": {
+    "7EOW": "https://www.rcsb.org/structure/7EOW",
+    "CHEMBL2109624": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2109624"
+  },
+  "modality": "BsAb 与多价抗体",
+  "group": "计算建模",
+  "primary": "54_Caplacizumab.pdb",
+  "refinement": {
+    "54_Caplacizumab.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 86734.81,
+      "after": 7708.91,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0252,
+      "inversions": 0,
+      "final_geometry_potential": [
+        3333.82,
+        3144.24
+      ]
+    }
+  },
+  "quality": {
+    "54_Caplacizumab.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 1960,
+      "chains": 1,
+      "heavy_checked": 1960,
+      "conect": 2,
+      "gaps": 0,
+      "chiral_centers": 249,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 259,
+      "intra": {
+        "n": 1741,
+        "min": 1.228,
+        "max": 1.814,
+        "max_deviation": 0.026
+      },
+      "peptide": [
+        1.336,
+        1.359
+      ],
+      "ss": {
+        "n": 2,
+        "min": 2.034,
+        "max": 2.034
+      },
+      "omega_dev": 1.17,
+      "angle_dev": 3.34,
+      "SS_chi3": [
+        91.37,
+        91.37
+      ]
+    }
+  }
+}

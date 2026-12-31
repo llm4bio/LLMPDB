@@ -1,0 +1,89 @@
+{
+  "id": 26,
+  "name": "Avalglucosidase",
+  "scenario": "Avalglucosidase alfa · 多价 M6P",
+  "kind": "混合精度",
+  "sources": "5KZW NEXVIAZYME",
+  "scope": "GAA 的 5 个可见糖链（B–F）各示意一份双 M6P 枝臂，末端 M6P 珠共 10 个。位置和数目为假设，省略其余修饰。另恢复 A 链 Asn882 与 NAG1013 的连接。",
+  "source_urls": {
+    "5KZW": "https://www.rcsb.org/structure/5KZW",
+    "NEXVIAZYME": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=80eb3c9c-01d3-44fe-90ef-81df101b954d"
+  },
+  "modality": "聚合物与糖链",
+  "group": "混合与简化",
+  "primary": "26_Avalglucosidase.pdb",
+  "refinement": {
+    "26_Avalglucosidase.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。 X 代表虚拟珠，连接表单独保存。",
+      "before": 303991.34,
+      "after": 20224.11,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [
+        [
+          "A",
+          782,
+          792,
+          "ALGSLPPPPAA"
+        ],
+        [
+          "A",
+          199,
+          205,
+          "HVHSRAP"
+        ],
+        [
+          "A",
+          116,
+          121,
+          "GLQGAQ"
+        ]
+      ],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 6,
+      "max_bond_error": 0.031,
+      "inversions": 0
+    }
+  },
+  "quality": {
+    "26_Avalglucosidase.pdb": {
+      "representation": "hybrid",
+      "archive": false,
+      "atoms": 7045,
+      "chains": 11,
+      "heavy_checked": 7025,
+      "conect": 189,
+      "gaps": 0,
+      "chiral_centers": 897,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 20,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 874,
+      "intra": {
+        "n": 6192,
+        "min": 1.226,
+        "max": 1.82,
+        "max_deviation": 0.028
+      },
+      "peptide": [
+        1.334,
+        1.366
+      ],
+      "ss": {
+        "n": 5,
+        "min": 2.032,
+        "max": 2.04
+      },
+      "omega_dev": 3.66,
+      "angle_dev": 5.36,
+      "SS_chi3": [
+        88.7,
+        91.12
+      ]
+    }
+  }
+}

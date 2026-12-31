@@ -1,0 +1,101 @@
+{
+  "id": 8,
+  "name": "SpyTag",
+  "scenario": "SpyTag–SpyCatcher 多组分闭环",
+  "kind": "混合精度",
+  "sources": "4MLI",
+  "scope": "保留 A–B、C–D 的两组 Lys31–Asp117 异肽键。用两条示意连接链 X/Y 分别跨接 A–D 和 C–B，形成闭环假说。另附原始界面。",
+  "source_urls": {
+    "4MLI": "https://www.rcsb.org/structure/4MLI"
+  },
+  "modality": "拓扑与大组装",
+  "group": "混合与简化",
+  "primary": "08_SpyTag.pdb",
+  "refinement": {
+    "08_SpyTag.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。 X 代表虚拟珠，连接表单独保存。",
+      "before": 11540.45,
+      "after": 3313.71,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 0,
+      "max_bond_error": 0.0251,
+      "inversions": 0
+    },
+    "08_SpyTag_4MLI.pdb": {
+      "before": "显式连接 2，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 2，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    }
+  },
+  "quality": {
+    "08_SpyTag.pdb": {
+      "representation": "hybrid",
+      "archive": false,
+      "atoms": 1490,
+      "chains": 6,
+      "heavy_checked": 1456,
+      "conect": 2,
+      "gaps": 0,
+      "chiral_centers": 206,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 34,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 189,
+      "intra": {
+        "n": 1299,
+        "min": 1.228,
+        "max": 1.812,
+        "max_deviation": 0.025
+      },
+      "peptide": [
+        1.337,
+        1.357
+      ],
+      "ss": {
+        "n": 0
+      },
+      "omega_dev": 1.56,
+      "angle_dev": 3.06,
+      "SS_chi3": []
+    },
+    "08_SpyTag_4MLI.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 1698,
+      "chains": 4,
+      "heavy_checked": 1698,
+      "conect": 2,
+      "gaps": 0,
+      "chiral_centers": 227,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 189,
+      "intra": {
+        "n": 1398,
+        "min": 1.215,
+        "max": 1.806,
+        "max_deviation": 0.076
+      },
+      "peptide": {
+        "n": 185,
+        "min": 1.323,
+        "max": 1.352
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,525 @@
+{
+  "id": 71,
+  "name": "Lanreotide",
+  "scenario": "Lanreotide · 八肽自组装纳米管",
+  "kind": "实验回放",
+  "sources": "7Q5A+",
+  "scope": "兰瑞肽自组装纳米管，按生物装配 1 展开。800 条链，PDB 分为 13 片，已恢复 800 条二硫键。",
+  "source_urls": {
+    "7Q5A+": "https://www.rcsb.org/structure/7Q5A"
+  },
+  "modality": "特殊多肽",
+  "group": "实验坐标",
+  "primary": "71_Lanreotide_7Q5A_bio1.cif",
+  "refinement": {
+    "71_Lanreotide_7Q5A_bio1_part01.pdb": {
+      "before": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "71_Lanreotide_7Q5A_bio1_part02.pdb": {
+      "before": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "71_Lanreotide_7Q5A_bio1_part03.pdb": {
+      "before": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "71_Lanreotide_7Q5A_bio1_part04.pdb": {
+      "before": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "71_Lanreotide_7Q5A_bio1_part05.pdb": {
+      "before": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "71_Lanreotide_7Q5A_bio1_part06.pdb": {
+      "before": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "71_Lanreotide_7Q5A_bio1_part07.pdb": {
+      "before": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "71_Lanreotide_7Q5A_bio1_part08.pdb": {
+      "before": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "71_Lanreotide_7Q5A_bio1_part09.pdb": {
+      "before": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "71_Lanreotide_7Q5A_bio1_part10.pdb": {
+      "before": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "71_Lanreotide_7Q5A_bio1_part11.pdb": {
+      "before": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "71_Lanreotide_7Q5A_bio1_part12.pdb": {
+      "before": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 310，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    },
+    "71_Lanreotide_7Q5A_bio1_part13.pdb": {
+      "before": "显式连接 280，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 280，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    }
+  },
+  "quality": {
+    "71_Lanreotide_7Q5A_bio1_part01.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 4774,
+      "chains": 62,
+      "heavy_checked": 4774,
+      "conect": 310,
+      "gaps": 0,
+      "chiral_centers": 434,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 372,
+      "intra": {
+        "n": 2604,
+        "min": 1.21,
+        "max": 1.815,
+        "max_deviation": 0.047
+      },
+      "peptide": {
+        "n": 248,
+        "min": 1.319,
+        "max": 1.332
+      },
+      "ss": {
+        "n": 62,
+        "min": 2.039,
+        "max": 2.041
+      }
+    },
+    "71_Lanreotide_7Q5A_bio1_part02.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 4774,
+      "chains": 62,
+      "heavy_checked": 4774,
+      "conect": 310,
+      "gaps": 0,
+      "chiral_centers": 434,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 372,
+      "intra": {
+        "n": 2604,
+        "min": 1.207,
+        "max": 1.814,
+        "max_deviation": 0.047
+      },
+      "peptide": {
+        "n": 248,
+        "min": 1.319,
+        "max": 1.332
+      },
+      "ss": {
+        "n": 62,
+        "min": 2.04,
+        "max": 2.041
+      }
+    },
+    "71_Lanreotide_7Q5A_bio1_part03.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 4774,
+      "chains": 62,
+      "heavy_checked": 4774,
+      "conect": 310,
+      "gaps": 0,
+      "chiral_centers": 434,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 372,
+      "intra": {
+        "n": 2604,
+        "min": 1.207,
+        "max": 1.811,
+        "max_deviation": 0.046
+      },
+      "peptide": {
+        "n": 248,
+        "min": 1.32,
+        "max": 1.328
+      },
+      "ss": {
+        "n": 62,
+        "min": 2.039,
+        "max": 2.041
+      }
+    },
+    "71_Lanreotide_7Q5A_bio1_part04.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 4774,
+      "chains": 62,
+      "heavy_checked": 4774,
+      "conect": 310,
+      "gaps": 0,
+      "chiral_centers": 434,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 372,
+      "intra": {
+        "n": 2604,
+        "min": 1.207,
+        "max": 1.814,
+        "max_deviation": 0.048
+      },
+      "peptide": {
+        "n": 248,
+        "min": 1.319,
+        "max": 1.328
+      },
+      "ss": {
+        "n": 62,
+        "min": 2.037,
+        "max": 2.041
+      }
+    },
+    "71_Lanreotide_7Q5A_bio1_part05.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 4774,
+      "chains": 62,
+      "heavy_checked": 4774,
+      "conect": 310,
+      "gaps": 0,
+      "chiral_centers": 434,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 372,
+      "intra": {
+        "n": 2604,
+        "min": 1.208,
+        "max": 1.814,
+        "max_deviation": 0.05
+      },
+      "peptide": {
+        "n": 248,
+        "min": 1.319,
+        "max": 1.326
+      },
+      "ss": {
+        "n": 62,
+        "min": 2.036,
+        "max": 2.039
+      }
+    },
+    "71_Lanreotide_7Q5A_bio1_part06.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 4774,
+      "chains": 62,
+      "heavy_checked": 4774,
+      "conect": 310,
+      "gaps": 0,
+      "chiral_centers": 434,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 372,
+      "intra": {
+        "n": 2604,
+        "min": 1.21,
+        "max": 1.806,
+        "max_deviation": 0.05
+      },
+      "peptide": {
+        "n": 248,
+        "min": 1.321,
+        "max": 1.326
+      },
+      "ss": {
+        "n": 62,
+        "min": 2.036,
+        "max": 2.038
+      }
+    },
+    "71_Lanreotide_7Q5A_bio1_part07.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 4774,
+      "chains": 62,
+      "heavy_checked": 4774,
+      "conect": 310,
+      "gaps": 0,
+      "chiral_centers": 434,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 372,
+      "intra": {
+        "n": 2604,
+        "min": 1.209,
+        "max": 1.813,
+        "max_deviation": 0.05
+      },
+      "peptide": {
+        "n": 248,
+        "min": 1.321,
+        "max": 1.331
+      },
+      "ss": {
+        "n": 62,
+        "min": 2.035,
+        "max": 2.038
+      }
+    },
+    "71_Lanreotide_7Q5A_bio1_part08.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 4774,
+      "chains": 62,
+      "heavy_checked": 4774,
+      "conect": 310,
+      "gaps": 0,
+      "chiral_centers": 434,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 372,
+      "intra": {
+        "n": 2604,
+        "min": 1.209,
+        "max": 1.813,
+        "max_deviation": 0.048
+      },
+      "peptide": {
+        "n": 248,
+        "min": 1.324,
+        "max": 1.331
+      },
+      "ss": {
+        "n": 62,
+        "min": 2.035,
+        "max": 2.036
+      }
+    },
+    "71_Lanreotide_7Q5A_bio1_part09.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 4774,
+      "chains": 62,
+      "heavy_checked": 4774,
+      "conect": 310,
+      "gaps": 0,
+      "chiral_centers": 434,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 372,
+      "intra": {
+        "n": 2604,
+        "min": 1.21,
+        "max": 1.815,
+        "max_deviation": 0.047
+      },
+      "peptide": {
+        "n": 248,
+        "min": 1.319,
+        "max": 1.331
+      },
+      "ss": {
+        "n": 62,
+        "min": 2.033,
+        "max": 2.036
+      }
+    },
+    "71_Lanreotide_7Q5A_bio1_part10.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 4774,
+      "chains": 62,
+      "heavy_checked": 4774,
+      "conect": 310,
+      "gaps": 0,
+      "chiral_centers": 434,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 372,
+      "intra": {
+        "n": 2604,
+        "min": 1.209,
+        "max": 1.831,
+        "max_deviation": 0.043
+      },
+      "peptide": {
+        "n": 248,
+        "min": 1.319,
+        "max": 1.331
+      },
+      "ss": {
+        "n": 62,
+        "min": 2.033,
+        "max": 2.04
+      }
+    },
+    "71_Lanreotide_7Q5A_bio1_part11.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 4774,
+      "chains": 62,
+      "heavy_checked": 4774,
+      "conect": 310,
+      "gaps": 0,
+      "chiral_centers": 434,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 372,
+      "intra": {
+        "n": 2604,
+        "min": 1.209,
+        "max": 1.832,
+        "max_deviation": 0.043
+      },
+      "peptide": {
+        "n": 248,
+        "min": 1.319,
+        "max": 1.326
+      },
+      "ss": {
+        "n": 62,
+        "min": 2.038,
+        "max": 2.04
+      }
+    },
+    "71_Lanreotide_7Q5A_bio1_part12.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 4774,
+      "chains": 62,
+      "heavy_checked": 4774,
+      "conect": 310,
+      "gaps": 0,
+      "chiral_centers": 434,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 372,
+      "intra": {
+        "n": 2604,
+        "min": 1.205,
+        "max": 1.831,
+        "max_deviation": 0.042
+      },
+      "peptide": {
+        "n": 248,
+        "min": 1.319,
+        "max": 1.327
+      },
+      "ss": {
+        "n": 62,
+        "min": 2.035,
+        "max": 2.04
+      }
+    },
+    "71_Lanreotide_7Q5A_bio1_part13.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 4312,
+      "chains": 56,
+      "heavy_checked": 4312,
+      "conect": 280,
+      "gaps": 0,
+      "chiral_centers": 392,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 336,
+      "intra": {
+        "n": 2352,
+        "min": 1.205,
+        "max": 1.82,
+        "max_deviation": 0.042
+      },
+      "peptide": {
+        "n": 224,
+        "min": 1.321,
+        "max": 1.327
+      },
+      "ss": {
+        "n": 56,
+        "min": 2.035,
+        "max": 2.037
+      }
+    }
+  }
+}

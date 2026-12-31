@@ -1,0 +1,70 @@
+{
+  "id": 79,
+  "name": "Cilta-cel",
+  "scenario": "Cilta-cel · CAR-T 表面受体",
+  "kind": "序列装配",
+  "sources": "US20210128618A1 7EOW",
+  "scope": "按专利 SEQ ID 1/5/3/15/8/12/10 串联 LCAR-B38M 成熟受体，去除信号肽。7EOW 仅代理 VHH 折叠，跨膜段用理想螺旋，铰链与胞内尾为构象假说。未加入膜、BCMA 或整细胞。",
+  "source_urls": {
+    "US20210128618A1": "https://patents.google.com/patent/US20210128618A1/en",
+    "7EOW": "https://www.rcsb.org/structure/7EOW"
+  },
+  "modality": "纳米制剂与细胞药物",
+  "group": "计算建模",
+  "primary": "79_Cilta-cel.pdb",
+  "refinement": {
+    "79_Cilta-cel.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 334293.83,
+      "after": 37830.19,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0326,
+      "inversions": 0,
+      "final_geometry_potential": [
+        10167.27,
+        8904.03
+      ]
+    }
+  },
+  "quality": {
+    "79_Cilta-cel.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 3589,
+      "chains": 1,
+      "heavy_checked": 3589,
+      "conect": 2,
+      "gaps": 0,
+      "chiral_centers": 460,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 465,
+      "intra": {
+        "n": 3198,
+        "min": 1.22,
+        "max": 1.819,
+        "max_deviation": 0.029
+      },
+      "peptide": [
+        1.333,
+        1.368
+      ],
+      "ss": {
+        "n": 2,
+        "min": 2.035,
+        "max": 2.036
+      },
+      "omega_dev": 3.69,
+      "angle_dev": 9.74,
+      "SS_chi3": [
+        91.59,
+        95.31
+      ]
+    }
+  }
+}

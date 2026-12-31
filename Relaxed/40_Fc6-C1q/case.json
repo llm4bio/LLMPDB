@@ -1,0 +1,70 @@
+{
+  "id": 40,
+  "name": "Fc6-C1q",
+  "scenario": "IgG 六聚环与 C1q",
+  "kind": "模板装配",
+  "sources": "7X13+ 6FCZ",
+  "scope": "A–L 为 6 个 Fc。每个二聚体按 6FCZ 叠合一个三链 gC1q 头部。仅重建头部结合层，未加入 C1q 胶原柄、Fab 或膜。",
+  "source_urls": {
+    "7X13+": "https://www.rcsb.org/structure/7X13",
+    "6FCZ": "https://www.rcsb.org/structure/6FCZ"
+  },
+  "modality": "拓扑与大组装",
+  "group": "计算建模",
+  "primary": "40_Fc6-C1q.pdb",
+  "refinement": {
+    "40_Fc6-C1q.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。",
+      "before": 437734.26,
+      "after": 97325.31,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 42,
+      "max_bond_error": 0.0294,
+      "inversions": 0
+    }
+  },
+  "quality": {
+    "40_Fc6-C1q.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 39938,
+      "chains": 30,
+      "heavy_checked": 39614,
+      "conect": 42,
+      "gaps": 0,
+      "chiral_centers": 5206,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 324,
+      "standard_residues": 5032,
+      "intra": {
+        "n": 35644,
+        "min": 1.228,
+        "max": 1.82,
+        "max_deviation": 0.03
+      },
+      "peptide": [
+        1.334,
+        1.36
+      ],
+      "ss": {
+        "n": 42,
+        "min": 2.033,
+        "max": 2.038
+      },
+      "omega_dev": 3.02,
+      "angle_dev": 3.86,
+      "SS_chi3": [
+        84.77,
+        94.18
+      ]
+    }
+  }
+}

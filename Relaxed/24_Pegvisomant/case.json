@@ -1,0 +1,219 @@
+{
+  "id": 24,
+  "name": "Pegvisomant",
+  "scenario": "Pegvisomant · 生长激素类似物",
+  "kind": "混合精度",
+  "sources": "3HHR D05394",
+  "scope": "按 D05394 置换 GH 序列，保留一份受体。5 × 5 kDa PEG，示例 Lys 位点 38, 140, 145, 115, 158。每个 PEG 珠代表一个乙二醇重复单元。柔性链以随机游走初始化。",
+  "source_urls": {
+    "3HHR": "https://www.rcsb.org/structure/3HHR",
+    "D05394": "https://www.kegg.jp/entry/D05394"
+  },
+  "modality": "聚合物与糖链",
+  "group": "混合与简化",
+  "primary": "24_Pegvisomant.pdb",
+  "refinement": {
+    "24_Pegvisomant.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。 X 代表虚拟珠，连接表单独保存。",
+      "before": 151177.17,
+      "after": 8800.32,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [
+        [
+          "B",
+          73,
+          74,
+          "TQ"
+        ],
+        [
+          "B",
+          56,
+          61,
+          "HGTKNL"
+        ]
+      ],
+      "missing": [],
+      "new_atoms": [
+        [
+          "B",
+          "32",
+          "CD"
+        ],
+        [
+          "B",
+          "32",
+          "CG"
+        ],
+        [
+          "B",
+          "32",
+          "OE1"
+        ],
+        [
+          "B",
+          "32",
+          "OE2"
+        ],
+        [
+          "B",
+          "55",
+          "CD2"
+        ],
+        [
+          "B",
+          "55",
+          "CE1"
+        ],
+        [
+          "B",
+          "55",
+          "CG"
+        ],
+        [
+          "B",
+          "55",
+          "ND1"
+        ],
+        [
+          "B",
+          "55",
+          "NE2"
+        ],
+        [
+          "B",
+          "71",
+          "CD"
+        ],
+        [
+          "B",
+          "71",
+          "CG"
+        ],
+        [
+          "B",
+          "71",
+          "CZ"
+        ],
+        [
+          "B",
+          "71",
+          "NE"
+        ],
+        [
+          "B",
+          "71",
+          "NH1"
+        ],
+        [
+          "B",
+          "71",
+          "NH2"
+        ],
+        [
+          "B",
+          "75",
+          "CD"
+        ],
+        [
+          "B",
+          "75",
+          "CG"
+        ],
+        [
+          "B",
+          "75",
+          "OE1"
+        ],
+        [
+          "B",
+          "75",
+          "OE2"
+        ],
+        [
+          "B",
+          "78",
+          "CD"
+        ],
+        [
+          "B",
+          "78",
+          "CG"
+        ],
+        [
+          "B",
+          "78",
+          "NE2"
+        ],
+        [
+          "B",
+          "78",
+          "OE1"
+        ],
+        [
+          "B",
+          "79",
+          "CD"
+        ],
+        [
+          "B",
+          "79",
+          "CG"
+        ],
+        [
+          "B",
+          "79",
+          "OE1"
+        ],
+        [
+          "B",
+          "79",
+          "OE2"
+        ]
+      ],
+      "restored": 3,
+      "max_bond_error": 0.0296,
+      "inversions": 0
+    }
+  },
+  "quality": {
+    "24_Pegvisomant.pdb": {
+      "representation": "hybrid",
+      "archive": false,
+      "atoms": 3780,
+      "chains": 7,
+      "heavy_checked": 3210,
+      "conect": 5,
+      "gaps": 0,
+      "chiral_centers": 421,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 570,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 393,
+      "intra": {
+        "n": 2897,
+        "min": 1.225,
+        "max": 1.815,
+        "max_deviation": 0.029
+      },
+      "peptide": [
+        1.335,
+        1.358
+      ],
+      "ss": {
+        "n": 5,
+        "min": 2.031,
+        "max": 2.037
+      },
+      "omega_dev": 3.18,
+      "angle_dev": 7.69,
+      "SS_chi3": [
+        88.31,
+        94.37
+      ]
+    }
+  }
+}

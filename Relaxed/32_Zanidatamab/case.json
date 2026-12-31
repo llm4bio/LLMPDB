@@ -1,0 +1,111 @@
+{
+  "id": 32,
+  "name": "Zanidatamab",
+  "scenario": "Zanidatamab · HER2 双表位",
+  "kind": "序列装配",
+  "sources": "8FFJ 1N8Z 1HZH ChEMBL:zanidatamab",
+  "scope": "重建游离三链药物，H/L 为 Fab–Fc 与轻链，K 为 scFv–Fc。另附 HER2 结合态 8FFJ，只有部分可见域。",
+  "source_urls": {
+    "8FFJ": "https://www.rcsb.org/structure/8FFJ",
+    "1N8Z": "https://www.rcsb.org/structure/1N8Z",
+    "1HZH": "https://www.rcsb.org/structure/1HZH",
+    "CHEMBL4650256": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4650256"
+  },
+  "modality": "BsAb 与多价抗体",
+  "group": "计算建模",
+  "primary": "32_Zanidatamab.pdb",
+  "refinement": {
+    "32_Zanidatamab.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 768290.59,
+      "after": 110286.57,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0351,
+      "inversions": 0,
+      "final_geometry_potential": [
+        22120.09,
+        19905.34
+      ]
+    },
+    "32_Zanidatamab_8FFJ.pdb": {
+      "before": "显式连接 30，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 30，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    }
+  },
+  "quality": {
+    "32_Zanidatamab.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 8797,
+      "chains": 3,
+      "heavy_checked": 8797,
+      "conect": 13,
+      "gaps": 0,
+      "chiral_centers": 1160,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1145,
+      "intra": {
+        "n": 7886,
+        "min": 1.226,
+        "max": 1.819,
+        "max_deviation": 0.032
+      },
+      "peptide": [
+        1.334,
+        1.37
+      ],
+      "ss": {
+        "n": 13,
+        "min": 2.031,
+        "max": 2.039
+      },
+      "omega_dev": 3.89,
+      "angle_dev": 6.18,
+      "SS_chi3": [
+        86.23,
+        92.76
+      ]
+    },
+    "32_Zanidatamab_8FFJ.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 17582,
+      "chains": 4,
+      "heavy_checked": 8968,
+      "conect": 30,
+      "gaps": 1,
+      "chiral_centers": 1187,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 8614,
+      "zero_occupancy": 0,
+      "standard_residues": 1170,
+      "intra": {
+        "n": 8018,
+        "min": 1.213,
+        "max": 1.876,
+        "max_deviation": 0.099
+      },
+      "peptide": {
+        "n": 1165,
+        "min": 1.323,
+        "max": 1.396
+      },
+      "ss": {
+        "n": 30,
+        "min": 2.016,
+        "max": 2.134
+      }
+    }
+  }
+}

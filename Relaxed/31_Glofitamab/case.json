@@ -1,0 +1,70 @@
+{
+  "id": 31,
+  "name": "Glofitamab",
+  "scenario": "Glofitamab · CD20 × CD3",
+  "kind": "序列装配",
+  "sources": "ChEMBL:glofitamab 1HZH",
+  "scope": "2+1 构型。H/L 与 K 的 N 端/M 为两个 CD20 Fab，K 中段与 N 为 CD3 CrossFab。单模型 Fv，交换区和串联 Fab 取向是计算假说。",
+  "source_urls": {
+    "CHEMBL4298092": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4298092",
+    "1HZH": "https://www.rcsb.org/structure/1HZH"
+  },
+  "modality": "TCE",
+  "group": "计算建模",
+  "primary": "31_Glofitamab.pdb",
+  "refinement": {
+    "31_Glofitamab.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 986189.61,
+      "after": 205833.94,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0329,
+      "inversions": 0,
+      "final_geometry_potential": [
+        32839.77,
+        29714.01
+      ]
+    }
+  },
+  "quality": {
+    "31_Glofitamab.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 13687,
+      "chains": 5,
+      "heavy_checked": 13687,
+      "conect": 22,
+      "gaps": 0,
+      "chiral_centers": 1821,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1793,
+      "intra": {
+        "n": 12243,
+        "min": 1.226,
+        "max": 1.817,
+        "max_deviation": 0.029
+      },
+      "peptide": [
+        1.331,
+        1.368
+      ],
+      "ss": {
+        "n": 22,
+        "min": 2.028,
+        "max": 2.041
+      },
+      "omega_dev": 3.54,
+      "angle_dev": 6.78,
+      "SS_chi3": [
+        85.19,
+        97.05
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": 74,
+  "name": "Cisplatin",
+  "scenario": "顺铂 · DNA 配位交联",
+  "kind": "实验回放",
+  "sources": "3LPV",
+  "scope": "顺铂与 DNA 的交联结构。配位及原子命名以 CIF 为准。",
+  "source_urls": {
+    "3LPV": "https://www.rcsb.org/structure/3LPV"
+  },
+  "modality": "小分子与金属药物",
+  "group": "实验坐标",
+  "primary": "74_Cisplatin_3LPV.pdb",
+  "refinement": {
+    "74_Cisplatin_3LPV.pdb": {
+      "before": "显式连接 28，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 28，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。金属连接表示配位。"
+    }
+  },
+  "quality": {
+    "74_Cisplatin_3LPV.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 1130,
+      "chains": 4,
+      "heavy_checked": 1130,
+      "conect": 28,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "metal_contacts": 28,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

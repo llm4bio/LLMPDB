@@ -1,0 +1,71 @@
+{
+  "id": 35,
+  "name": "Luspatercept",
+  "scenario": "Sotatercept 与 Luspatercept",
+  "kind": "序列装配",
+  "sources": "1E4K 1S4Y ChEMBL:luspatercept",
+  "scope": "ActRIIB 类似物与 Fc 融合的游离二聚体。每链 335 aa。保留序列，缺失区和结构域之间的摆放为计算假设，省略糖链。",
+  "source_urls": {
+    "1E4K": "https://www.rcsb.org/structure/1E4K",
+    "1S4Y": "https://www.rcsb.org/structure/1S4Y",
+    "CHEMBL3039545": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3039545"
+  },
+  "modality": "融合蛋白",
+  "group": "计算建模",
+  "primary": "35_Luspatercept.pdb",
+  "refinement": {
+    "35_Luspatercept.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 413373.64,
+      "after": 63525.52,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0333,
+      "inversions": 0,
+      "final_geometry_potential": [
+        15406.4,
+        13380.16
+      ]
+    }
+  },
+  "quality": {
+    "35_Luspatercept.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 5338,
+      "chains": 2,
+      "heavy_checked": 5338,
+      "conect": 16,
+      "gaps": 0,
+      "chiral_centers": 688,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 670,
+      "intra": {
+        "n": 4822,
+        "min": 1.227,
+        "max": 1.823,
+        "max_deviation": 0.028
+      },
+      "peptide": [
+        1.335,
+        1.368
+      ],
+      "ss": {
+        "n": 16,
+        "min": 2.032,
+        "max": 2.037
+      },
+      "omega_dev": 2.5,
+      "angle_dev": 7.1,
+      "SS_chi3": [
+        85.07,
+        97.38
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "id": 9,
+  "name": "Tirzepatide",
+  "scenario": "替尔泊肽 · GLP-1R 与 GIPR",
+  "kind": "原子补建",
+  "sources": "7RGP 7RBT D11360",
+  "scope": "分别为 GLP-1R、GIPR 结合态，Lys20 双 AEEA–γGlu–C20 二酸，补肽尾至酰胺化 Ser39。X 链为计算生成的脂肪酸臂。按空间避碰选择初始构象，再进行分阶段约束优化。",
+  "source_urls": {
+    "7RGP": "https://www.rcsb.org/structure/7RGP",
+    "7RBT": "https://www.rcsb.org/structure/7RBT",
+    "D11360": "https://www.kegg.jp/entry/D11360"
+  },
+  "modality": "多肽与胰岛素",
+  "group": "计算建模",
+  "primary": "09_Tirzepatide_7RBT.pdb",
+  "refinement": {
+    "09_Tirzepatide_7RBT.pdb": {
+      "method": "PDBFixer 补 11 个受体重原子并从同链模板选择侧链构象。保留脂肪酸臂的赖氨酸酰胺键。药物部分加氢做位置约束 MMFF94s，随后对全体系重原子做有键、邻角距离、位置和排斥约束最小化。",
+      "limits": "受体缺段以 TER 分隔，未补整段环区。脂肪酸臂为单一构象。数值为第一阶段药物部分含约束能量（kcal/mol），无显式溶剂。",
+      "before": 7115.69,
+      "after": 1618.42,
+      "unit": "kcal/mol"
+    },
+    "09_Tirzepatide_7RGP.pdb": {
+      "method": "PDBFixer 补 137 个受体重原子并从同链模板选择侧链构象。保留脂肪酸臂的赖氨酸酰胺键。药物部分加氢做位置约束 MMFF94s，随后对全体系重原子做有键、邻角距离、位置和排斥约束最小化。",
+      "limits": "受体缺段以 TER 分隔，未补整段环区。脂肪酸臂为单一构象。数值为第一阶段药物部分含约束能量（kcal/mol），无显式溶剂。",
+      "before": 26284.24,
+      "after": 1971.87,
+      "unit": "kcal/mol"
+    }
+  },
+  "quality": {
+    "09_Tirzepatide_7RBT.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 3424,
+      "chains": 3,
+      "heavy_checked": 3424,
+      "conect": 71,
+      "gaps": 1,
+      "chiral_centers": 431,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 415,
+      "intra": {
+        "n": 3042,
+        "min": 1.215,
+        "max": 1.812,
+        "max_deviation": 0.097
+      },
+      "peptide": {
+        "n": 410,
+        "min": 1.326,
+        "max": 1.406
+      },
+      "ss": {
+        "n": 4,
+        "min": 2.034,
+        "max": 2.035
+      }
+    },
+    "09_Tirzepatide_7RGP.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 3477,
+      "chains": 3,
+      "heavy_checked": 3477,
+      "conect": 71,
+      "gaps": 3,
+      "chiral_centers": 438,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 415,
+      "intra": {
+        "n": 3108,
+        "min": 1.219,
+        "max": 1.813,
+        "max_deviation": 0.096
+      },
+      "peptide": {
+        "n": 408,
+        "min": 1.324,
+        "max": 1.392
+      },
+      "ss": {
+        "n": 4,
+        "min": 2.021,
+        "max": 2.035
+      }
+    }
+  }
+}

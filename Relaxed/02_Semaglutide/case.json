@@ -1,0 +1,59 @@
+{
+  "id": 2,
+  "name": "Semaglutide",
+  "scenario": "司美格鲁肽 · GLP-1R",
+  "kind": "原子补建",
+  "sources": "7KI0 D10025",
+  "scope": "GLP-1R，保留 Aib8，补 Gly37，按 Lys26 重新建双 AEEA–γGlu–C18 二酸臂，替代部分可见的 WF1。X 链为计算生成的脂肪酸臂。按空间避碰选择初始构象，再进行分阶段约束优化。",
+  "source_urls": {
+    "7KI0": "https://www.rcsb.org/structure/7KI0",
+    "D10025": "https://www.kegg.jp/entry/D10025"
+  },
+  "modality": "多肽与胰岛素",
+  "group": "计算建模",
+  "primary": "02_Semaglutide_7KI0.pdb",
+  "refinement": {
+    "02_Semaglutide_7KI0.pdb": {
+      "method": "PDBFixer 补 6 个受体重原子并从同链模板选择侧链构象。保留脂肪酸臂的赖氨酸酰胺键。药物部分加氢做位置约束 MMFF94s，随后对全体系重原子做有键、邻角距离、位置和排斥约束最小化。",
+      "limits": "受体缺段以 TER 分隔，未补整段环区。脂肪酸臂为单一构象。数值为第一阶段药物部分含约束能量（kcal/mol），无显式溶剂。",
+      "before": 2153.27,
+      "after": 986.11,
+      "unit": "kcal/mol"
+    }
+  },
+  "quality": {
+    "02_Semaglutide_7KI0.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 3472,
+      "chains": 3,
+      "heavy_checked": 3472,
+      "conect": 61,
+      "gaps": 2,
+      "chiral_centers": 436,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 414,
+      "intra": {
+        "n": 3109,
+        "min": 1.217,
+        "max": 1.811,
+        "max_deviation": 0.099
+      },
+      "peptide": {
+        "n": 409,
+        "min": 1.322,
+        "max": 1.408
+      },
+      "ss": {
+        "n": 4,
+        "min": 2.033,
+        "max": 2.036
+      }
+    }
+  }
+}

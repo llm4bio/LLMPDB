@@ -1,0 +1,80 @@
+{
+  "id": 44,
+  "name": "Collagen",
+  "scenario": "胶原原纤维 · 特定交联状态",
+  "kind": "骨架模型",
+  "sources": "3HR2",
+  "scope": "以晶格平移 (−5, −1, −4) 生成相邻三螺旋。C 链 Lys9 到 E 链 Lys942 的 Cα 间隔约 12 Å，X 为交联路径假说。未指定交联化学。另附原始低分辨率坐标。",
+  "source_urls": {
+    "3HR2": "https://www.rcsb.org/structure/3HR2"
+  },
+  "modality": "拓扑与大组装",
+  "group": "混合与简化",
+  "primary": "44_Collagen.pdb",
+  "refinement": {
+    "44_Collagen.pdb": {
+      "method": "约束相邻点步长、局部弯曲及原位，加入非相邻点排斥，分阶段 L-BFGS 优化。虚拟路径另存 CSV。",
+      "limits": "仅 Cα 轨迹，X 链为交联路径假说。优化前全体沿 Z 平移 +2000 Å 以适配 PDB 字段。",
+      "before": "轨迹步长最大偏差 0.985 Å，非相邻点最短距离 3.09 Å",
+      "after": "轨迹步长最大偏差 0.012 Å，非相邻点最短距离 4.08 Å"
+    },
+    "44_Collagen_3HR2.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    }
+  },
+  "quality": {
+    "44_Collagen.pdb": {
+      "representation": "trace",
+      "archive": false,
+      "atoms": 6271,
+      "chains": 7,
+      "heavy_checked": 0,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 3,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "44_Collagen_3HR2.pdb": {
+      "representation": "trace",
+      "archive": true,
+      "atoms": 3134,
+      "chains": 3,
+      "heavy_checked": 0,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

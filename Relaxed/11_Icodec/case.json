@@ -1,0 +1,59 @@
+{
+  "id": 11,
+  "name": "Icodec",
+  "scenario": "Icodec · 周制剂胰岛素",
+  "kind": "原子补建",
+  "sources": "8RRP D12358",
+  "scope": "取胰岛素 A/B 链，补 B29 Lys 双 AEEA–γGlu–C20 二酸。X 链为计算生成的脂肪酸臂。按空间避碰选择初始构象，再进行分阶段约束优化。",
+  "source_urls": {
+    "8RRP": "https://www.rcsb.org/structure/8RRP",
+    "D12358": "https://www.kegg.jp/entry/D12358"
+  },
+  "modality": "多肽与胰岛素",
+  "group": "计算建模",
+  "primary": "11_Icodec_8RRP.pdb",
+  "refinement": {
+    "11_Icodec_8RRP.pdb": {
+      "method": "保留三对胰岛素二硫键。药物部分加氢做位置约束 MMFF94s，随后对全体系重原子做有键、邻角距离、位置和排斥约束最小化。",
+      "limits": "脂肪酸臂为单一构象。数值为第一阶段药物部分含约束能量（kcal/mol），无显式溶剂。",
+      "before": 2888.16,
+      "after": 2050.63,
+      "unit": "kcal/mol"
+    }
+  },
+  "quality": {
+    "11_Icodec_8RRP.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 444,
+      "chains": 3,
+      "heavy_checked": 444,
+      "conect": 55,
+      "gaps": 0,
+      "chiral_centers": 50,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 50,
+      "intra": {
+        "n": 351,
+        "min": 1.219,
+        "max": 1.826,
+        "max_deviation": 0.104
+      },
+      "peptide": {
+        "n": 48,
+        "min": 1.373,
+        "max": 1.4
+      },
+      "ss": {
+        "n": 3,
+        "min": 2.046,
+        "max": 2.057
+      }
+    }
+  }
+}

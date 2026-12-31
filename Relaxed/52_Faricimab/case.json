@@ -1,0 +1,70 @@
+{
+  "id": 52,
+  "name": "Faricimab",
+  "scenario": "Faricimab · VEGF-A × Ang-2",
+  "kind": "序列装配",
+  "sources": "1HZH ChEMBL:faricimab",
+  "scope": "H/L 与 K/M 分别为两臂。VEGF-A × Ang-2 CrossMAb，交换区按相似免疫球蛋白折叠近似。游离态，Fv 使用 ABodyBuilder2 单模型。抗体按序列重建，未加 Fc 糖链。",
+  "source_urls": {
+    "1HZH": "https://www.rcsb.org/structure/1HZH",
+    "CHEMBL4297750": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4297750"
+  },
+  "modality": "BsAb 与多价抗体",
+  "group": "计算建模",
+  "primary": "52_Faricimab.pdb",
+  "refinement": {
+    "52_Faricimab.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 695771.35,
+      "after": 133833.22,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0335,
+      "inversions": 0,
+      "final_geometry_potential": [
+        25638.7,
+        23426.71
+      ]
+    }
+  },
+  "quality": {
+    "52_Faricimab.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 10316,
+      "chains": 4,
+      "heavy_checked": 10316,
+      "conect": 17,
+      "gaps": 0,
+      "chiral_centers": 1378,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1343,
+      "intra": {
+        "n": 9253,
+        "min": 1.227,
+        "max": 1.821,
+        "max_deviation": 0.029
+      },
+      "peptide": [
+        1.334,
+        1.369
+      ],
+      "ss": {
+        "n": 17,
+        "min": 2.032,
+        "max": 2.04
+      },
+      "omega_dev": 3.36,
+      "angle_dev": 6.43,
+      "SS_chi3": [
+        86.65,
+        92.78
+      ]
+    }
+  }
+}

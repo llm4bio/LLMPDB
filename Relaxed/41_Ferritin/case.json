@@ -1,0 +1,57 @@
+{
+  "id": 41,
+  "name": "Ferritin",
+  "scenario": "铁蛋白 · 部分占用的 24 聚体",
+  "kind": "实验回放",
+  "sources": "6GSR+",
+  "scope": "铁蛋白 24 聚体与部分占据的转铁蛋白受体。",
+  "source_urls": {
+    "6GSR+": "https://www.rcsb.org/structure/6GSR"
+  },
+  "modality": "拓扑与大组装",
+  "group": "实验坐标",
+  "primary": "41_Ferritin_6GSR_bio1.pdb",
+  "refinement": {
+    "41_Ferritin_6GSR_bio1.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 6 对",
+      "after": "显式连接 2，重原子 <1.15 Å 有 0 对，调整 474 原子，最大 1.70 Å",
+      "method": "按 SG 间距补记 2 条二硫键，受限优化界面",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    }
+  },
+  "quality": {
+    "41_Ferritin_6GSR_bio1.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 45308,
+      "chains": 26,
+      "heavy_checked": 45308,
+      "conect": 2,
+      "gaps": 2,
+      "chiral_centers": 5802,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 5394,
+      "intra": {
+        "n": 41085,
+        "min": 1.216,
+        "max": 1.817,
+        "max_deviation": 0.061
+      },
+      "peptide": {
+        "n": 5414,
+        "min": 1.315,
+        "max": 1.349
+      },
+      "ss": {
+        "n": 2,
+        "min": 2.04,
+        "max": 2.04
+      }
+    }
+  }
+}

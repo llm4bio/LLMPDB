@@ -1,0 +1,98 @@
+{
+  "id": 38,
+  "name": "TfR1-Bicycle",
+  "scenario": "多环肽–载荷 · TfR1",
+  "kind": "偶联假说",
+  "sources": "9GH7",
+  "scope": "TfR1 与双环肽。P 链重编号为 1–15，保留三点交联，N 端外接带亲水连接臂的荧光素作示例载荷。原始复合物另附。末端按游离酸补 OXT。",
+  "source_urls": {
+    "9GH7": "https://www.rcsb.org/structure/9GH7"
+  },
+  "modality": "拓扑与大组装",
+  "group": "计算建模",
+  "primary": "38_TfR1-Bicycle.pdb",
+  "refinement": {
+    "38_TfR1-Bicycle.pdb": {
+      "method": "PDBFixer 补 30 个受体重原子并从同链模板选择侧链构象。按游离酸补 C 端 OXT，保留三个硫醚桥。药物部分加氢做位置约束 MMFF94s，随后对全体系重原子做有键、邻角距离、位置和排斥约束最小化。",
+      "limits": "荧光臂朝向与游离酸末端均为假设。数值为第一阶段药物部分含约束能量（kcal/mol），无显式溶剂。",
+      "before": 906.35,
+      "after": 673.65,
+      "unit": "kcal/mol"
+    },
+    "38_TfR1-Bicycle_9GH7.pdb": {
+      "before": "显式连接 16，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 16，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。金属连接表示配位。"
+    }
+  },
+  "quality": {
+    "38_TfR1-Bicycle.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 5189,
+      "chains": 3,
+      "heavy_checked": 5189,
+      "conect": 68,
+      "gaps": 0,
+      "chiral_centers": 673,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 650,
+      "intra": {
+        "n": 4605,
+        "min": 1.219,
+        "max": 1.817,
+        "max_deviation": 0.094
+      },
+      "peptide": {
+        "n": 648,
+        "min": 1.325,
+        "max": 1.391
+      },
+      "ss": {
+        "n": 2,
+        "min": 2.036,
+        "max": 2.039
+      }
+    },
+    "38_TfR1-Bicycle_9GH7.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 5290,
+      "chains": 4,
+      "heavy_checked": 5290,
+      "conect": 16,
+      "gaps": 0,
+      "chiral_centers": 673,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 650,
+      "metal_contacts": 7,
+      "intra": {
+        "n": 4574,
+        "min": 1.205,
+        "max": 1.82,
+        "max_deviation": 0.064
+      },
+      "peptide": {
+        "n": 648,
+        "min": 1.318,
+        "max": 1.358
+      },
+      "ss": {
+        "n": 2,
+        "min": 2.087,
+        "max": 2.119
+      }
+    }
+  }
+}

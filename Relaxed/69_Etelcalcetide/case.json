@@ -1,0 +1,58 @@
+{
+  "id": 69,
+  "name": "Etelcalcetide",
+  "scenario": "Etelcalcetide · 与 CaSR 的跨链二硫键",
+  "kind": "实验回放",
+  "sources": "7M3G",
+  "scope": "CaSR 与依特卡肽相关结合态，保留原模型中的共价连接记录。",
+  "source_urls": {
+    "7M3G": "https://www.rcsb.org/structure/7M3G"
+  },
+  "modality": "特殊多肽",
+  "group": "实验坐标",
+  "primary": "69_Etelcalcetide_7M3G.pdb",
+  "refinement": {
+    "69_Etelcalcetide_7M3G.pdb": {
+      "before": "显式连接 61，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 55，重原子 <1.15 Å 有 0 对",
+      "method": "保留实验坐标，省略 6 条超过 2.75 Å 的弱钙配位 CONECT",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。金属连接表示配位。完整配位记录见原始 CIF。"
+    }
+  },
+  "quality": {
+    "69_Etelcalcetide_7M3G.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 13298,
+      "chains": 9,
+      "heavy_checked": 13298,
+      "conect": 55,
+      "gaps": 6,
+      "chiral_centers": 1757,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1627,
+      "metal_contacts": 5,
+      "intra": {
+        "n": 11600,
+        "min": 1.219,
+        "max": 1.825,
+        "max_deviation": 0.123
+      },
+      "peptide": {
+        "n": 1617,
+        "min": 1.317,
+        "max": 1.368
+      },
+      "ss": {
+        "n": 17,
+        "min": 2.021,
+        "max": 2.042
+      }
+    }
+  }
+}

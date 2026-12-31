@@ -1,0 +1,55 @@
+{
+  "id": 53,
+  "name": "Ozoralizumab",
+  "scenario": "Ozoralizumab · TNFα × 白蛋白",
+  "kind": "实验回放",
+  "sources": "21TV",
+  "scope": "Ozoralizumab、TNF 三聚体和白蛋白复合物。",
+  "source_urls": {
+    "21TV": "https://www.rcsb.org/structure/21TV"
+  },
+  "modality": "BsAb 与多价抗体",
+  "group": "实验坐标",
+  "primary": "53_Ozoralizumab_21TV.pdb",
+  "refinement": {
+    "53_Ozoralizumab_21TV.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。"
+    }
+  },
+  "quality": {
+    "53_Ozoralizumab_21TV.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 6549,
+      "chains": 5,
+      "heavy_checked": 6549,
+      "conect": 0,
+      "gaps": 6,
+      "chiral_centers": 1245,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1326,
+      "intra": {
+        "n": 5223,
+        "min": 1.191,
+        "max": 1.556,
+        "max_deviation": 0.056
+      },
+      "peptide": {
+        "n": 1315,
+        "min": 1.313,
+        "max": 1.36
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

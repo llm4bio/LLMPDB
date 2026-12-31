@@ -1,0 +1,129 @@
+{
+  "id": 18,
+  "name": "Del-desiran",
+  "scenario": "Del-desiran · AOC 1001",
+  "kind": "混合精度",
+  "sources": "1RNA CHEMBL5314669 1HZH ChEMBL:delpacibart",
+  "scope": "按 ChEMBL 文本序列建 18/21 nt 双链，糖修饰和连接臂化学未指定。按向导链第 3 位起排布，部分碱基不互补。抗体加一份 RNA，L 链 Lys 与乘客链 3′ 端之间使用连接珠示意，位点与比例为假设。由 1RNA 螺旋步长构造。硫代位点采用单一示意方向，未加入反离子。修饰见 sequence.txt。",
+  "source_urls": {
+    "1RNA": "https://www.rcsb.org/structure/1RNA",
+    "CHEMBL5314669": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5314669",
+    "1HZH": "https://www.rcsb.org/structure/1HZH",
+    "CHEMBL5314668": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL5314668"
+  },
+  "modality": "偶联药物",
+  "group": "混合与简化",
+  "primary": "18_Del-desiran.pdb",
+  "refinement": {
+    "18_Del-desiran.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。 X 代表虚拟珠，连接表单独保存。 核酸先单独优化，蛋白优化期间固定。",
+      "before": 506905.85,
+      "after": 33133.46,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 0,
+      "max_bond_error": 0.0325,
+      "inversions": 0,
+      "nucleic_acid": {
+        "method": "按化学拓扑约束键长、键角、手性和平面性，加入短程排斥与位置约束，L-BFGS 分阶段优化。约束双链部分原有碱基接触。",
+        "limits": "重原子单构象，未模拟溶剂、反离子及硫代磷异构体分布。本项指标只覆盖 S/G 链。",
+        "before": "键长最大偏差 0.123 Å，键角偏差 >15° 共 37 处，非键距 <2.2 Å 共 4 对，手性偏差 0 处",
+        "after": "键长最大偏差 0.016 Å，键角偏差 >15° 共 0 处，非键距 <2.2 Å 共 0 对，手性偏差 0 处"
+      }
+    },
+    "18_Del-desiran_scaffold.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。",
+      "before": 501240.15,
+      "after": 29030.91,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 0,
+      "max_bond_error": 0.0326,
+      "inversions": 0
+    }
+  },
+  "quality": {
+    "18_Del-desiran.pdb": {
+      "representation": "hybrid",
+      "archive": false,
+      "atoms": 10994,
+      "chains": 7,
+      "heavy_checked": 10989,
+      "conect": 932,
+      "gaps": 0,
+      "chiral_centers": 1374,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 5,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1318,
+      "intra": {
+        "n": 9114,
+        "min": 1.225,
+        "max": 1.818,
+        "max_deviation": 0.03
+      },
+      "peptide": [
+        1.329,
+        1.368
+      ],
+      "ss": {
+        "n": 16,
+        "min": 2.032,
+        "max": 2.037
+      },
+      "omega_dev": 4.23,
+      "angle_dev": 8.68,
+      "SS_chi3": [
+        87.27,
+        92.51
+      ]
+    },
+    "18_Del-desiran_scaffold.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 10168,
+      "chains": 4,
+      "heavy_checked": 10168,
+      "conect": 16,
+      "gaps": 0,
+      "chiral_centers": 1374,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1318,
+      "intra": {
+        "n": 9114,
+        "min": 1.225,
+        "max": 1.819,
+        "max_deviation": 0.029
+      },
+      "peptide": [
+        1.328,
+        1.368
+      ],
+      "ss": {
+        "n": 16,
+        "min": 2.032,
+        "max": 2.039
+      },
+      "omega_dev": 4.29,
+      "angle_dev": 8.71,
+      "SS_chi3": [
+        87.26,
+        92.48
+      ]
+    }
+  }
+}

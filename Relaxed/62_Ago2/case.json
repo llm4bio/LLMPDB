@@ -1,0 +1,56 @@
+{
+  "id": 62,
+  "name": "Ago2",
+  "scenario": "Ago2 · 成熟向导链与靶 RNA",
+  "kind": "实验回放",
+  "sources": "4W5O",
+  "scope": "人 Ago2、向导 RNA 和部分靶 RNA。采用结构原序列。",
+  "source_urls": {
+    "4W5O": "https://www.rcsb.org/structure/4W5O"
+  },
+  "modality": "siRNA 与核酸",
+  "group": "实验坐标",
+  "primary": "62_Ago2_4W5O.pdb",
+  "refinement": {
+    "62_Ago2_4W5O.pdb": {
+      "before": "显式连接 18，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 18，重原子 <1.15 Å 有 0 对",
+      "method": "核对实验归档坐标、显式连接和极短重原子接触",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。金属连接表示配位。"
+    }
+  },
+  "quality": {
+    "62_Ago2_4W5O.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 7491,
+      "chains": 3,
+      "heavy_checked": 7491,
+      "conect": 18,
+      "gaps": 5,
+      "chiral_centers": 855,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 801,
+      "metal_contacts": 18,
+      "intra": {
+        "n": 5775,
+        "min": 1.216,
+        "max": 1.843,
+        "max_deviation": 0.059
+      },
+      "peptide": {
+        "n": 795,
+        "min": 1.318,
+        "max": 1.357
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

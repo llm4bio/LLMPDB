@@ -1,0 +1,57 @@
+{
+  "id": 20,
+  "name": "Lu-PSMA617",
+  "scenario": "Lu-177–PSMA-617 · 放射配体",
+  "kind": "原子补建",
+  "sources": "8BOW PLUVICTO",
+  "scope": "保留 PSMA 结合头。A807 为 QYF，在螯合端按四 N、四 O 距离约束加入 Lu（Z 链），配位仅为几何假设。177 为同位素标签，PDB 元素列记 Lu。",
+  "source_urls": {
+    "8BOW": "https://www.rcsb.org/structure/8BOW",
+    "PLUVICTO": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=14908037-2892-4d98-a053-253ce35afb1a"
+  },
+  "modality": "偶联药物",
+  "group": "计算建模",
+  "primary": "20_Lu-PSMA617.pdb",
+  "refinement": {
+    "20_Lu-PSMA617.pdb": {
+      "method": "恢复糖苷键，按 DOTA 将 CBX–CBY 设为单键，游离配体最小化坐标以 15% 权重混合，随后施加 Lu 四氮四氧距离约束。药物部分加氢做位置约束 MMFF94s，随后对全体系重原子做有键、邻角距离、位置和排斥约束最小化。",
+      "limits": "Lu 配位为几何假设，无金属力场。数值为第一阶段药物部分含约束能量（kcal/mol），无显式溶剂。",
+      "before": 443.7,
+      "after": 245.94,
+      "unit": "kcal/mol"
+    }
+  },
+  "quality": {
+    "20_Lu-PSMA617.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 5837,
+      "chains": 7,
+      "heavy_checked": 5837,
+      "conect": 340,
+      "gaps": 1,
+      "chiral_centers": 699,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 692,
+      "intra": {
+        "n": 4980,
+        "min": 1.221,
+        "max": 1.811,
+        "max_deviation": 0.062
+      },
+      "peptide": {
+        "n": 690,
+        "min": 1.327,
+        "max": 1.341
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

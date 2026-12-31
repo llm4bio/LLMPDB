@@ -1,0 +1,71 @@
+{
+  "id": 57,
+  "name": "Asfotase",
+  "scenario": "Asfotase alfa · 酶–Fc–骨靶向肽",
+  "kind": "序列装配",
+  "sources": "1E4K 7YIV ChEMBL:asfotase-alfa",
+  "scope": "两份 TNAP–Fc–酸性尾，含 C 端 D10 区。酶域相对取向为示例。每链 726 aa。保留序列，缺失区和结构域之间的摆放为计算假设，省略糖链。",
+  "source_urls": {
+    "1E4K": "https://www.rcsb.org/structure/1E4K",
+    "7YIV": "https://www.rcsb.org/structure/7YIV",
+    "CHEMBL2108311": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL2108311"
+  },
+  "modality": "融合蛋白",
+  "group": "计算建模",
+  "primary": "57_Asfotase.pdb",
+  "refinement": {
+    "57_Asfotase.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 685497.51,
+      "after": 161154.84,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0325,
+      "inversions": 0,
+      "final_geometry_potential": [
+        30809.82,
+        28125.5
+      ]
+    }
+  },
+  "quality": {
+    "57_Asfotase.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 11338,
+      "chains": 2,
+      "heavy_checked": 11338,
+      "conect": 10,
+      "gaps": 0,
+      "chiral_centers": 1488,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1452,
+      "intra": {
+        "n": 10166,
+        "min": 1.227,
+        "max": 1.825,
+        "max_deviation": 0.033
+      },
+      "peptide": [
+        1.334,
+        1.365
+      ],
+      "ss": {
+        "n": 10,
+        "min": 2.034,
+        "max": 2.048
+      },
+      "omega_dev": 4.14,
+      "angle_dev": 7.36,
+      "SS_chi3": [
+        84.92,
+        105.57
+      ]
+    }
+  }
+}

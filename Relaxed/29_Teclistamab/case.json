@@ -1,0 +1,70 @@
+{
+  "id": 29,
+  "name": "Teclistamab",
+  "scenario": "Teclistamab · BCMA × CD3",
+  "kind": "序列装配",
+  "sources": "1HZH ChEMBL:teclistamab",
+  "scope": "H/L 与 K/M 分别为两臂。BCMA × CD3 双抗。游离态，Fv 使用 ABodyBuilder2 单模型。抗体按序列重建，未加 Fc 糖链。",
+  "source_urls": {
+    "1HZH": "https://www.rcsb.org/structure/1HZH",
+    "CHEMBL4594505": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL4594505"
+  },
+  "modality": "TCE",
+  "group": "计算建模",
+  "primary": "29_Teclistamab.pdb",
+  "refinement": {
+    "29_Teclistamab.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 783985.96,
+      "after": 133640.32,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.035,
+      "inversions": 0,
+      "final_geometry_potential": [
+        26027.94,
+        22837.98
+      ]
+    }
+  },
+  "quality": {
+    "29_Teclistamab.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 10121,
+      "chains": 4,
+      "heavy_checked": 10121,
+      "conect": 16,
+      "gaps": 0,
+      "chiral_centers": 1365,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1329,
+      "intra": {
+        "n": 9064,
+        "min": 1.223,
+        "max": 1.822,
+        "max_deviation": 0.03
+      },
+      "peptide": [
+        1.329,
+        1.37
+      ],
+      "ss": {
+        "n": 16,
+        "min": 2.027,
+        "max": 2.044
+      },
+      "omega_dev": 3.78,
+      "angle_dev": 7.35,
+      "SS_chi3": [
+        81.72,
+        95.03
+      ]
+    }
+  }
+}

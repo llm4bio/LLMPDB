@@ -1,0 +1,70 @@
+{
+  "id": 28,
+  "name": "Emicizumab",
+  "scenario": "Emicizumab · FIXa 与 FX",
+  "kind": "序列装配",
+  "sources": "1HZH ChEMBL:emicizumab",
+  "scope": "H/L 与 K/M 分别为两臂。共同轻链的非对称双抗。游离态，Fv 使用 ABodyBuilder2 单模型。抗体按序列重建，未加 Fc 糖链。",
+  "source_urls": {
+    "1HZH": "https://www.rcsb.org/structure/1HZH",
+    "CHEMBL3833393": "https://www.ebi.ac.uk/chembl/explore/compound/CHEMBL3833393"
+  },
+  "modality": "BsAb 与多价抗体",
+  "group": "计算建模",
+  "primary": "28_Emicizumab.pdb",
+  "refinement": {
+    "28_Emicizumab.pdb": {
+      "method": "OpenMM Amber ff14SB 加氢后带位置、肽键和手性约束的非周期能量最小化，输出重原子，再作重原子几何优化",
+      "limits": "有限步，未加显式溶剂，能量含约束项。",
+      "before": 1306030.76,
+      "after": 140403.79,
+      "unit": "kJ/mol",
+      "max_bond_error": 0.0348,
+      "inversions": 0,
+      "final_geometry_potential": [
+        24965.51,
+        21830.6
+      ]
+    }
+  },
+  "quality": {
+    "28_Emicizumab.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 10250,
+      "chains": 4,
+      "heavy_checked": 10250,
+      "conect": 16,
+      "gaps": 0,
+      "chiral_centers": 1367,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 1320,
+      "intra": {
+        "n": 9186,
+        "min": 1.219,
+        "max": 1.828,
+        "max_deviation": 0.031
+      },
+      "peptide": [
+        1.334,
+        1.37
+      ],
+      "ss": {
+        "n": 16,
+        "min": 2.032,
+        "max": 2.045
+      },
+      "omega_dev": 5.61,
+      "angle_dev": 9.91,
+      "SS_chi3": [
+        86.03,
+        95.52
+      ]
+    }
+  }
+}

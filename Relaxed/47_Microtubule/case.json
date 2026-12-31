@@ -1,0 +1,616 @@
+{
+  "id": 47,
+  "name": "Microtubule",
+  "scenario": "纤毛双联微管 · 不规则重复",
+  "kind": "实验回放",
+  "sources": "6U42+",
+  "scope": "纤毛双联微管的已解析重复单元。保留原装配的非等价组分。完整 CIF 含 1,358,547 个原子，PDB 分为 16 片。主文件为局部优化后的完整装配。原始文件名以 bio1.cif 结尾。",
+  "source_urls": {
+    "6U42+": "https://www.rcsb.org/structure/6U42"
+  },
+  "modality": "拓扑与大组装",
+  "group": "实验坐标",
+  "primary": "47_Microtubule_6U42_relaxed.cif.gz",
+  "refinement": {
+    "47_Microtubule_6U42_bio1_part01.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 93 原子，最大 1.57 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part02.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 199 原子，最大 1.49 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part03.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 130 原子，最大 1.52 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part04.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 164 原子，最大 1.54 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part05.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 188 原子，最大 1.50 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part06.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 184 原子，最大 1.54 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part07.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 185 原子，最大 2.16 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part08.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 121 原子，最大 1.56 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part09.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 124 原子，最大 1.54 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part10.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 105 原子，最大 1.56 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part11.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 1，重原子 <1.15 Å 有 0 对，调整 146 原子，最大 1.50 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part12.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 1，重原子 <1.15 Å 有 0 对，调整 116 原子，最大 1.58 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part13.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 1，重原子 <1.15 Å 有 0 对，调整 101 原子，最大 1.56 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part14.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 151 原子，最大 1.52 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part15.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 169 原子，最大 1.53 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    },
+    "47_Microtubule_6U42_bio1_part16.pdb": {
+      "before": "显式连接 0，重原子 <1.15 Å 有 0 对",
+      "after": "显式连接 0，重原子 <1.15 Å 有 0 对，调整 135 原子，最大 1.46 Å",
+      "method": "整装配受限优化链内、链间短接触与三处二硫键，再按原链分片",
+      "limits": "原始分辨率、缺失片段及占位率限制适用。局部几何约束，未经密度重拟合或全体系力场最小化。"
+    }
+  },
+  "quality": {
+    "47_Microtubule_6U42_bio1_part01.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 87538,
+      "chains": 56,
+      "heavy_checked": 87538,
+      "conect": 0,
+      "gaps": 19,
+      "chiral_centers": 11443,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 11091,
+      "intra": {
+        "n": 77805,
+        "min": 1.204,
+        "max": 1.818,
+        "max_deviation": 0.145
+      },
+      "peptide": {
+        "n": 11044,
+        "min": 1.278,
+        "max": 1.376
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "47_Microtubule_6U42_bio1_part02.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 86794,
+      "chains": 60,
+      "heavy_checked": 86794,
+      "conect": 0,
+      "gaps": 24,
+      "chiral_centers": 11316,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 10971,
+      "intra": {
+        "n": 77066,
+        "min": 1.206,
+        "max": 1.83,
+        "max_deviation": 0.095
+      },
+      "peptide": {
+        "n": 10918,
+        "min": 1.268,
+        "max": 1.381
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "47_Microtubule_6U42_bio1_part03.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 89945,
+      "chains": 56,
+      "heavy_checked": 89945,
+      "conect": 0,
+      "gaps": 18,
+      "chiral_centers": 11774,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 11390,
+      "intra": {
+        "n": 79964,
+        "min": 1.205,
+        "max": 1.831,
+        "max_deviation": 0.082
+      },
+      "peptide": {
+        "n": 11343,
+        "min": 1.273,
+        "max": 1.376
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "47_Microtubule_6U42_bio1_part04.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 84809,
+      "chains": 62,
+      "heavy_checked": 84809,
+      "conect": 0,
+      "gaps": 14,
+      "chiral_centers": 11051,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 10697,
+      "intra": {
+        "n": 75356,
+        "min": 1.206,
+        "max": 1.817,
+        "max_deviation": 0.083
+      },
+      "peptide": {
+        "n": 10654,
+        "min": 1.292,
+        "max": 1.377
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "47_Microtubule_6U42_bio1_part05.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 80591,
+      "chains": 62,
+      "heavy_checked": 80591,
+      "conect": 0,
+      "gaps": 9,
+      "chiral_centers": 10500,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 10145,
+      "intra": {
+        "n": 71460,
+        "min": 1.208,
+        "max": 1.83,
+        "max_deviation": 0.095
+      },
+      "peptide": {
+        "n": 10107,
+        "min": 1.245,
+        "max": 1.375
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "47_Microtubule_6U42_bio1_part06.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 86888,
+      "chains": 56,
+      "heavy_checked": 86888,
+      "conect": 0,
+      "gaps": 14,
+      "chiral_centers": 11386,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 11015,
+      "intra": {
+        "n": 77199,
+        "min": 1.207,
+        "max": 1.831,
+        "max_deviation": 0.123
+      },
+      "peptide": {
+        "n": 10973,
+        "min": 1.272,
+        "max": 1.379
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "47_Microtubule_6U42_bio1_part07.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 81121,
+      "chains": 62,
+      "heavy_checked": 81121,
+      "conect": 0,
+      "gaps": 13,
+      "chiral_centers": 10687,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 10327,
+      "intra": {
+        "n": 71899,
+        "min": 1.207,
+        "max": 1.83,
+        "max_deviation": 0.086
+      },
+      "peptide": {
+        "n": 10286,
+        "min": 1.272,
+        "max": 1.378
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "47_Microtubule_6U42_bio1_part08.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 87777,
+      "chains": 62,
+      "heavy_checked": 87777,
+      "conect": 0,
+      "gaps": 16,
+      "chiral_centers": 11523,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 11132,
+      "intra": {
+        "n": 77957,
+        "min": 1.206,
+        "max": 1.831,
+        "max_deviation": 0.088
+      },
+      "peptide": {
+        "n": 11086,
+        "min": 1.264,
+        "max": 1.379
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "47_Microtubule_6U42_bio1_part09.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 87799,
+      "chains": 62,
+      "heavy_checked": 87799,
+      "conect": 0,
+      "gaps": 13,
+      "chiral_centers": 11513,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 11149,
+      "intra": {
+        "n": 77913,
+        "min": 1.204,
+        "max": 1.813,
+        "max_deviation": 0.08
+      },
+      "peptide": {
+        "n": 11108,
+        "min": 1.261,
+        "max": 1.379
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "47_Microtubule_6U42_bio1_part10.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 84569,
+      "chains": 62,
+      "heavy_checked": 84569,
+      "conect": 0,
+      "gaps": 18,
+      "chiral_centers": 11057,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 10732,
+      "intra": {
+        "n": 75131,
+        "min": 1.21,
+        "max": 1.831,
+        "max_deviation": 0.083
+      },
+      "peptide": {
+        "n": 10686,
+        "min": 1.233,
+        "max": 1.377
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "47_Microtubule_6U42_bio1_part11.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 87409,
+      "chains": 62,
+      "heavy_checked": 87409,
+      "conect": 1,
+      "gaps": 17,
+      "chiral_centers": 11454,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 11091,
+      "intra": {
+        "n": 77426,
+        "min": 1.205,
+        "max": 1.815,
+        "max_deviation": 0.087
+      },
+      "peptide": {
+        "n": 11045,
+        "min": 1.269,
+        "max": 1.377
+      },
+      "ss": {
+        "n": 1,
+        "min": 2.039,
+        "max": 2.039
+      }
+    },
+    "47_Microtubule_6U42_bio1_part12.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 88497,
+      "chains": 60,
+      "heavy_checked": 88497,
+      "conect": 1,
+      "gaps": 11,
+      "chiral_centers": 11607,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 11238,
+      "intra": {
+        "n": 78496,
+        "min": 1.204,
+        "max": 1.817,
+        "max_deviation": 0.081
+      },
+      "peptide": {
+        "n": 11200,
+        "min": 1.266,
+        "max": 1.378
+      },
+      "ss": {
+        "n": 1,
+        "min": 2.039,
+        "max": 2.039
+      }
+    },
+    "47_Microtubule_6U42_bio1_part13.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 86275,
+      "chains": 62,
+      "heavy_checked": 86275,
+      "conect": 1,
+      "gaps": 15,
+      "chiral_centers": 11246,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 10930,
+      "intra": {
+        "n": 76542,
+        "min": 1.208,
+        "max": 1.817,
+        "max_deviation": 0.082
+      },
+      "peptide": {
+        "n": 10887,
+        "min": 1.276,
+        "max": 1.378
+      },
+      "ss": {
+        "n": 1,
+        "min": 2.036,
+        "max": 2.036
+      }
+    },
+    "47_Microtubule_6U42_bio1_part14.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 84241,
+      "chains": 62,
+      "heavy_checked": 84241,
+      "conect": 0,
+      "gaps": 10,
+      "chiral_centers": 11002,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 10658,
+      "intra": {
+        "n": 74692,
+        "min": 1.206,
+        "max": 1.818,
+        "max_deviation": 0.084
+      },
+      "peptide": {
+        "n": 10618,
+        "min": 1.272,
+        "max": 1.378
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "47_Microtubule_6U42_bio1_part15.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 86011,
+      "chains": 62,
+      "heavy_checked": 86011,
+      "conect": 0,
+      "gaps": 11,
+      "chiral_centers": 11248,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 10889,
+      "intra": {
+        "n": 76210,
+        "min": 1.202,
+        "max": 1.815,
+        "max_deviation": 0.08
+      },
+      "peptide": {
+        "n": 10850,
+        "min": 1.274,
+        "max": 1.379
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "47_Microtubule_6U42_bio1_part16.pdb": {
+      "representation": "atomistic",
+      "archive": true,
+      "atoms": 68283,
+      "chains": 53,
+      "heavy_checked": 68283,
+      "conect": 0,
+      "gaps": 18,
+      "chiral_centers": 8874,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 8599,
+      "intra": {
+        "n": 60589,
+        "min": 1.201,
+        "max": 1.815,
+        "max_deviation": 0.083
+      },
+      "peptide": {
+        "n": 8558,
+        "min": 1.276,
+        "max": 1.374
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

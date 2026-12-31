@@ -1,0 +1,82 @@
+{
+  "id": 77,
+  "name": "Doxil",
+  "scenario": "Doxil · 脂质体药物",
+  "kind": "粗粒示意",
+  "sources": "DOXIL PubChem:31703",
+  "scope": "80 nm 脂质体示例，OUT/INN 为膜的外内表面，PEG 为刷层，DOX 为腔内棒状药物相。另附多柔比星单分子。采样点数量只控制图形密度，不能解读为实际化学计量。",
+  "source_urls": {
+    "DOXIL": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1c153e9e-4cf2-4ac7-9cf9-16f9b48d7dce",
+    "PubChem:31703": "https://pubchem.ncbi.nlm.nih.gov/compound/31703"
+  },
+  "modality": "纳米制剂与细胞药物",
+  "group": "混合与简化",
+  "primary": "77_Doxil.pdb",
+  "refinement": {
+    "77_Doxil.pdb": {
+      "method": "近邻弹簧、径向与原位约束、分类型短程排斥，分阶段 L-BFGS 优化采样点间距。",
+      "limits": "粒子点代表体积或表面采样，排斥阈值按示意尺度设定，无法推断原子成键和化学计量。PGB 为 PEG 刷层采样点。",
+      "before": "最近点距 12.00 Å，短于各类点排斥阈值 98% 的点对 10 对",
+      "after": "最近点距 12.00 Å，短于各类点排斥阈值 98% 的点对 0 对"
+    },
+    "77_Doxil_doxorubicin.pdb": {
+      "method": "依据 SDF 化学图补氢，MMFF94s 重原子位置约束最小化，移除氢并核对手性与 PDB/SDF 坐标。",
+      "limits": "孤立单构象，无显式溶剂。数值为含约束的力场能量，单位 kcal/mol。",
+      "before": 206.56,
+      "after": 157.24,
+      "unit": "kcal/mol"
+    }
+  },
+  "quality": {
+    "77_Doxil.pdb": {
+      "representation": "beads",
+      "archive": false,
+      "atoms": 16209,
+      "chains": 4,
+      "heavy_checked": 0,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 16209,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "77_Doxil_doxorubicin.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 39,
+      "chains": 1,
+      "heavy_checked": 39,
+      "conect": 43,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

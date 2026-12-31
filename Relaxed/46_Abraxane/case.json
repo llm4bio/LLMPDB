@@ -1,0 +1,134 @@
+{
+  "id": 46,
+  "name": "Abraxane",
+  "scenario": "白蛋白结合型紫杉醇颗粒",
+  "kind": "粗粒示意",
+  "sources": "ABRAXANE 1AO6 PubChem:36314",
+  "scope": "约 130 nm 颗粒，ALB 为白蛋白中心，PTX 为药物富集区标记。另附白蛋白与紫杉醇各自的原子坐标。采样点数量只控制图形密度，不能解读为实际化学计量。",
+  "source_urls": {
+    "ABRAXANE": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=24d10449-2936-4cd3-b7db-a7683db721e4",
+    "1AO6": "https://www.rcsb.org/structure/1AO6",
+    "PubChem:36314": "https://pubchem.ncbi.nlm.nih.gov/compound/36314"
+  },
+  "modality": "纳米制剂与细胞药物",
+  "group": "混合与简化",
+  "primary": "46_Abraxane.pdb",
+  "refinement": {
+    "46_Abraxane.pdb": {
+      "method": "近邻弹簧、径向与原位约束、分类型短程排斥，分阶段 L-BFGS 优化采样点间距。",
+      "limits": "粒子点代表体积或表面采样，排斥阈值按示意尺度设定，无法推断原子成键和化学计量。",
+      "before": "最近点距 26.51 Å，短于各类点排斥阈值 98% 的点对 109 对",
+      "after": "最近点距 34.41 Å，短于各类点排斥阈值 98% 的点对 0 对"
+    },
+    "46_Abraxane_albumin.pdb": {
+      "method": "OpenMM 重原子几何约束优化，含键长、键角、肽键平面、手性、位置与短程排斥",
+      "limits": "有限步几何优化。混合体系采用局部化学模板与自定义势。",
+      "before": 35068.31,
+      "after": 11213.94,
+      "unit": "kJ/mol（几何约束势）",
+      "filled": [],
+      "missing": [],
+      "new_atoms": [],
+      "restored": 17,
+      "max_bond_error": 0.0271,
+      "inversions": 0
+    },
+    "46_Abraxane_paclitaxel.pdb": {
+      "method": "依据 SDF 化学图补氢，MMFF94s 重原子位置约束最小化，移除氢并核对手性与 PDB/SDF 坐标。",
+      "limits": "孤立单构象，无显式溶剂。数值为含约束的力场能量，单位 kcal/mol。",
+      "before": 349.13,
+      "after": 284.16,
+      "unit": "kcal/mol"
+    }
+  },
+  "quality": {
+    "46_Abraxane.pdb": {
+      "representation": "beads",
+      "archive": false,
+      "atoms": 5386,
+      "chains": 12,
+      "heavy_checked": 0,
+      "conect": 0,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 5386,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    },
+    "46_Abraxane_albumin.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 4599,
+      "chains": 1,
+      "heavy_checked": 4599,
+      "conect": 17,
+      "gaps": 0,
+      "chiral_centers": 603,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "standard_residues": 578,
+      "intra": {
+        "n": 4111,
+        "min": 1.227,
+        "max": 1.818,
+        "max_deviation": 0.028
+      },
+      "peptide": [
+        1.336,
+        1.359
+      ],
+      "ss": {
+        "n": 17,
+        "min": 2.027,
+        "max": 2.04
+      },
+      "omega_dev": 2.87,
+      "angle_dev": 7.39,
+      "SS_chi3": [
+        85.09,
+        92.82
+      ]
+    },
+    "46_Abraxane_paclitaxel.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 62,
+      "chains": 1,
+      "heavy_checked": 62,
+      "conect": 68,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}

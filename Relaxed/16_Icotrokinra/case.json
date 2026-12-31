@@ -1,0 +1,50 @@
+{
+  "id": 16,
+  "name": "Icotrokinra",
+  "scenario": "Icotrokinra · IL-23R",
+  "kind": "化学构象",
+  "sources": "PubChem CID 162462321",
+  "scope": "Icotrokinra 游离大环肽，含分子内二硫键。未确定 IL-23R 结合姿势。RDKit ETKDG 单构象，分子式 C90H120N20O22S2。键级和立体标记见 SDF。",
+  "source_urls": {
+    "PubChem:162462321": "https://pubchem.ncbi.nlm.nih.gov/compound/162462321"
+  },
+  "modality": "特殊多肽",
+  "group": "计算建模",
+  "primary": "16_Icotrokinra.pdb",
+  "refinement": {
+    "16_Icotrokinra.pdb": {
+      "method": "依据 SDF 化学图补氢，MMFF94s 重原子位置约束最小化，移除氢并核对手性与 PDB/SDF 坐标。",
+      "limits": "孤立单构象，无显式溶剂。数值为含约束的力场能量，单位 kcal/mol。",
+      "before": 305.37,
+      "after": 219.12,
+      "unit": "kcal/mol"
+    }
+  },
+  "quality": {
+    "16_Icotrokinra.pdb": {
+      "representation": "atomistic",
+      "archive": false,
+      "atoms": 134,
+      "chains": 1,
+      "heavy_checked": 134,
+      "conect": 141,
+      "gaps": 0,
+      "chiral_centers": 0,
+      "errors": 0,
+      "review": 0,
+      "by_kind": {},
+      "beads": 0,
+      "hydrogen": 0,
+      "zero_occupancy": 0,
+      "intra": {
+        "n": 0
+      },
+      "peptide": {
+        "n": 0
+      },
+      "ss": {
+        "n": 0
+      }
+    }
+  }
+}
