@@ -1,5 +1,7 @@
 # LLMPDB
 
+**Building Molecular Structures Beyond AlphaFold 3’s Input Limits with Large Language Models**
+
 [Read the bilingual article and explore all 80 cases](https://llm4bio.github.io/blog/llm-build-molecule-structures/) · [Case index](analysis/cases.csv) · [Coordinates](Relaxed) · [Rotations](https://github.com/llm4bio/LLMPDB/releases/tag/v1.0)
 
 What is missing when a drug has an experimental structure for just one of its domains? LLMPDB documents the choices involved in building a particular molecular species. The collection spans 12 modality groups. Its primary entries comprise 49 computational models, 16 mixed or simplified models and 15 experimental references. Some cases include several states, a component reference or parts of a larger assembly.
@@ -41,7 +43,7 @@ The audit writes [per-file counts](analysis/audit.json) and [scope and flags](an
 
 ## Images and rotations
 
-The 146 views cover every PDB plus three complete assemblies. Each media directory contains 2160 × 2700 PNGs. Match the filename stem to the MP4 and GIF in the release. [Media checksums](analysis/media.csv) include file sizes, dimensions, duration and frame counts. Each MP4 is an eight-second 1080 × 1350 turn at 24 fps. GIFs loop and stay below 9.45 MB. Rotation shows fixed coordinates.
+The 146 views cover every PDB plus three complete assemblies. Each media directory contains 2160 × 2700 transparent PNGs. Match the filename stem to the MP4 and GIF in the release. [Media checksums](analysis/media.csv) include file sizes, dimensions, duration and frame counts. Each MP4 is an eight-second 1080 × 1350 turn at 24 fps. GIFs loop and stay below 9.45 MB. Rotation shows fixed coordinates.
 
 The shared palette uses cyan, mint, lavender, blue, yellow and orange. Colors recur in large assemblies. Protein ribbons use Mol* geometry, with Metal rendering and FFmpeg encoding. The three coarse particle views are cutaways. Long, narrow structures use near-axial views. Each image is framed independently.
 
