@@ -1,5 +1,7 @@
 # LLMPDB
 
+[中文版](README.zh-CN.md) · [Evidence for each case](analysis/cases-EN.md) · [Download the transparent overview](LLMPDB-80-EN.png)
+
 **Building Molecular Structures Beyond AlphaFold 3’s Input Limits with Large Language Models**
 
 [Read the bilingual article and explore all 80 cases](https://llm4bio.github.io/blog/llm-build-molecule-structures/) · [Case index](analysis/cases.csv) · [Coordinates](Relaxed) · [Rotations](https://github.com/llm4bio/LLMPDB/releases/tag/v1.0)
